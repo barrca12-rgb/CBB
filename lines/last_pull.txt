@@ -1,1 +1,1 @@
-2026-11-28 20:19 UTC  events 0  book-game rows 283 (0 SGO, 283 The Odds API)  unmatched teams: Loyola (Chi) Ramblers  The Odds API credits left: 71108
+2026-11-28 20:29 UTC  events 0  book-game rows 289 (0 SGO, 289 The Odds API)  unmatched teams: Loyola (Chi) Ramblers  The Odds API credits left: 71099

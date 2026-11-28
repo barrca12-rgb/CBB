@@ -1279,3 +1279,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-29|401921288|total|over,2026-11-29,401921288,total,Over 135.5,over,107,160,Holy Cross,New Hampshire,135.5,135.5,-115.0,theScore Bet,4.27,139.77,1.5,yes,2026-11-28T20:20:59+00:00,,,,,,,,open,
 2026-11-29|401925821|total|over,2026-11-29,401925821,total,Over 143.5,over,2429,2717,Charlotte,Western Carolina,143.5,143.5,-115.0,theScore Bet,3.83,147.33,1.0,yes,2026-11-28T20:20:59+00:00,,,,,,,,open,
 2026-11-29|401919043|total|under,2026-11-29,401919043,total,Under 172.5,under,197,2634,Oklahoma State,Tennessee State,172.5,172.5,-110.0,theScore Bet,3.94,168.56,1.0,yes,2026-11-28T20:20:59+00:00,,,,,,,,open,
+2026-11-29|401925831|spread|home,2026-11-29,401925831,spread,Boise State -9.5,home,68,2449,Boise State,North Dakota State,-9.5,-9.5,-115.0,theScore Bet,2.67,12.17,0.52,yes,2026-11-28T20:30:53+00:00,,,,,,,,open,
+2026-11-29|401920965|total|over,2026-11-29,401920965,total,Over 134.5,over,2193,2413,East Tennessee State,Morehead State,134.5,134.5,-110.0,theScore Bet,3.67,138.17,1.0,yes,2026-11-28T20:30:53+00:00,,,,,,,,open,
