@@ -1013,3 +1013,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-11-28|401921245|spread|home,2026-11-28,spread,Navy +1.5,1.5,-110.0,2.5,0.44,,,True,1.5,1.0,False,,,,,0.0,1.5
 2026-11-28|401923305|spread|home,2026-11-28,spread,Lafayette -6.5,-6.5,-110.0,2.79,0.44,,,True,0.0,2.79,True,-6.5,0.0,,,-6.5,0.0
 2026-11-28|401927367|spread|home,2026-11-28,spread,North Dakota State +5.5,5.5,-110.0,2.66,0.44,,,False,,,False,,,,,,
+2026-11-28|401920890|total|under,2026-11-28,total,Under 157.5,157.5,-105.0,5.07,2.0,,,True,-0.5,5.57,True,158.5,-1.0,158.5,-1.0,158.0,-0.5
