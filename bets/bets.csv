@@ -1204,7 +1204,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-27|401920542|total|under,2026-11-27,401920542,total,Under 154.5,under,239,2628,Baylor,TCU,154.5,154.5,-115.0,DraftKings,3.99,150.51,1.0,yes,2026-11-27T11:26:58+00:00,148.5,6.0,0.14193521557221733,69.0,88.0,L,-1.0,settled,
 2026-11-27|401921416|spread|home|bandB,2026-11-27,401921416,spread,Hampton +2.5,home,2261,2349,Hampton,UMass Lowell,2.5,2.5,-117.0,BetRivers,2.17,-0.33,0.5,yes,2026-11-27T17:45:00+00:00,1.5,1.0,0.03513455315346392,55.0,72.0,L,-0.5,settled,bandB
 2026-11-27|401912213|total|over,2026-11-27,401912213,total,Over 142.5,over,44,2515,American University,Radford,142.5,142.5,-105.0,theScore Bet,7.1,149.6,2.0,yes,2026-11-27T20:25:15+00:00,142.5,0.0,0.0,64.0,62.0,L,-2.0,settled,
-2026-11-28|401918961|spread|away|bandB,2026-11-28,401918961,spread,Elon +22.5,away,152,2210,NC State,Elon,22.5,22.5,-110.0,DraftKings,2.39,20.11,0.5,yes,2026-11-27T20:27:00+00:00,,,,,,,,open,bandB
+2026-11-28|401918961|spread|away|bandB,2026-11-28,401918961,spread,Elon +22.5,away,152,2210,NC State,Elon,22.5,22.5,-110.0,DraftKings,2.39,20.11,0.5,yes,2026-11-27T20:27:00+00:00,19.5,3.0,0.10432203080282465,96.0,72.0,L,-0.5,settled,bandB
 2026-11-28|401926212|spread|home,2026-11-28,401926212,spread,Purdue Fort Wayne -1.5,home,2870,2747,Purdue Fort Wayne,Wofford,-1.5,-1.5,-122.0,DraftKings,2.87,4.37,0.41,yes,2026-11-27T20:40:19+00:00,,,,,,,,open,
 2026-11-28|401920977|spread|home|bandB,2026-11-28,401920977,spread,Chattanooga -3,home,236,2653,Chattanooga,Troy,-3.0,-3.0,-110.0,Fanatics,2.19,5.19,0.5,yes,2026-11-27T20:51:15+00:00,,,,,,,,open,bandB
 2026-11-28|401929172|total|under,2026-11-28,401929172,total,Under 155.5,under,68,249,Boise State,North Texas,155.5,155.5,-111.0,DraftKings,4.81,150.69,1.5,yes,2026-11-27T21:01:49+00:00,,,,,,,,open,
@@ -1265,7 +1265,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-28|401923305|spread|home,2026-11-28,401923305,spread,Lafayette -6.5,home,322,311,Lafayette,Maine,-6.5,-6.5,-110.0,DraftKings,2.79,9.29,0.44,yes,2026-11-28T11:31:10+00:00,,,,,,,,open,
 2026-11-28|401927367|spread|home,2026-11-28,401927367,spread,North Dakota State +5.5,home,2449,2181,North Dakota State,Drake,5.5,5.5,-110.0,FanDuel,2.66,-2.84,0.44,yes,2026-11-28T11:31:10+00:00,,,,,,,,open,
 2026-11-28|401929172|spread|home|bandB,2026-11-28,401929172,spread,Boise State -4.5,home,68,249,Boise State,North Texas,-4.5,-4.5,-110.0,Caesars,2.31,6.81,0.5,yes,2026-11-28T11:31:22+00:00,,,,,,,,open,bandB
-2026-11-28|401920890|total|under,2026-11-28,401920890,total,Under 157.5,under,2550,2561,Seton Hall,Siena,157.5,157.5,-105.0,BetMGM,5.07,152.43,2.0,yes,2026-11-28T16:12:06+00:00,,,,,,,,open,
+2026-11-28|401920890|total|under,2026-11-28,401920890,total,Under 157.5,under,2550,2561,Seton Hall,Siena,157.5,157.5,-105.0,BetMGM,5.07,152.43,2.0,yes,2026-11-28T16:12:06+00:00,157.5,0.0,0.0,92.0,89.0,L,-2.0,settled,
 2026-11-28|401926212|total|over,2026-11-28,401926212,total,Over 155.5,over,2870,2747,Purdue Fort Wayne,Wofford,155.5,155.5,-105.0,theScore Bet,3.31,158.81,1.0,yes,2026-11-28T17:17:40+00:00,,,,,,,,open,
 2026-11-29|401911255|total|over,2026-11-29,401911255,total,Over 164.5,over,139,58,Saint Louis,South Florida,164.5,164.5,-110.0,FanDuel,3.36,167.86,1.0,yes,2026-11-28T18:22:22+00:00,,,,,,,,open,
 2026-11-29|401911255|spread|away|bandB,2026-11-29,401911255,spread,South Florida +5.5,away,139,58,Saint Louis,South Florida,5.5,5.5,-115.0,Fanatics,2.27,3.23,0.5,yes,2026-11-28T18:40:13+00:00,,,,,,,,open,bandB
