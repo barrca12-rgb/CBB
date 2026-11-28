@@ -27119,3 +27119,7 @@ pulled_at,source,ok,rows,teams_matched,players_matched,unmatched_teams,error,sec
 2026-11-28T20:54:55+00:00,rotowire,True,5,0.8,1.0,North Carolina State,,0.5,1302.0
 2026-11-28T20:54:55+00:00,covers,True,113,0.956,0.0,Miami (FL) Hurricanes; San Jose State Spartans; Utah Runnin' Utes,,1.1,1929104.0
 2026-11-28T20:54:55+00:00,cbs,True,0,,,,,0.7,467031.0
+2026-11-28T21:10:41+00:00,espn,True,0,,,,,1.4,149.0
+2026-11-28T21:10:41+00:00,rotowire,True,5,0.8,1.0,North Carolina State,,0.5,1302.0
+2026-11-28T21:10:41+00:00,covers,True,117,0.932,0.0,Delaware Fightin' Blue Hens; Miami (FL) Hurricanes; San Jose State Spartans; Utah Runnin' Utes,,1.6,1935141.0
+2026-11-28T21:10:41+00:00,cbs,True,0,,,,,0.3,467031.0
