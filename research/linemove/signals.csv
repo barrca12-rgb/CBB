@@ -836,3 +836,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-11-28T12:23:49+00:00,2026-11-28,401925783,2026-11-29T00:30Z,2184,2569,Duquesne,South Carolina State,total,over,v1,Over 142,142.5,-108.0,BetRivers,2026-11-28T05:11:28+00:00,142.0,-115,Fanatics,0.5,432.4,2.89,3.39,145.39
 2026-11-28T13:11:58+00:00,2026-11-28,401920775,2026-11-28T18:00Z,2142,261,Colgate,Vermont,total,over,v1,Over 140.5,142.5,-114.0,BetRivers,2026-11-28T05:28:43+00:00,140.5,-115,theScore Bet,2.0,463.2,2.56,4.56,145.06
 2026-11-28T13:23:41+00:00,2026-11-28,401919736,2026-11-28T19:00Z,71,2130,Bradley,Chicago State,total,over,v1,Over 127.5,128.5,-105.0,BetMGM,2026-11-28T01:21:09+00:00,127.5,100,theScore Bet,1.0,722.5,2.14,3.14,130.64
+2026-11-28T13:36:07+00:00,2026-11-28,401920415,2026-11-28T19:00Z,2272,2643,High Point,The Citadel,spread,home,bandB,High Point -25.5,-26.5,-117.0,BetRivers,2026-11-28T03:26:59+00:00,-25.5,-114.0,DraftKings,1.0,609.1,1.24,2.24,27.74
