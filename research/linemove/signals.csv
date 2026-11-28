@@ -861,3 +861,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-11-28T20:56:42+00:00,2026-11-29,401926145,2026-11-29T21:00Z,2565,2636,SIU Edwardsville,UTSA,spread,away,bandB,UTSA +2.5,1.5,-110.0,theScore Bet,2026-11-28T20:29:01+00:00,2.5,-115.0,theScore Bet,1.0,27.7,1.44,2.44,0.06
 2026-11-28T21:07:51+00:00,2026-11-28,401917548,2026-11-28T22:00Z,2547,300,Seattle U,UC Irvine,spread,away,v1,UC Irvine +6.5,5.5,-115.0,theScore Bet,2026-11-27T21:51:01+00:00,6.5,-118.0,BetMGM,1.0,1396.8,1.77,2.77,3.73
 2026-11-28T21:07:51+00:00,2026-11-28,401917548,2026-11-28T22:00Z,2547,300,Seattle U,UC Irvine,total,over,v1,Over 136.5,138.5,-110.0,Fanatics,2026-11-27T21:22:53+00:00,136.5,-110.0,theScore Bet,2.0,1425.0,1.38,3.38,139.88
+2026-11-28T21:38:20+00:00,2026-11-29,401928808,2026-11-29T19:00Z,2739,155,Green Bay,North Dakota,total,over,v1,Over 146.5,148.5,-115.0,theScore Bet,2026-11-28T20:19:27+00:00,146.5,-105.0,theScore Bet,2.0,78.9,1.0,3.0,149.5
