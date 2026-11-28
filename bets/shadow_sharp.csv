@@ -1021,3 +1021,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-11-29|401925821|spread|away,2026-11-29,spread,Western Carolina +13.5,13.5,-115.0,2.86,0.44,,,True,1.0,1.86,False,,,,,-12.5,1.0
 2026-11-29|401920722|total|over,2026-11-29,total,Over 148.5,148.5,-110.0,4.41,1.5,,,True,-1.0,5.41,True,,,,,147.5,-1.0
 2026-11-29|401917552|total|under,2026-11-29,total,Under 148.5,148.5,-110.0,4.17,1.5,,,True,-0.5,4.67,True,,,,,149.0,-0.5
+2026-11-29|401920238|total|under,2026-11-29,total,Under 138.5,138.5,-110.0,3.14,1.0,,,True,0.5,2.64,True,,,,,138.0,0.5

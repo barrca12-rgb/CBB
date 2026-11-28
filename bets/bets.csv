@@ -1225,7 +1225,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-28|401926218|spread|away|bandB,2026-11-28,401926218,spread,Tennessee Tech -3.5,away,2198,2635,Eastern Kentucky,Tennessee Tech,-3.5,-3.5,-110.0,DraftKings,2.35,-5.85,0.5,yes,2026-11-27T22:36:18+00:00,,,,,,,,open,bandB
 2026-11-28|401920310|spread|away,2026-11-28,401920310,spread,Alcorn State +28,away,59,2016,Georgia Tech,Alcorn State,28.0,28.0,-110.0,Fanatics,2.7,25.3,0.33,yes,2026-11-27T23:46:03+00:00,,,,,,,,open,
 2026-11-28|401920728|spread|away,2026-11-28,401920728,spread,Prairie View A&M +30.5,away,2294,2504,Iowa,Prairie View A&M,30.5,30.5,-110.0,DraftKings,3.4,27.1,0.33,yes,2026-11-27T23:46:03+00:00,,,,,,,,open,
-2026-11-28|401920775|spread|away|bandB,2026-11-28,401920775,spread,Vermont +1.5,away,2142,261,Colgate,Vermont,1.5,1.5,-117.0,DraftKings,2.31,-0.81,0.5,yes,2026-11-27T23:46:23+00:00,,,,,,,,open,bandB
+2026-11-28|401920775|spread|away|bandB,2026-11-28,401920775,spread,Vermont +1.5,away,2142,261,Colgate,Vermont,1.5,1.5,-117.0,DraftKings,2.31,-0.81,0.5,yes,2026-11-27T23:46:23+00:00,3.5,-2.0,-0.06999712412436032,63.0,58.0,L,-0.5,settled,bandB
 2026-11-28|401924779|total|under,2026-11-28,401924779,total,Under 151.5,under,2415,2363,Morgan State,Manhattan,151.5,151.5,-115.0,DraftKings,3.3,148.2,1.0,yes,2026-11-28T00:01:50+00:00,,,,,,,,open,
 2026-11-28|401921031|total|under,2026-11-28,401921031,total,Under 158.5,under,2427,290,UNC Asheville,Georgia Southern,158.5,158.5,-105.0,DraftKings,4.87,153.63,1.5,yes,2026-11-28T00:01:50+00:00,,,,,,,,open,
 2026-11-28|401919787|total|over,2026-11-28,401919787,total,Over 144.5,over,315,2330,Niagara,Le Moyne,144.5,144.5,-110.0,DraftKings,3.3,147.8,1.0,yes,2026-11-28T00:01:50+00:00,,,,,,,,open,
@@ -1274,3 +1274,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-29|401925821|spread|away,2026-11-29,401925821,spread,Western Carolina +13.5,away,2429,2717,Charlotte,Western Carolina,13.5,13.5,-115.0,FanDuel,2.86,10.64,0.44,yes,2026-11-28T19:52:17+00:00,,,,,,,,open,
 2026-11-29|401920722|total|over,2026-11-29,401920722,total,Over 148.5,over,2751,331,Wyoming,Eastern Washington,148.5,148.5,-110.0,FanDuel,4.41,152.91,1.5,yes,2026-11-28T19:52:17+00:00,,,,,,,,open,
 2026-11-29|401917552|total|under,2026-11-29,401917552,total,Under 148.5,under,24,2501,Stanford,Portland,148.5,148.5,-110.0,FanDuel,4.17,144.33,1.5,yes,2026-11-28T19:52:17+00:00,,,,,,,,open,
+2026-11-29|401920238|total|under,2026-11-29,401920238,total,Under 138.5,under,2026,159,App State,Dartmouth,138.5,138.5,-110.0,FanDuel,3.14,135.36,1.0,yes,2026-11-28T20:06:42+00:00,,,,,,,,open,
+2026-11-29|401925866|spread|away|bandB,2026-11-29,401925866,spread,IU Indianapolis +16.5,away,202,85,Tulsa,IU Indianapolis,16.5,16.5,-110.0,theScore Bet,2.46,14.04,0.5,yes,2026-11-28T20:06:56+00:00,,,,,,,,open,bandB
