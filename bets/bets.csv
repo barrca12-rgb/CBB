@@ -1268,3 +1268,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-28|401920890|total|under,2026-11-28,401920890,total,Under 157.5,under,2550,2561,Seton Hall,Siena,157.5,157.5,-105.0,BetMGM,5.07,152.43,2.0,yes,2026-11-28T16:12:06+00:00,,,,,,,,open,
 2026-11-28|401926212|total|over,2026-11-28,401926212,total,Over 155.5,over,2870,2747,Purdue Fort Wayne,Wofford,155.5,155.5,-105.0,theScore Bet,3.31,158.81,1.0,yes,2026-11-28T17:17:40+00:00,,,,,,,,open,
 2026-11-29|401911255|total|over,2026-11-29,401911255,total,Over 164.5,over,139,58,Saint Louis,South Florida,164.5,164.5,-110.0,FanDuel,3.36,167.86,1.0,yes,2026-11-28T18:22:22+00:00,,,,,,,,open,
+2026-11-29|401911255|spread|away|bandB,2026-11-29,401911255,spread,South Florida +5.5,away,139,58,Saint Louis,South Florida,5.5,5.5,-115.0,Fanatics,2.27,3.23,0.5,yes,2026-11-28T18:40:13+00:00,,,,,,,,open,bandB
