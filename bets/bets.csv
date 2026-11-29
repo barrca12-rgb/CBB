@@ -1299,3 +1299,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-29|401922254|spread|home,2026-11-29,401922254,spread,Florida State -27.5,home,52,2697,Florida State,West Florida,-27.5,-27.5,-110.0,FanDuel,2.69,30.19,0.48,yes,2026-11-29T00:42:01+00:00,,,,,,,,open,
 2026-11-29|401922213|total|over,2026-11-29,401922213,total,Over 146.5,over,2443,526,LSU New Orleans,Florida Gulf Coast,146.5,146.5,-110.0,FanDuel,3.91,150.41,1.0,yes,2026-11-29T00:42:01+00:00,,,,,,,,open,
 2026-11-29|401911348|total|over,2026-11-29,401911348,total,Over 153.5,over,2253,2916,Grand Canyon,Incarnate Word,153.5,153.5,-110.0,FanDuel,3.67,157.17,1.0,yes,2026-11-29T00:52:09+00:00,,,,,,,,open,
+2026-11-29|401929182|total|over,2026-11-29,401929182,total,Over 149.5,over,278,2571,Fresno State,South Dakota State,149.5,149.5,-105.0,theScore Bet,4.2,153.7,1.5,yes,2026-11-29T01:58:06+00:00,,,,,,,,open,
