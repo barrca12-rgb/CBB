@@ -1306,3 +1306,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-29|401919788|spread|home,2026-11-29,401919788,spread,Lafayette -4.5,home,322,2330,Lafayette,Le Moyne,-4.5,-4.5,-122.0,BetRivers,2.78,7.28,0.41,yes,2026-11-29T05:24:21+00:00,,,,,,,,open,
 2026-11-29|401921098|total|under,2026-11-29,401921098,total,Under 170.5,under,2032,242,Arkansas State,Rice,170.5,170.5,-110.0,FanDuel,3.95,166.55,0.93,yes,2026-11-29T05:56:47+00:00,,,,,,,,open,
 2026-11-29|401921192|spread|home,2026-11-29,401921192,spread,Bryant +0.5,home,2803,314,Bryant,Iona,0.5,0.5,-108.0,BetRivers,2.71,2.21,0.41,yes,2026-11-29T06:33:56+00:00,,,,,,,,open,
+2026-11-29|401928390|spread|away|bandB,2026-11-29,401928390,spread,Grambling +9.5,away,2572,2755,Southern Miss,Grambling,9.5,9.5,-110.0,theScore Bet,2.25,7.25,0.5,yes,2026-11-29T12:14:04+00:00,,,,,,,,open,bandB
