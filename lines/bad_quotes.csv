@@ -992,3 +992,5 @@ first_seen,date,game_id,market,side,book,number,price,median_others,books,reason
 2026-11-28T15:39:22+00:00,2026-11-28,401921031,spread,-,FanDuel,-1.5,,1.5,7,off-market
 2026-11-28T19:50:29+00:00,2026-11-28,401924913,total,-,Caesars,147.0,,150.5,7,off-market
 2026-11-29T00:08:34+00:00,2026-11-29,401925830,spread,-,BetMGM,1.5,,-1.5,6,off-market
+2026-11-29T00:41:48+00:00,2026-11-29,401926145,spread,-,BetMGM,1.5,,-1.5,5,off-market
+2026-11-29T00:41:48+00:00,2026-11-29,401916320,total,-,FanDuel,160.5,,164.25,3,off-market

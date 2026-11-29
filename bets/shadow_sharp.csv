@@ -1038,3 +1038,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-11-29|401929368|spread|home,2026-11-29,spread,Texas Southern +6.5,6.5,-115.0,2.62,0.48,,,True,0.5,2.12,True,,,,,6.0,0.5
 2026-11-29|401923306|total|over,2026-11-29,total,Over 135.5,135.5,-115.0,3.42,1.0,,,False,,,False,,,,,,
 2026-11-29|401911348|spread|away,2026-11-29,spread,Incarnate Word +34,34.0,-110.0,2.63,0.48,,,True,0.5,2.13,True,,,,,-33.5,0.5
+2026-11-29|401924764|spread|home,2026-11-29,spread,Fairfield -7.5,-7.5,-120.0,3.31,0.48,,,True,1.0,2.31,True,,,,,-8.5,1.0
+2026-11-29|401917905|spread|home,2026-11-29,spread,South Carolina Upstate +1.5,1.5,-120.0,3.02,0.48,,,True,2.5,0.52,False,,,,,-1.0,2.5
+2026-11-29|401922254|spread|home,2026-11-29,spread,Florida State -27.5,-27.5,-110.0,2.69,0.48,,,True,0.5,2.19,True,,,,,-28.0,0.5
+2026-11-29|401922213|total|over,2026-11-29,total,Over 146.5,146.5,-110.0,3.91,1.0,,,True,1.0,2.91,True,147.5,1.0,,,147.5,1.0
