@@ -1546,3 +1546,14 @@ bf289706fa894d4f8f8a713c4c5ee8d95476ab5f28dd4e8639e52457a5843245  cbb/odds_api.p
 ```
 f6788be4a6f10c477f9d383688173547c4247c8ca2706d75bf69428ba559da94  data/team_aliases.csv
 ```
+
+## 2026-11-29: one more Odds API team name
+
+- **Why:** the Nov 29 14:30 UTC card pull listed "Loyola (Chi) Ramblers" as unmatched, so Loyola Chicago's games had no lines.
+- **Change (`data/team_aliases.csv`):** 1 row, source oddsapi, ESPN id 2350 (checked through `odds_api._lookup()`).
+- **Effect:** that team's games get lines again. Model, thresholds, stakes unchanged. Covered by the Nov 24 Discord note.
+- **New fingerprint:**
+
+```
+1a9b036af27086897271be7c5228519254091f40f940c1852b7dd25f12bdb38e  data/team_aliases.csv
+```
