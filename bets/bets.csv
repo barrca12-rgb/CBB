@@ -1292,3 +1292,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-29|401922232|total|over,2026-11-29,401922232,total,Over 159.5,over,248,2511,Houston,Queens University,159.5,159.5,-105.0,DraftKings,3.85,163.35,1.0,yes,2026-11-28T23:53:21+00:00,,,,,,,,open,
 2026-11-29|401929368|spread|home,2026-11-29,401929368,spread,Texas Southern +6.5,home,2640,2627,Texas Southern,Tarleton State,6.5,6.5,-115.0,BetMGM,2.62,-3.88,0.48,yes,2026-11-28T23:53:21+00:00,,,,,,,,open,
 2026-11-29|401920869|spread|away|bandB,2026-11-29,401920869,spread,NJIT +10,away,2529,2885,Sacred Heart,NJIT,10.0,10.0,-110.0,Fanatics,2.16,7.84,0.5,yes,2026-11-28T23:53:41+00:00,,,,,,,,open,bandB
+2026-11-29|401923306|total|over,2026-11-29,401923306,total,Over 135.5,over,311,315,Maine,Niagara,135.5,135.5,-115.0,theScore Bet,3.42,138.92,1.0,yes,2026-11-29T00:08:57+00:00,,,,,,,,open,
+2026-11-29|401911348|spread|away,2026-11-29,401911348,spread,Incarnate Word +34,away,2253,2916,Grand Canyon,Incarnate Word,34.0,34.0,-110.0,Fanatics,2.63,31.37,0.48,yes,2026-11-29T00:08:57+00:00,,,,,,,,open,
