@@ -1270,7 +1270,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-29|401911255|total|over,2026-11-29,401911255,total,Over 164.5,over,139,58,Saint Louis,South Florida,164.5,164.5,-110.0,FanDuel,3.36,167.86,1.0,yes,2026-11-28T18:22:22+00:00,,,,,,,,open,
 2026-11-29|401911255|spread|away|bandB,2026-11-29,401911255,spread,South Florida +5.5,away,139,58,Saint Louis,South Florida,5.5,5.5,-115.0,Fanatics,2.27,3.23,0.5,yes,2026-11-28T18:40:13+00:00,,,,,,,,open,bandB
 2026-11-28|401921158|total|over,2026-11-28,401921158,total,Over 142.5,over,2448,2169,North Carolina A&T,Delaware State,142.5,142.5,-105.0,DraftKings,3.83,146.33,1.0,yes,2026-11-28T18:57:43+00:00,142.5,0.0,0.0,72.0,61.0,L,-1.0,settled,
-2026-11-29|401920280|total|over,2026-11-29,401920280,total,Over 137.5,over,82,2099,UIC,Canisius,137.5,137.5,-105.0,FanDuel,3.23,140.73,1.0,yes,2026-11-28T19:35:13+00:00,,,,,,,,open,
+2026-11-29|401920280|total|over,2026-11-29,401920280,total,Over 137.5,over,82,2099,UIC,Canisius,137.5,137.5,-105.0,FanDuel,3.23,140.73,1.0,yes,2026-11-28T19:35:13+00:00,137.5,0.0,0.0,83.0,66.0,W,0.952,settled,
 2026-11-29|401925821|spread|away,2026-11-29,401925821,spread,Western Carolina +13.5,away,2429,2717,Charlotte,Western Carolina,13.5,13.5,-115.0,FanDuel,2.86,10.64,0.44,yes,2026-11-28T19:52:17+00:00,,,,,,,,open,
 2026-11-29|401920722|total|over,2026-11-29,401920722,total,Over 148.5,over,2751,331,Wyoming,Eastern Washington,148.5,148.5,-110.0,FanDuel,4.41,152.91,1.5,yes,2026-11-28T19:52:17+00:00,,,,,,,,open,
 2026-11-29|401917552|total|under,2026-11-29,401917552,total,Under 148.5,under,24,2501,Stanford,Portland,148.5,148.5,-110.0,FanDuel,4.17,144.33,1.5,yes,2026-11-28T19:52:17+00:00,,,,,,,,open,
