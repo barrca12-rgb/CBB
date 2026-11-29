@@ -1274,7 +1274,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-29|401925821|spread|away,2026-11-29,401925821,spread,Western Carolina +13.5,away,2429,2717,Charlotte,Western Carolina,13.5,13.5,-115.0,FanDuel,2.86,10.64,0.44,yes,2026-11-28T19:52:17+00:00,,,,,,,,open,
 2026-11-29|401920722|total|over,2026-11-29,401920722,total,Over 148.5,over,2751,331,Wyoming,Eastern Washington,148.5,148.5,-110.0,FanDuel,4.41,152.91,1.5,yes,2026-11-28T19:52:17+00:00,,,,,,,,open,
 2026-11-29|401917552|total|under,2026-11-29,401917552,total,Under 148.5,under,24,2501,Stanford,Portland,148.5,148.5,-110.0,FanDuel,4.17,144.33,1.5,yes,2026-11-28T19:52:17+00:00,,,,,,,,open,
-2026-11-29|401920238|total|under,2026-11-29,401920238,total,Under 138.5,under,2026,159,App State,Dartmouth,138.5,138.5,-110.0,FanDuel,3.14,135.36,1.0,yes,2026-11-28T20:06:42+00:00,,,,,,,,open,
+2026-11-29|401920238|total|under,2026-11-29,401920238,total,Under 138.5,under,2026,159,App State,Dartmouth,138.5,138.5,-110.0,FanDuel,3.14,135.36,1.0,yes,2026-11-28T20:06:42+00:00,137.5,1.0,0.024163526633169896,85.0,84.0,L,-1.0,settled,
 2026-11-29|401925866|spread|away|bandB,2026-11-29,401925866,spread,IU Indianapolis +16.5,away,202,85,Tulsa,IU Indianapolis,16.5,16.5,-110.0,theScore Bet,2.46,14.04,0.5,yes,2026-11-28T20:06:56+00:00,,,,,,,,open,bandB
 2026-11-29|401921288|total|over,2026-11-29,401921288,total,Over 135.5,over,107,160,Holy Cross,New Hampshire,135.5,135.5,-115.0,theScore Bet,4.27,139.77,1.5,yes,2026-11-28T20:20:59+00:00,,,,,,,,open,
 2026-11-29|401925821|total|over,2026-11-29,401925821,total,Over 143.5,over,2429,2717,Charlotte,Western Carolina,143.5,143.5,-115.0,theScore Bet,3.83,147.33,1.0,yes,2026-11-28T20:20:59+00:00,,,,,,,,open,
