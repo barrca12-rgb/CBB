@@ -1303,3 +1303,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-11-29|401926869|total|over,2026-11-29,401926869,total,Over 157.5,over,204,270,Oregon State,Milwaukee,157.5,157.5,-115.0,BetRivers,3.34,160.84,0.91,yes,2026-11-29T03:54:52+00:00,,,,,,,,open,
 2026-11-29|401929182|spread|home|bandB,2026-11-29,401929182,spread,Fresno State -2,home,278,2571,Fresno State,South Dakota State,-2.0,-2.0,-110.0,Caesars,2.08,4.08,0.5,yes,2026-11-29T04:12:09+00:00,,,,,,,,open,bandB
 2026-11-29|401929182|spread|home,2026-11-29,401929182,spread,Fresno State -1.5,home,278,2571,Fresno State,South Dakota State,-1.5,-1.5,-120.0,theScore Bet,2.58,4.08,0.41,yes,2026-11-29T04:35:40+00:00,,,,,,,,open,
+2026-11-29|401919788|spread|home,2026-11-29,401919788,spread,Lafayette -4.5,home,322,2330,Lafayette,Le Moyne,-4.5,-4.5,-122.0,BetRivers,2.78,7.28,0.41,yes,2026-11-29T05:24:21+00:00,,,,,,,,open,
