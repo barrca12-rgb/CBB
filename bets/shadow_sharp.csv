@@ -1042,3 +1042,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-11-29|401917905|spread|home,2026-11-29,spread,South Carolina Upstate +1.5,1.5,-120.0,3.02,0.48,,,True,2.5,0.52,False,,,,,-1.0,2.5
 2026-11-29|401922254|spread|home,2026-11-29,spread,Florida State -27.5,-27.5,-110.0,2.69,0.48,,,True,0.5,2.19,True,,,,,-28.0,0.5
 2026-11-29|401922213|total|over,2026-11-29,total,Over 146.5,146.5,-110.0,3.91,1.0,,,True,1.0,2.91,True,147.5,1.0,,,147.5,1.0
+2026-11-29|401911348|total|over,2026-11-29,total,Over 153.5,153.5,-110.0,3.67,1.0,,,True,0.5,3.17,True,,,,,154.0,0.5
