@@ -1004,3 +1004,4 @@ first_seen,date,game_id,market,side,book,number,price,median_others,books,reason
 2026-11-29T04:53:19+00:00,2026-11-29,401918456,total,-,BetRivers,162.5,,159.5,7,off-market
 2026-11-29T09:30:57+00:00,2026-11-29,401920776,spread,-,BetMGM,1.5,,-1.5,7,off-market
 2026-11-29T12:13:29+00:00,2026-11-29,401929182,total,-,Fanatics,139.5,,149.5,7,off-market
+2026-11-29T13:05:43+00:00,2026-11-29,401926145,spread,-,FanDuel,-1.5,,1.5,6,off-market
