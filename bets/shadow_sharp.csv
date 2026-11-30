@@ -1066,3 +1066,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-01|401906785|spread|away,2026-12-01,spread,Boston College +10.5,10.5,-110.0,3.17,0.6,,,True,0.5,2.67,True,,,,,-10.0,0.5
 2026-12-01|401921778|total|over,2026-12-01,total,Over 144.5,144.5,-110.0,3.43,1.0,,,True,-1.0,4.43,True,,,,,143.5,-1.0
 2026-12-01|401921876|spread|home,2026-12-01,spread,Northwestern +6.5,6.5,-120.0,3.48,0.6,,,True,0.5,2.98,True,,,,,6.0,0.5
+2026-12-01|401920683|spread|away,2026-12-01,spread,Columbia +29.5,29.5,-111.0,4.17,0.9,,,True,1.0,3.17,True,,,,,-28.5,1.0
+2026-12-01|401920683|total|over,2026-12-01,total,Over 152.5,152.5,-115.0,4.75,1.5,,,True,0.0,4.75,True,,,,,152.5,0.0
+2026-12-01|401909507|spread|away,2026-12-01,spread,North Alabama +27.5,27.5,-110.0,3.33,0.6,,,True,0.0,3.33,True,,,,,-27.5,0.0
+2026-12-01|401909507|total|over,2026-12-01,total,Over 137.5,137.5,-105.0,4.23,1.5,,,True,-1.0,5.23,True,,,,,136.5,-1.0
