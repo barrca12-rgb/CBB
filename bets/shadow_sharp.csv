@@ -1075,3 +1075,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-01|401909731|total|under,2026-12-01,total,Under 155.5,155.5,-110.0,4.29,1.5,,,True,0.5,3.79,True,,,,,155.0,0.5
 2026-12-01|401911339|spread|away,2026-12-01,spread,Denver +1.5,1.5,100.0,3.06,0.6,,,True,0.0,3.06,True,,,,,-1.5,0.0
 2026-12-01|401909731|spread|away,2026-12-01,spread,Wake Forest +11.5,11.5,-118.0,2.64,0.6,,,True,1.0,1.64,False,,,,,-10.5,1.0
+2026-12-01|401911525|total|under,2026-12-01,total,Under 151,151.0,-110.0,3.13,1.0,,,True,0.5,2.63,True,,,,,150.5,0.5
