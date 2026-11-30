@@ -1,0 +1,15 @@
+sequential CLV reads through 2026-11-29 (2026-11-30 19:42 UTC); closing history: 1294 pulls
+
+lineup v2 vs v1, spreads
+  games where picks differ: 282; with a close for every pick: 254; no close: 28
+  result vs the close, lineup v2 side minus v1 side per differing game: -0.11 pts over 254 settled games (condition 1: must be >= 0 at a decision read)
+  lineup v2 minus v1 CLV per differing game: +0.090 pts (date-clustered SE 0.164); z = +0.54; interim boundary |z| >= 3.29 (Haybittle-Peto, max 18 interim looks): not crossed
+  lineup v2-only picks 156, v1-only 87, opposite sides 11; dates 28
+
+E2 vs v1, totals
+  games where picks differ: 554; with a close for every pick: 522; no close: 32
+  result vs the close, E2 side minus v1 side per differing game: -0.51 pts over 521 settled games (condition 1: must be >= 0 at a decision read)
+  E2 minus v1 CLV per differing game: -1.364 pts (date-clustered SE 0.145); z = -9.41; interim boundary |z| >= 3.29 (Haybittle-Peto, max 18 interim looks): CROSSED
+  E2-only picks 59, v1-only 462, opposite sides 1; dates 29
+
+a crossing is a proposal only (Amendment 3 / research/e2_shadow/PLAN.md): Chad's approval, a MODEL_FREEZE entry and a Discord note; nothing live changes by itself.
