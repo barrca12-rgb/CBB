@@ -2,6 +2,27 @@
 
 Dated findings from each review, newest first. "Nothing new" is a valid entry.
 
+## 2026-11-30: weekly review (Nov 23-29)
+
+- **Main 163-121, +24.13u staked (+25.75u flat), line move +1.60** (backtest +0.95; last week +1.78), the best week of
+  the season on units. Band B 33-33 (-1.67u, move +1.09).
+- **Most notable: neutral-site games.** Week: neutral 83-46-1, +28.85u flat, Pinnacle CLV +6.29% vs other games
+  80-75, -3.10u, +1.40%. Season: neutral 126-90-2, CLV +4.82% (n 207) vs 450-379-4, +2.52% (n 798). Holiday
+  tournaments carried the week. E2's neutral-site totals term failed, so this looks like soft early lines, not a
+  missing model input. New backlog lead #11.
+- **Outside the backtest range:**
+  - Spread favorites 50.9% (27-26) for a third week; season 50.7% vs backtest 56.2%. Underdogs 57.6%.
+  - Totals flipped again: Unders 65.4% (+26.44u, move +2.70), Overs 49.5% (-6.91u, move +0.75).
+  - Plays posted under 6 hours before tip 9-14 (39.1%, -6.99u, move +0.07); 6-18 hours recovered to 62.7% (season
+    still 49.2%, lead #9).
+  - Books: BetMGM 9-14 and BetRivers 5-11 this week. Season main plays at BetRivers 10-24 and BetMGM 28-34; their
+    mean Pinnacle CLV is positive (+1.05, +1.24) but only 47% and 39% of plays beat the close, vs 53% overall. New
+    backlog lead #12.
+  - Spreads 7-14.5 points 65.1% (28-15); under 7 still weak on the season (49.0%, -13.75u, lead #8).
+- **All games vs the close (284):** totals gap +0.36 (backtest +0.68); margins +0.21 (backtest +0.18). In line.
+- **Ops:** Loyola Chicago had no lines on Nov 29 morning (Odds API name "Loyola (Chi) Ramblers"); alias added, MODEL_FREEZE
+  entry. 2 plays on Nov 25 without a primary close (books pulled the lines before the close window).
+
 ## 2026-11-24: sharp-market shadow forward read (does not pass)
 
 - Flagged (sharp line up, model 2+ off it): 321 plays, 189-131-1, +41.71u flat, Pinnacle CLV +2.58%, 53% beat the
