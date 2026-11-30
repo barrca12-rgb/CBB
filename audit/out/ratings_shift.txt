@@ -1,12 +1,13 @@
-Complete-ratings rule, weekly read (main plays, through 2026-11-22; rule OFF)
+Complete-ratings rule, weekly read (main plays, through 2026-11-29; rule OFF)
                                      plays      W-L  units  with close  avg CLV beat close
 group                                                                                     
-early, NOT qualifying next morning     141    76-63   8.71         140     1.60        70%
-early, still qualifies next morning    494  259-232   8.88         492     1.66        71%
-logged on game day (rule's timing)     100    59-41  25.69          91     0.20        36%
+early, NOT qualifying next morning      42    24-17   8.08          42     1.26        74%
+early, no morning card                 716  381-330  27.05         713     1.67        71%
+early, still qualifies next morning    127    75-52  12.26         126     1.98        70%
+logged on game day (rule's timing)     135    77-58  20.02         125     0.28        37%
 
 By market, plays the rule would have blocked:
         plays    W-L  units  with close  avg CLV beat close
 group                                                      
-spread     41  23-18   2.58          41     0.88        63%
-total     100  53-45   6.13          99     1.90        73%
+spread     12    4-7  -1.44          12     1.38        83%
+total      30  20-10   9.52          30     1.22        70%

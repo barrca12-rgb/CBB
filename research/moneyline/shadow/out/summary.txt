@@ -1,9 +1,9 @@
-Spread plays (v1 and band B, not void): 549
+Spread plays (v1 and band B, not void): 714
   logged before the price log started (kept out of the reads): 3
-  moneyline on our side quoted at the play's book when logged: 58% of 546
+  moneyline on our side quoted at the play's book when logged: 58% of 711
 
 Graded plays recorded after the price log started:
    group  plays  ML units (book)  ML ROI % (book)  ML CLV pp (book)  ML units (best)  ML ROI % (best)  ML CLV pp (best)  spread units  spread ROI %
-     all    532           -77.67            -25.4              1.61          -136.04            -32.4              1.46         -0.36          -0.1
-favorite    236           -16.25            -10.4              1.97           -17.62             -9.2              1.83        -11.67          -5.0
-underdog    296           -61.42            -40.9              1.24          -118.42            -51.7              1.15         11.31           3.8
+     all    705           -84.89            -20.9              1.82          -142.92            -25.4              1.72          8.27           1.2
+favorite    291           -18.81            -10.2              2.03           -20.49             -8.6              1.93        -14.08          -4.9
+underdog    414           -66.08            -29.9              1.64          -122.43            -37.7              1.56         22.35           5.4

@@ -1,11 +1,11 @@
-Opener favorite moneylines (EV +5% at Phi(margin / 11), first price at a book): 474 qualifying quotes, 148 game-sides, 44 graded
-  first qualifying quote per game-side: {'bets': 44, 'win %': np.float64(52.3), 'exp win %': np.float64(70.8), 'avg price': -160.0, 'units': -8.7, 'ROI %': -19.77, '95% lo': -41.63, '95% hi': 6.48}; mean moneyline CLV +1.61 pp on 44
+Opener favorite moneylines (EV +5% at Phi(margin / 11), first price at a book): 624 qualifying quotes, 204 game-sides, 80 graded
+  first qualifying quote per game-side: {'bets': 80, 'win %': np.float64(55.0), 'exp win %': np.float64(69.7), 'avg price': -168.0, 'units': -11.3, 'ROI %': -14.17, '95% lo': -31.8, '95% hi': 4.34}; mean moneyline CLV +1.33 pp on 80
   every qualifying quote, by book:
         book  bets  win %  exp win %  avg price  units  ROI %  95% lo  95% hi
-      BetMGM    18   55.6       72.2     -190.0   -2.8 -15.42  -51.89   13.34
-   BetRivers    16   50.0       71.6     -178.0   -4.0 -25.27  -77.04   16.24
-     Caesars    32   53.1       71.5     -190.0   -6.8 -21.19  -69.56   20.73
-  DraftKings    21   52.4       71.7     -175.0   -4.1 -19.53  -45.74    7.91
-     FanDuel    20   50.0       69.0     -153.0   -4.8 -23.82  -58.77   15.74
-    Fanatics    14   50.0       73.8     -202.0   -3.5 -24.73  -66.50   17.62
-theScore Bet    29   58.6       72.9     -185.0   -3.5 -12.00  -46.98   24.26
+      BetMGM    28   57.1       72.1     -190.0   -3.6 -12.94  -36.34    9.98
+   BetRivers    24   58.3       72.2     -188.0   -3.5 -14.53  -53.61   15.81
+     Caesars    55   56.4       70.5     -190.0   -7.8 -14.12  -43.27   13.35
+  DraftKings    33   57.6       70.6     -175.0   -3.1  -9.30  -33.92   14.50
+     FanDuel    27   55.6       69.1     -152.0   -4.1 -15.20  -46.62   17.17
+    Fanatics    16   56.2       74.4     -202.0   -2.6 -16.08  -53.82   24.97
+theScore Bet    52   61.5       71.3     -185.0   -3.5  -6.70  -29.26   13.58
