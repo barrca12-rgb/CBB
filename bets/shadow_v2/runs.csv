@@ -4930,3 +4930,4 @@ run_at,games,teams_with_adjustment,signals,error
 2026-12-01T10:05:05+00:00,359,0,0,no adjustments: HTTP Error 618: jwt:expired
 2026-12-01T10:15:12+00:00,359,365,0,
 2026-12-01T10:28:02+00:00,359,625,1,
+2026-12-01T10:47:11+00:00,359,365,0,
