@@ -1094,3 +1094,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-01|401925689|total|over,2026-12-01,total,Over 150.5,150.5,-110.0,3.01,1.0,,,True,0.0,3.01,True,,,,,150.5,0.0
 2026-12-01|401909528|spread|away,2026-12-01,spread,Wagner +36.5,36.5,-102.0,3.07,0.59,,,True,0.5,2.57,True,,,,,-36.0,0.5
 2026-12-01|401925734|spread|away,2026-12-01,spread,Mississippi Valley State +44.5,44.5,-110.0,3.69,0.89,,,True,0.0,3.69,True,,,,,-44.5,0.0
+2026-12-01|401926822|total|over,2026-12-01,total,Over 130.5,130.5,-110.0,3.49,1.0,,,True,1.0,2.49,True,130.5,0.0,131.5,1.0,131.0,0.5
