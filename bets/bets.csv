@@ -1370,3 +1370,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-02|401919203|total|over,2026-12-02,401919203,total,Over 155.5,over,2870,2174,Purdue Fort Wayne,Detroit Mercy,155.5,155.5,-115.0,FanDuel,4.88,160.38,1.5,yes,2026-12-01T20:18:45+00:00,,,,,,,,open,
 2026-12-02|401920430|total|over,2026-12-02,401920430,total,Over 151.5,over,258,96,Virginia,Kentucky,151.5,151.5,-115.0,FanDuel,3.41,154.91,1.0,yes,2026-12-01T20:18:45+00:00,,,,,,,,open,
 2026-12-02|401906795|spread|home|bandB,2026-12-02,401906795,spread,Mississippi State -12.5,home,344,59,Mississippi State,Georgia Tech,-12.5,-12.5,-110.0,FanDuel,2.46,14.96,0.5,yes,2026-12-01T20:19:04+00:00,,,,,,,,open,bandB
+2026-12-02|401906795|total|under,2026-12-02,401906795,total,Under 160.5,under,344,59,Mississippi State,Georgia Tech,160.5,160.5,-110.0,FanDuel,3.02,157.48,1.0,yes,2026-12-01T20:36:23+00:00,,,,,,,,open,
