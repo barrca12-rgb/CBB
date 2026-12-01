@@ -1392,3 +1392,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-02|401911036|spread|away,2026-12-02,401911036,spread,Buffalo +9.5,away,2711,2084,Western Michigan,Buffalo,9.5,9.5,-110.0,DraftKings,2.99,6.51,0.61,yes,2026-12-01T21:39:58+00:00,,,,,,,,open,
 2026-12-02|401917921|spread|away,2026-12-02,401917921,spread,Central Arkansas +33.5,away,248,2110,Houston,Central Arkansas,33.5,33.5,-105.0,DraftKings,2.9,30.6,0.61,yes,2026-12-01T21:39:58+00:00,,,,,,,,open,
 2026-12-02|401921066|spread|away,2026-12-02,401921066,spread,UNLV +1.5,away,2539,2439,San Francisco,UNLV,1.5,1.5,-112.0,DraftKings,4.66,-3.16,1.22,yes,2026-12-01T21:39:58+00:00,,,,,,,,open,
+2026-12-01|401911819|total|over,2026-12-01,401911819,total,Over 148.5,over,2678,2430,VMI,UNC Greensboro,148.5,148.5,-105.0,BetMGM,4.67,153.17,1.5,yes,2026-12-01T22:08:50+00:00,,,,,,,,open,

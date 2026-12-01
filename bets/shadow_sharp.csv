@@ -1116,3 +1116,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-02|401911036|spread|away,2026-12-02,spread,Buffalo +9.5,9.5,-110.0,2.99,0.61,,,True,0.5,2.49,True,,,,,-9.0,0.5
 2026-12-02|401917921|spread|away,2026-12-02,spread,Central Arkansas +33.5,33.5,-105.0,2.9,0.61,,,True,0.0,2.9,True,,,,,-33.5,0.0
 2026-12-02|401921066|spread|away,2026-12-02,spread,UNLV +1.5,1.5,-112.0,4.66,1.22,,,True,1.5,3.16,True,,,,,0.0,1.5
+2026-12-01|401911819|total|over,2026-12-01,total,Over 148.5,148.5,-105.0,4.67,1.5,,,True,0.0,4.67,True,148.5,0.0,147.5,-1.0,148.0,-0.5
