@@ -1347,3 +1347,6 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-01|401917554|total|under,2026-12-01,401917554,total,Under 144.5,under,2608,2275,Saint Mary's,Hofstra,144.5,144.5,-110.0,DraftKings,3.95,140.55,1.0,yes,2026-12-01T00:09:59+00:00,,,,,,,,open,
 2026-12-01|401917553|total|under,2026-12-01,401917553,total,Under 145,under,2547,2450,Seattle U,Norfolk State,145.0,145.0,-110.0,Fanatics,5.59,139.41,2.0,yes,2026-12-01T00:09:59+00:00,,,,,,,,open,
 2026-12-01|401917553|spread|away|bandB,2026-12-01,401917553,spread,Norfolk State +20.5,away,2547,2450,Seattle U,Norfolk State,20.5,20.5,-110.0,FanDuel,2.13,18.37,0.5,yes,2026-12-01T00:10:15+00:00,,,,,,,,open,bandB
+2026-11-30|401919737|total|over,2026-11-30,401919737,total,Over 132.5,over,339,2130,Evansville,Chicago State,132.5,132.5,-114.0,BetRivers,3.68,136.18,1.0,yes,2026-12-01T00:21:00+00:00,,,,,,,,open,
+2026-12-01|401909744|spread|home,2026-12-01,401909744,spread,Arizona -33.5,home,12,2443,Arizona,LSU New Orleans,-33.5,-33.5,-115.0,FanDuel,4.25,37.75,0.9,yes,2026-12-01T00:22:34+00:00,,,,,,,,open,
+2026-12-01|401909744|total|over,2026-12-01,401909744,total,Over 160.5,over,12,2443,Arizona,LSU New Orleans,160.5,160.5,-115.0,FanDuel,7.26,167.76,2.0,yes,2026-12-01T00:22:34+00:00,,,,,,,,open,
