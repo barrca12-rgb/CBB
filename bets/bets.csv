@@ -1342,3 +1342,8 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-01|401909731|spread|away,2026-12-01,401909731,spread,Wake Forest +11.5,away,99,154,LSU,Wake Forest,11.5,11.5,-118.0,DraftKings,2.64,8.86,0.6,yes,2026-11-30T21:33:03+00:00,,,,,,,,open,
 2026-12-01|401911525|total|under,2026-12-01,401911525,total,Under 151,under,302,2501,UC Davis,Portland,151.0,151.0,-110.0,Fanatics,3.13,147.87,1.0,yes,2026-11-30T21:46:34+00:00,,,,,,,,open,
 2026-12-01|401912712|spread|home,2026-12-01,401912712,spread,North Carolina +1.5,home,153,8,North Carolina,Arkansas,1.5,1.5,-110.0,Caesars,2.67,1.17,0.6,yes,2026-11-30T23:54:44+00:00,,,,,,,,open,
+2026-12-01|401925814|spread|home,2026-12-01,401925814,spread,La Salle -3.5,home,2325,2747,La Salle,Wofford,-3.5,-3.5,-105.0,theScore Bet,2.78,6.28,0.6,yes,2026-12-01T00:09:59+00:00,,,,,,,,open,
+2026-12-01|401911339|total|under,2026-12-01,401911339,total,Under 163.5,under,2005,2172,Air Force,Denver,163.5,163.5,-110.0,Caesars,3.63,159.87,1.0,yes,2026-12-01T00:09:59+00:00,,,,,,,,open,
+2026-12-01|401917554|total|under,2026-12-01,401917554,total,Under 144.5,under,2608,2275,Saint Mary's,Hofstra,144.5,144.5,-110.0,DraftKings,3.95,140.55,1.0,yes,2026-12-01T00:09:59+00:00,,,,,,,,open,
+2026-12-01|401917553|total|under,2026-12-01,401917553,total,Under 145,under,2547,2450,Seattle U,Norfolk State,145.0,145.0,-110.0,Fanatics,5.59,139.41,2.0,yes,2026-12-01T00:09:59+00:00,,,,,,,,open,
+2026-12-01|401917553|spread|away|bandB,2026-12-01,401917553,spread,Norfolk State +20.5,away,2547,2450,Seattle U,Norfolk State,20.5,20.5,-110.0,FanDuel,2.13,18.37,0.5,yes,2026-12-01T00:10:15+00:00,,,,,,,,open,bandB
