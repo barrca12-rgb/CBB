@@ -1373,3 +1373,12 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-02|401906795|total|under,2026-12-02,401906795,total,Under 160.5,under,344,59,Mississippi State,Georgia Tech,160.5,160.5,-110.0,FanDuel,3.02,157.48,1.0,yes,2026-12-01T20:36:23+00:00,,,,,,,,open,
 2026-12-02|401923264|total|under,2026-12-02,401923264,total,Under 168.5,under,2229,2226,Florida International,Florida Atlantic,168.5,168.5,-110.0,FanDuel,3.17,165.33,1.0,yes,2026-12-01T20:52:58+00:00,,,,,,,,open,
 2026-12-02|401911034|total|over,2026-12-02,401911034,total,Over 153.5,over,193,2117,Miami (OH),Central Michigan,153.5,153.5,-110.0,FanDuel,4.21,157.71,1.5,yes,2026-12-01T20:52:58+00:00,,,,,,,,open,
+2026-12-02|401926735|total|under,2026-12-02,401926735,total,Under 147.5,under,2198,2630,Eastern Kentucky,UT Martin,147.5,147.5,-105.0,FanDuel,6.58,140.92,2.0,yes,2026-12-01T21:08:54+00:00,,,,,,,,open,
+2026-12-02|401911038|spread|away,2026-12-02,401911038,spread,Toledo +4.5,away,195,2649,Ohio,Toledo,4.5,4.5,-102.0,FanDuel,3.11,1.39,0.61,yes,2026-12-01T21:08:54+00:00,,,,,,,,open,
+2026-12-02|401919022|spread|home,2026-12-02,401919022,spread,UAB -4.5,home,5,2535,UAB,Samford,-4.5,-4.5,-110.0,Caesars,3.12,7.62,0.61,yes,2026-12-01T21:08:54+00:00,,,,,,,,open,
+2026-12-02|401917921|total|over,2026-12-02,401917921,total,Over 141.5,over,248,2110,Houston,Central Arkansas,141.5,141.5,-115.0,FanDuel,3.99,145.49,1.0,yes,2026-12-01T21:08:54+00:00,,,,,,,,open,
+2026-12-02|401925822|total|over,2026-12-02,401925822,total,Over 152.5,over,2429,232,Charlotte,Charleston,152.5,152.5,-110.0,FanDuel,3.96,156.46,1.0,yes,2026-12-01T21:08:54+00:00,,,,,,,,open,
+2026-12-02|401917556|total|over,2026-12-02,401917556,total,Over 158.5,over,2541,278,Santa Clara,Fresno State,158.5,158.5,-110.0,FanDuel,6.02,164.52,2.0,yes,2026-12-01T21:08:54+00:00,,,,,,,,open,
+2026-12-02|401926735|spread|home|bandB,2026-12-02,401926735,spread,Eastern Kentucky +3.5,home,2198,2630,Eastern Kentucky,UT Martin,3.5,3.5,-105.0,Caesars,2.01,-1.49,0.5,yes,2026-12-01T21:09:18+00:00,,,,,,,,open,bandB
+2026-12-02|401920239|spread|home|bandB,2026-12-02,401920239,spread,Davidson -14.5,home,2166,159,Davidson,Dartmouth,-14.5,-14.5,-110.0,FanDuel,2.29,16.79,0.5,yes,2026-12-01T21:09:18+00:00,,,,,,,,open,bandB
+2026-12-02|401911036|spread|away|bandB,2026-12-02,401911036,spread,Buffalo +9,away,2711,2084,Western Michigan,Buffalo,9.0,9.0,-105.0,Fanatics,2.49,6.51,0.5,yes,2026-12-01T21:09:18+00:00,,,,,,,,open,bandB
