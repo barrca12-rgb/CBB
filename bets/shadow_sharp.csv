@@ -1146,3 +1146,5 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-02|401902283|spread|away,2026-12-02,spread,Presbyterian +20.5,20.5,-110.0,2.53,0.77,,,True,1.0,1.53,False,,,,,-19.5,1.0
 2026-12-02|401906795|spread|home,2026-12-02,spread,Mississippi State -12.5,-12.5,-113.0,2.76,0.77,,,True,1.0,1.76,False,-13.5,1.0,-13.5,1.0,-13.5,1.0
 2026-12-02|401909546|spread|away,2026-12-02,spread,Texas Southern +37,37.0,-110.0,2.52,0.77,,,True,1.0,1.52,False,-36.5,0.5,-36.0,1.0,-36.5,0.5
+2026-12-03|401919206|total|over,2026-12-03,total,Over 140.5,140.5,-115.0,3.96,0.94,,,True,0.5,3.46,True,,,,,141.0,0.5
+2026-12-03|401913416|spread|away,2026-12-03,spread,Eastern Washington +6.5,6.5,-105.0,2.57,0.8,,,True,1.0,1.57,False,,,,,-5.5,1.0
