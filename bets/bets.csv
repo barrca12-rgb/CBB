@@ -1437,3 +1437,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-02|401912216|total|over,2026-12-02,401912216,total,Over 143.5,over,120,44,Maryland,American University,143.5,143.5,-105.0,theScore Bet,3.71,147.21,0.94,yes,2026-12-02T23:09:52+00:00,,,,,,,,open,
 2026-12-02|401921032|total|under,2026-12-02,401921032,total,Under 155.5,under,2908,290,South Carolina Upstate,Georgia Southern,155.5,155.5,-109.0,DraftKings,5.2,150.3,1.88,yes,2026-12-02T23:23:09+00:00,,,,,,,,open,
 2026-12-02|401911035|total|over,2026-12-02,401911035,total,Over 145.5,over,2309,189,Kent State,Bowling Green,145.5,145.5,-105.0,theScore Bet,5.59,151.09,1.88,yes,2026-12-02T23:40:03+00:00,,,,,,,,open,
+2026-12-02|401919810|total|under,2026-12-02,401919810,total,Under 160.5,under,112358,172,Long Island University,Cornell,160.5,160.5,-110.0,Caesars,4.53,155.97,1.41,yes,2026-12-02T23:50:08+00:00,,,,,,,,open,
