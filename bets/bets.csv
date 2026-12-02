@@ -1329,8 +1329,8 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-01|401921778|total|over,2026-12-01,401921778,total,Over 144.5,over,218,222,Temple,Villanova,144.5,144.5,-110.0,FanDuel,3.43,147.93,1.0,yes,2026-11-30T19:35:54+00:00,,,,,,,,open,
 2026-12-01|401921876|spread|home,2026-12-01,401921876,spread,Northwestern +6.5,home,77,275,Northwestern,Wisconsin,6.5,6.5,-120.0,FanDuel,3.48,-3.02,0.6,yes,2026-11-30T19:35:54+00:00,,,,,,,,open,
 2026-12-01|401921873|spread|away|bandB,2026-12-01,401921873,spread,Rutgers +11.5,away,84,164,Indiana,Rutgers,11.5,11.5,-118.0,FanDuel,2.19,9.31,0.5,yes,2026-11-30T19:36:10+00:00,,,,,,,,open,bandB
-2026-12-01|401920683|spread|away,2026-12-01,401920683,spread,Columbia +29.5,away,2599,171,St. John's,Columbia,29.5,29.5,-111.0,DraftKings,4.17,25.33,0.9,yes,2026-11-30T20:09:54+00:00,,,,,,,,open,
-2026-12-01|401920683|total|over,2026-12-01,401920683,total,Over 152.5,over,2599,171,St. John's,Columbia,152.5,152.5,-115.0,DraftKings,4.75,157.25,1.5,yes,2026-11-30T20:09:54+00:00,,,,,,,,open,
+2026-12-01|401920683|spread|away,2026-12-01,401920683,spread,Columbia +29.5,away,2599,171,St. John's,Columbia,29.5,29.5,-111.0,DraftKings,4.17,25.33,0.9,yes,2026-11-30T20:09:54+00:00,26.5,3.0,0.10432203080282465,92.0,57.0,L,-0.9,settled,
+2026-12-01|401920683|total|over,2026-12-01,401920683,total,Over 152.5,over,2599,171,St. John's,Columbia,152.5,152.5,-115.0,DraftKings,4.75,157.25,1.5,yes,2026-11-30T20:09:54+00:00,155.5,3.0,0.07213729233996413,92.0,57.0,L,-1.5,settled,
 2026-12-01|401909507|spread|away,2026-12-01,401909507,spread,North Alabama +27.5,away,305,2453,DePaul,North Alabama,27.5,27.5,-110.0,DraftKings,3.33,24.17,0.6,yes,2026-11-30T20:09:54+00:00,,,,,,,,open,
 2026-12-01|401909507|total|over,2026-12-01,401909507,total,Over 137.5,over,305,2453,DePaul,North Alabama,137.5,137.5,-105.0,DraftKings,4.23,141.73,1.5,yes,2026-11-30T20:09:54+00:00,,,,,,,,open,
 2026-12-01|401906808|spread|away|bandB,2026-12-01,401906808,spread,Syracuse +5.5,away,201,183,Oklahoma,Syracuse,5.5,5.5,-117.0,DraftKings,2.18,3.32,0.5,yes,2026-11-30T20:10:15+00:00,,,,,,,,open,bandB
@@ -1392,7 +1392,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-02|401911036|spread|away,2026-12-02,401911036,spread,Buffalo +9.5,away,2711,2084,Western Michigan,Buffalo,9.5,9.5,-110.0,DraftKings,2.99,6.51,0.61,yes,2026-12-01T21:39:58+00:00,,,,,,,,open,
 2026-12-02|401917921|spread|away,2026-12-02,401917921,spread,Central Arkansas +33.5,away,248,2110,Houston,Central Arkansas,33.5,33.5,-105.0,DraftKings,2.9,30.6,0.61,yes,2026-12-01T21:39:58+00:00,,,,,,,,open,
 2026-12-02|401921066|spread|away,2026-12-02,401921066,spread,UNLV +1.5,away,2539,2439,San Francisco,UNLV,1.5,1.5,-112.0,DraftKings,4.66,-3.16,1.22,yes,2026-12-01T21:39:58+00:00,,,,,,,,open,
-2026-12-01|401911819|total|over,2026-12-01,401911819,total,Over 148.5,over,2678,2430,VMI,UNC Greensboro,148.5,148.5,-105.0,BetMGM,4.67,153.17,1.5,yes,2026-12-01T22:08:50+00:00,,,,,,,,open,
+2026-12-01|401911819|total|over,2026-12-01,401911819,total,Over 148.5,over,2678,2430,VMI,UNC Greensboro,148.5,148.5,-105.0,BetMGM,4.67,153.17,1.5,yes,2026-12-01T22:08:50+00:00,148.5,0.0,0.0,83.0,80.0,W,1.429,settled,
 2026-12-02|401911033|total|under,2026-12-02,401911033,total,Under 138.5,under,2006,2050,Akron,Ball State,138.5,138.5,-105.0,FanDuel,3.29,135.21,1.0,yes,2026-12-01T22:39:38+00:00,,,,,,,,open,
 2026-12-02|401918989|total|over,2026-12-02,401918989,total,Over 159.5,over,235,2296,Memphis,Jackson State,159.5,159.5,-110.0,theScore Bet,3.66,163.16,1.0,yes,2026-12-02T00:36:28+00:00,,,,,,,,open,
 2026-12-02|401920359|spread|home,2026-12-02,401920359,spread,New Hampshire +5.5,home,160,108,New Hampshire,Harvard,5.5,5.5,-120.0,theScore Bet,2.59,-2.91,0.64,yes,2026-12-02T00:36:28+00:00,,,,,,,,open,
@@ -1414,3 +1414,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-02|401925711|spread|home|bandB,2026-12-02,401925711,spread,South Carolina State +2.5,home,2569,2737,South Carolina State,Winthrop,2.5,2.5,-120.0,theScore Bet,2.32,-0.18,0.5,yes,2026-12-02T01:02:19+00:00,,,,,,,,open,bandB
 2026-12-02|401921032|spread|home|bandB,2026-12-02,401921032,spread,South Carolina Upstate +5.5,home,2908,290,South Carolina Upstate,Georgia Southern,5.5,5.5,-115.0,theScore Bet,2.04,-3.46,0.5,yes,2026-12-02T01:02:19+00:00,,,,,,,,open,bandB
 2026-12-02|401902283|spread|away|bandB,2026-12-02,401902283,spread,Presbyterian +20.5,away,2086,2506,Butler,Presbyterian,20.5,20.5,-115.0,theScore Bet,2.38,18.12,0.5,yes,2026-12-02T01:02:19+00:00,,,,,,,,open,bandB
+2026-12-02|401919738|spread|away,2026-12-02,401919738,spread,Chicago State +28.5,away,93,2130,Murray State,Chicago State,28.5,28.5,-114.0,DraftKings,2.99,25.51,0.61,yes,2026-12-02T01:33:22+00:00,,,,,,,,open,
