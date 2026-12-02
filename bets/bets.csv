@@ -1323,8 +1323,8 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-01|401906870|spread|home,2026-12-01,401906870,spread,Louisville -2.5,home,97,251,Louisville,Texas,-2.5,-2.5,-110.0,FanDuel,2.92,5.42,0.6,yes,2026-11-30T17:57:10+00:00,,,,,,,,open,
 2026-12-01|401906775|total|under,2026-12-01,401906775,total,Under 158.5,under,57,150,Florida,Duke,158.5,158.5,-110.0,FanDuel,4.36,154.14,1.5,yes,2026-11-30T17:57:10+00:00,,,,,,,,open,
 2026-12-01|401920383|total|under,2026-12-01,401920383,total,Under 151.5,under,259,145,Virginia Tech,Ole Miss,151.5,151.5,-105.0,DraftKings,3.72,147.78,1.0,yes,2026-11-30T18:25:05+00:00,,,,,,,,open,
-2026-12-01|401909710|spread|home|bandB,2026-12-01,401909710,spread,Missouri -5,home,142,221,Missouri,Pittsburgh,-5.0,-5.0,-110.0,Caesars,2.26,7.26,0.5,yes,2026-11-30T18:35:34+00:00,,,,,,,,open,bandB
-2026-12-01|401921874|total|under,2026-12-01,401921874,total,Under 132.5,under,2509,2294,Purdue,Iowa,132.5,132.5,-105.0,FanDuel,4.46,128.04,1.5,yes,2026-11-30T19:25:16+00:00,,,,,,,,open,
+2026-12-01|401909710|spread|home|bandB,2026-12-01,401909710,spread,Missouri -5,home,142,221,Missouri,Pittsburgh,-5.0,-5.0,-110.0,Caesars,2.26,7.26,0.5,yes,2026-11-30T18:35:34+00:00,-7.5,2.5,0.08724297620558874,61.0,74.0,L,-0.5,settled,bandB
+2026-12-01|401921874|total|under,2026-12-01,401921874,total,Under 132.5,under,2509,2294,Purdue,Iowa,132.5,132.5,-105.0,FanDuel,4.46,128.04,1.5,yes,2026-11-30T19:25:16+00:00,133.5,-1.0,-0.02416352663316984,66.0,67.0,L,-1.5,settled,
 2026-12-01|401906785|spread|away,2026-12-01,401906785,spread,Boston College +10.5,away,61,103,Georgia,Boston College,10.5,10.5,-110.0,FanDuel,3.17,7.33,0.6,yes,2026-11-30T19:35:54+00:00,8.5,2.0,0.06999712412436032,68.0,61.0,W,0.545,settled,
 2026-12-01|401921778|total|over,2026-12-01,401921778,total,Over 144.5,over,218,222,Temple,Villanova,144.5,144.5,-110.0,FanDuel,3.43,147.93,1.0,yes,2026-11-30T19:35:54+00:00,146.5,2.0,0.048238488214981334,76.0,82.0,W,0.909,settled,
 2026-12-01|401921876|spread|home,2026-12-01,401921876,spread,Northwestern +6.5,home,77,275,Northwestern,Wisconsin,6.5,6.5,-120.0,FanDuel,3.48,-3.02,0.6,yes,2026-11-30T19:35:54+00:00,,,,,,,,open,
@@ -1334,7 +1334,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-01|401909507|spread|away,2026-12-01,401909507,spread,North Alabama +27.5,away,305,2453,DePaul,North Alabama,27.5,27.5,-110.0,DraftKings,3.33,24.17,0.6,yes,2026-11-30T20:09:54+00:00,,,,,,,,open,
 2026-12-01|401909507|total|over,2026-12-01,401909507,total,Over 137.5,over,305,2453,DePaul,North Alabama,137.5,137.5,-105.0,DraftKings,4.23,141.73,1.5,yes,2026-11-30T20:09:54+00:00,,,,,,,,open,
 2026-12-01|401906808|spread|away|bandB,2026-12-01,401906808,spread,Syracuse +5.5,away,201,183,Oklahoma,Syracuse,5.5,5.5,-117.0,DraftKings,2.18,3.32,0.5,yes,2026-11-30T20:10:15+00:00,,,,,,,,open,bandB
-2026-12-01|401929390|total|over,2026-12-01,401929390,total,Over 150.5,over,2247,2382,Georgia State,Mercer,150.5,150.5,-115.0,theScore Bet,4.77,155.27,1.5,yes,2026-11-30T20:52:46+00:00,,,,,,,,open,
+2026-12-01|401929390|total|over,2026-12-01,401929390,total,Over 150.5,over,2247,2382,Georgia State,Mercer,150.5,150.5,-115.0,theScore Bet,4.77,155.27,1.5,yes,2026-11-30T20:52:46+00:00,156.5,6.0,0.14193521557221733,86.0,87.0,W,1.304,settled,
 2026-12-01|401917969|spread|home,2026-12-01,401917969,spread,Abilene Christian +5.5,home,2000,2492,Abilene Christian,Pepperdine,5.5,5.5,-110.0,theScore Bet,3.24,-2.26,0.6,yes,2026-11-30T20:52:46+00:00,,,,,,,,open,
 2026-12-01|401909731|total|under,2026-12-01,401909731,total,Under 155.5,under,99,154,LSU,Wake Forest,155.5,155.5,-110.0,theScore Bet,4.29,151.21,1.5,yes,2026-11-30T20:52:46+00:00,,,,,,,,open,
 2026-12-01|401911339|spread|away,2026-12-01,401911339,spread,Denver +1.5,away,2005,2172,Air Force,Denver,1.5,1.5,100.0,Caesars,3.06,-1.56,0.6,yes,2026-11-30T20:52:46+00:00,,,,,,,,open,
@@ -1352,9 +1352,9 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-01|401909744|total|over,2026-12-01,401909744,total,Over 160.5,over,12,2443,Arizona,LSU New Orleans,160.5,160.5,-115.0,FanDuel,7.26,167.76,2.0,yes,2026-12-01T00:22:34+00:00,,,,,,,,open,
 2026-11-30|401925881|total|over,2026-11-30,401925881,total,Over 147.5,over,233,147,South Dakota,Montana State,147.5,147.5,-105.0,theScore Bet,3.88,151.38,1.0,yes,2026-12-01T00:41:51+00:00,146.5,-1.0,-0.02416352663316984,72.0,84.0,W,0.952,settled,
 2026-12-01|401917178|total|over,2026-12-01,401917178,total,Over 148.5,over,213,399,Penn State,UAlbany,148.5,148.5,-115.0,theScore Bet,3.98,152.48,1.0,yes,2026-12-01T00:43:58+00:00,,,,,,,,open,
-2026-12-01|401919830|spread|away|bandB,2026-12-01,401919830,spread,Mercyhurst +30.5,away,277,2385,West Virginia,Mercyhurst,30.5,30.5,-110.0,DraftKings,2.45,28.05,0.5,yes,2026-12-01T00:44:17+00:00,,,,,,,,open,bandB
+2026-12-01|401919830|spread|away|bandB,2026-12-01,401919830,spread,Mercyhurst +30.5,away,277,2385,West Virginia,Mercyhurst,30.5,30.5,-110.0,DraftKings,2.45,28.05,0.5,yes,2026-12-01T00:44:17+00:00,28.5,2.0,0.06999712412436032,87.0,46.0,L,-0.5,settled,bandB
 2026-12-01|401911382|total|under,2026-12-01,401911382,total,Under 148.5,under,2127,2643,Charleston Southern,The Citadel,148.5,148.5,-105.0,theScore Bet,3.04,145.46,1.0,yes,2026-12-01T01:02:31+00:00,150.5,-2.0,-0.048238488214981334,83.0,75.0,L,-1.0,settled,
-2026-12-01|401909537|spread|away,2026-12-01,401909537,spread,Stonehill +33.5,away,2507,284,Providence,Stonehill,33.5,33.5,-105.0,theScore Bet,2.81,30.69,0.6,yes,2026-12-01T01:02:31+00:00,,,,,,,,open,
+2026-12-01|401909537|spread|away,2026-12-01,401909537,spread,Stonehill +33.5,away,2507,284,Providence,Stonehill,33.5,33.5,-105.0,theScore Bet,2.81,30.69,0.6,yes,2026-12-01T01:02:31+00:00,29.5,4.0,0.1378559486309925,61.0,52.0,W,0.571,settled,
 2026-12-01|401909528|total|over,2026-12-01,401909528,total,Over 134.5,over,269,2681,Marquette,Wagner,134.5,134.5,-110.0,theScore Bet,3.32,137.82,1.0,yes,2026-12-01T01:02:31+00:00,,,,,,,,open,
 2026-12-01|401925689|spread|home,2026-12-01,401925689,spread,Iowa State -40.5,home,66,2016,Iowa State,Alcorn State,-40.5,-40.5,-110.0,FanDuel,2.77,43.27,0.6,yes,2026-12-01T01:02:31+00:00,,,,,,,,open,
 2026-12-01|401918973|total|under,2026-12-01,401918973,total,Under 153.5,under,2567,2617,SMU,Stephen F. Austin,153.5,153.5,-105.0,theScore Bet,4.61,148.89,1.5,yes,2026-12-01T01:02:31+00:00,,,,,,,,open,
@@ -1417,3 +1417,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-02|401919738|spread|away,2026-12-02,401919738,spread,Chicago State +28.5,away,93,2130,Murray State,Chicago State,28.5,28.5,-114.0,DraftKings,2.99,25.51,0.61,yes,2026-12-02T01:33:22+00:00,,,,,,,,open,
 2026-12-02|401924955|spread|away,2026-12-02,401924955,spread,Houston Christian +1.5,away,309,2277,Louisiana,Houston Christian,1.5,1.5,-110.0,DraftKings,2.55,-1.05,0.63,yes,2026-12-02T01:52:06+00:00,,,,,,,,open,
 2026-12-02|401909546|spread|away|bandB,2026-12-02,401909546,spread,Texas Southern +37,away,2752,2640,Xavier,Texas Southern,37.0,37.0,-110.0,Fanatics,2.43,34.57,0.5,yes,2026-12-02T01:52:22+00:00,,,,,,,,open,bandB
+2026-12-02|401911256|total|over,2026-12-02,401911256,total,Over 163.5,over,139,2029,Saint Louis,Arkansas-Pine Bluff,163.5,163.5,-113.0,DraftKings,3.02,166.52,1.0,yes,2026-12-02T02:05:23+00:00,,,,,,,,open,
