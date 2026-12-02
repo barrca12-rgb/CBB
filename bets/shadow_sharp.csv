@@ -1137,3 +1137,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-02|401919738|spread|away,2026-12-02,spread,Chicago State +28.5,28.5,-114.0,2.99,0.61,,,True,1.0,1.99,False,,,,,-27.5,1.0
 2026-12-02|401924955|spread|away,2026-12-02,spread,Houston Christian +1.5,1.5,-110.0,2.55,0.63,,,True,0.0,2.55,True,,,,,-1.5,0.0
 2026-12-02|401911256|total|over,2026-12-02,total,Over 163.5,163.5,-113.0,3.02,1.0,,,True,-0.5,3.52,True,,,,,163.0,-0.5
+2026-12-02|401920710|spread|home,2026-12-02,spread,Lipscomb -7.5,-7.5,-120.0,2.51,0.72,,,True,0.0,2.51,True,,,,,-7.5,0.0

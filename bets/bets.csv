@@ -1419,3 +1419,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-02|401909546|spread|away|bandB,2026-12-02,401909546,spread,Texas Southern +37,away,2752,2640,Xavier,Texas Southern,37.0,37.0,-110.0,Fanatics,2.43,34.57,0.5,yes,2026-12-02T01:52:22+00:00,,,,,,,,open,bandB
 2026-12-02|401911256|total|over,2026-12-02,401911256,total,Over 163.5,over,139,2029,Saint Louis,Arkansas-Pine Bluff,163.5,163.5,-113.0,DraftKings,3.02,166.52,1.0,yes,2026-12-02T02:05:23+00:00,,,,,,,,open,
 2026-12-02|401911256|spread|home|bandB,2026-12-02,401911256,spread,Saint Louis -42.5,home,139,2029,Saint Louis,Arkansas-Pine Bluff,-42.5,-42.5,-110.0,DraftKings,2.35,44.85,0.5,yes,2026-12-02T02:26:13+00:00,,,,,,,,open,bandB
+2026-12-02|401920710|spread|home,2026-12-02,401920710,spread,Lipscomb -7.5,home,288,2427,Lipscomb,UNC Asheville,-7.5,-7.5,-120.0,theScore Bet,2.51,10.01,0.72,yes,2026-12-02T02:58:42+00:00,,,,,,,,open,
