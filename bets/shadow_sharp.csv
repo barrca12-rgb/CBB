@@ -1144,3 +1144,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-02|401920870|total|over,2026-12-02,total,Over 130.5,130.5,-107.0,4.51,1.42,,,True,0.0,4.51,True,130.5,0.0,,,130.5,0.0
 2026-12-02|401920870|spread|home,2026-12-02,spread,NJIT +2.5,2.5,-115.0,2.88,0.8,,,True,0.5,2.38,True,2.5,0.0,,,2.0,0.5
 2026-12-02|401902283|spread|away,2026-12-02,spread,Presbyterian +20.5,20.5,-110.0,2.53,0.77,,,True,1.0,1.53,False,,,,,-19.5,1.0
+2026-12-02|401906795|spread|home,2026-12-02,spread,Mississippi State -12.5,-12.5,-113.0,2.76,0.77,,,True,1.0,1.76,False,-13.5,1.0,-13.5,1.0,-13.5,1.0
