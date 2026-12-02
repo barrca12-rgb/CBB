@@ -29679,3 +29679,7 @@ pulled_at,source,ok,rows,teams_matched,players_matched,unmatched_teams,error,sec
 2026-12-02T22:50:39+00:00,rotowire,True,5,1.0,1.0,,,0.5,1281.0
 2026-12-02T22:50:39+00:00,covers,True,130,0.938,0.0,Delaware Fightin' Blue Hens; Miami (FL) Hurricanes; San Jose State Spartans; Utah Runnin' Utes,,1.0,1946449.0
 2026-12-02T22:50:39+00:00,cbs,True,0,,,,,0.7,465504.0
+2026-12-02T23:00:46+00:00,espn,True,0,,,,,1.5,149.0
+2026-12-02T23:00:46+00:00,rotowire,True,5,1.0,1.0,,,3.1,1276.0
+2026-12-02T23:00:46+00:00,covers,True,131,0.939,0.0,Delaware Fightin' Blue Hens; Miami (FL) Hurricanes; San Jose State Spartans; Utah Runnin' Utes,,1.6,1948016.0
+2026-12-02T23:00:46+00:00,cbs,True,0,,,,,0.3,465504.0
