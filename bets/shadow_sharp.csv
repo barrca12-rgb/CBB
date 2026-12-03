@@ -1165,3 +1165,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-04|401920281|total|over,2026-12-04,total,Over 139,139.0,-110.0,5.12,1.8,,,True,0.0,5.12,True,,,,,139.0,0.0
 2026-12-04|401925832|total|under,2026-12-04,total,Under 132.5,132.5,-110.0,3.35,0.9,,,True,0.5,2.85,True,,,,,132.0,0.5
 2026-12-04|401917557|total|over,2026-12-04,total,Over 143,143.0,-110.0,3.11,0.9,,,True,-1.0,4.11,True,,,,,142.0,-1.0
+2026-12-04|401920925|total|over,2026-12-04,total,Over 142.5,142.5,-115.0,4.43,1.35,,,True,0.5,3.93,True,,,,,143.0,0.5
