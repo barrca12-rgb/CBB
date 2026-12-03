@@ -1449,3 +1449,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-04|401921193|total|over,2026-12-04,401921193,total,Over 132.5,over,314,2514,Iona,Quinnipiac,132.5,132.5,-110.0,FanDuel,4.1,136.6,1.35,yes,2026-12-03T18:24:32+00:00,,,,,,,,open,
 2026-12-04|401920281|total|over,2026-12-04,401920281,total,Over 139,over,2099,2520,Canisius,Rider,139.0,139.0,-110.0,Fanatics,5.12,144.12,1.8,yes,2026-12-03T18:24:32+00:00,,,,,,,,open,
 2026-12-04|401925832|total|under,2026-12-04,401925832,total,Under 132.5,under,249,71,North Texas,Bradley,132.5,132.5,-110.0,FanDuel,3.35,129.15,0.9,yes,2026-12-03T18:24:32+00:00,,,,,,,,open,
+2026-12-04|401917557|total|over,2026-12-04,401917557,total,Over 143,over,2351,62,Loyola Marymount,Hawai'i,143.0,143.0,-110.0,Fanatics,3.11,146.11,0.9,yes,2026-12-03T18:42:12+00:00,,,,,,,,open,
