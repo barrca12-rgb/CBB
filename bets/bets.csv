@@ -1489,3 +1489,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401929374|total|over,2026-12-05,401929374,total,Over 148.5,over,8,198,Arkansas,Oral Roberts,148.5,148.5,-115.0,FanDuel,5.12,153.62,1.88,yes,2026-12-04T22:01:59+00:00,,,,,,,,open,
 2026-12-05|401911823|spread|home,2026-12-05,401911823,spread,Mercer -4.5,home,2382,2747,Mercer,Wofford,-4.5,-4.5,-120.0,FanDuel,3.1,7.6,0.84,yes,2026-12-04T22:01:59+00:00,,,,,,,,open,
 2026-12-05|401913424|total|under,2026-12-05,401913424,total,Under 144,under,2464,147,Northern Arizona,Montana State,144.0,144.0,-110.0,Fanatics,5.76,138.24,1.88,yes,2026-12-04T22:01:59+00:00,,,,,,,,open,
+2026-12-05|401926147|spread|away,2026-12-05,401926147,spread,Denver +1.5,away,2565,2172,SIU Edwardsville,Denver,1.5,1.5,-114.0,FanDuel,2.65,-1.15,0.84,yes,2026-12-04T22:16:28+00:00,,,,,,,,open,
+2026-12-05|401924914|total|over,2026-12-05,401924914,total,Over 151.5,over,21,2439,San Diego State,UNLV,151.5,151.5,-115.0,FanDuel,3.35,154.85,0.94,yes,2026-12-04T22:16:28+00:00,,,,,,,,open,
+2026-12-05|401911824|spread|home,2026-12-05,401911824,spread,Tennessee Tech -7.5,home,2635,2535,Tennessee Tech,Samford,-7.5,-7.5,-115.0,FanDuel,3.43,10.93,0.84,yes,2026-12-04T22:16:28+00:00,,,,,,,,open,
+2026-12-05|401917384|spread|home,2026-12-05,401917384,spread,UC Irvine -7.5,home,300,28,UC Irvine,UC San Diego,-7.5,-7.5,-110.0,DraftKings,3.55,11.05,1.26,yes,2026-12-04T22:16:28+00:00,,,,,,,,open,
