@@ -1469,3 +1469,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401911474|spread|away,2026-12-05,401911474,spread,Seattle U +1,away,23,2547,San José State,Seattle U,1.0,1.0,-110.0,Caesars,3.46,-2.46,0.84,yes,2026-12-04T16:12:42+00:00,,,,,,,,open,
 2026-12-05|401909700|spread|home|bandB,2026-12-05,401909700,spread,Florida State -8.5,home,52,2168,Florida State,Dayton,-8.5,-8.5,-110.0,Caesars,2.36,10.86,0.5,yes,2026-12-04T16:13:06+00:00,,,,,,,,open,bandB
 2026-12-05|401921760|spread|away|bandB,2026-12-05,401921760,spread,Washington +3,away,254,264,Utah,Washington,3.0,3.0,-110.0,Caesars,2.25,0.75,0.5,yes,2026-12-04T16:13:06+00:00,,,,,,,,open,bandB
+2026-12-05|401925704|total|under,2026-12-05,401925704,total,Under 144.5,under,248,326,Houston,Texas State,144.5,144.5,-110.0,Caesars,6.94,137.56,1.88,yes,2026-12-04T19:15:57+00:00,,,,,,,,open,
