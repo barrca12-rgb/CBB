@@ -1175,3 +1175,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-05|401909777|total|under,2026-12-05,total,Under 141.5,141.5,-109.0,6.88,1.88,,,False,,,False,,,,,,
 2026-12-04|401924765|spread|home,2026-12-04,spread,Fairfield -7.5,-7.5,-110.0,2.67,0.84,,,True,0.5,2.17,True,-7.5,0.0,-8.0,0.5,-7.5,0.0
 2026-12-04|401924797|total|over,2026-12-04,total,Over 142.5,142.5,-108.0,3.1,0.94,,,True,0.5,2.6,True,142.5,0.0,143.0,0.5,142.5,0.0
+2026-12-05|401909529|spread|home,2026-12-05,spread,Marquette -6.5,-6.5,-110.0,3.1,0.84,,,False,,,False,,,,,,
+2026-12-05|401921760|total|under,2026-12-05,total,Under 144.5,144.5,-110.0,4.69,1.41,,,False,,,False,,,,,,
+2026-12-05|401925704|spread|home,2026-12-05,spread,Houston -17.5,-17.5,-110.0,3.44,0.84,,,False,,,False,,,,,,
+2026-12-05|401911474|spread|away,2026-12-05,spread,Seattle U +1,1.0,-110.0,3.46,0.84,,,False,,,False,,,,,,
