@@ -1476,3 +1476,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401919210|total|over,2026-12-05,401919210,total,Over 149.5,over,2174,94,Detroit Mercy,Northern Kentucky,149.5,149.5,-115.0,FanDuel,4.99,154.49,1.41,yes,2026-12-04T21:00:39+00:00,,,,,,,,open,
 2026-12-05|401911041|spread|home,2026-12-05,401911041,spread,Ball State +3.5,home,2050,2199,Ball State,Eastern Michigan,3.5,3.5,-120.0,FanDuel,2.67,-0.83,0.84,yes,2026-12-04T21:00:39+00:00,,,,,,,,open,
 2026-12-05|401921812|spread|away,2026-12-05,401921812,spread,Hofstra +24.5,away,99,2275,LSU,Hofstra,24.5,24.5,-110.0,FanDuel,2.64,21.86,0.84,yes,2026-12-04T21:14:07+00:00,,,,,,,,open,
+2026-12-05|401919211|total|over,2026-12-05,401919211,total,Over 151.5,over,85,2473,IU Indianapolis,Oakland,151.5,151.5,-110.0,FanDuel,3.26,154.76,0.94,yes,2026-12-04T21:29:15+00:00,,,,,,,,open,
