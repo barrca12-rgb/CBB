@@ -1203,3 +1203,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-05|401917384|spread|home,2026-12-05,spread,UC Irvine -7.5,-7.5,-110.0,3.55,1.26,,,True,0.0,3.55,True,,,,,-7.5,0.0
 2026-12-05|401917558|total|under,2026-12-05,total,Under 160.5,160.5,-110.0,3.03,0.94,,,True,0.0,3.03,True,,,,,160.5,0.0
 2026-12-05|401917956|total|under,2026-12-05,total,Under 154.5,154.5,-110.0,3.95,0.94,,,True,0.5,3.45,True,,,,,154.0,0.5
+2026-12-05|401929279|total|over,2026-12-05,total,Over 152.5,152.5,-110.0,4.6,1.41,,,True,0.0,4.6,True,,,,,152.5,0.0
