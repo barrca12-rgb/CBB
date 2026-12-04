@@ -1443,7 +1443,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-03|401920203|spread|away,2026-12-03,401920203,spread,Coppin State +32.5,away,2670,2154,VCU,Coppin State,32.5,32.5,-110.0,theScore Bet,4.45,28.05,1.29,yes,2026-12-03T01:43:02+00:00,,,,,,,,open,
 2026-12-03|401928391|total|over,2026-12-03,401928391,total,Over 142,over,47,2755,Howard,Grambling,142.0,142.0,-110.0,Fanatics,3.39,145.39,0.92,yes,2026-12-03T01:43:02+00:00,,,,,,,,open,
 2026-12-03|401922225|spread|home,2026-12-03,401922225,spread,North Florida +1.5,home,2454,233,North Florida,South Dakota,1.5,1.5,-125.0,theScore Bet,2.97,1.47,0.85,yes,2026-12-03T02:02:50+00:00,,,,,,,,open,
-2026-12-03|401920696|total|over,2026-12-03,401920696,total,Over 137,over,261,163,Vermont,Princeton,137.0,137.0,-110.0,Fanatics,3.25,140.25,0.9,yes,2026-12-03T06:03:08+00:00,,,,,,,,open,
+2026-12-03|401920696|total|over,2026-12-03,401920696,total,Over 137,over,261,163,Vermont,Princeton,137.0,137.0,-110.0,Fanatics,3.25,140.25,0.9,yes,2026-12-03T06:03:08+00:00,138.5,1.5,0.036217586696894344,73.0,78.0,W,0.818,settled,
 2026-12-03|401928626|total|under,2026-12-03,401928626,total,Under 159.5,under,2032,2623,Arkansas State,Missouri State,159.5,159.5,-110.0,Fanatics,3.08,156.42,0.9,yes,2026-12-03T06:03:08+00:00,,,,,,,,open,
 2026-12-04|401924797|spread|home|bandB,2026-12-04,401924797,spread,Marist -3.5,home,2368,2529,Marist,Sacred Heart,-3.5,-3.5,-115.0,FanDuel,2.05,5.55,0.5,yes,2026-12-03T18:08:31+00:00,,,,,,,,open,bandB
 2026-12-04|401921193|total|over,2026-12-04,401921193,total,Over 132.5,over,314,2514,Iona,Quinnipiac,132.5,132.5,-110.0,FanDuel,4.1,136.6,1.35,yes,2026-12-03T18:24:32+00:00,,,,,,,,open,
