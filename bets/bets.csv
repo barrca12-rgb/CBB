@@ -1493,3 +1493,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401924914|total|over,2026-12-05,401924914,total,Over 151.5,over,21,2439,San Diego State,UNLV,151.5,151.5,-115.0,FanDuel,3.35,154.85,0.94,yes,2026-12-04T22:16:28+00:00,,,,,,,,open,
 2026-12-05|401911824|spread|home,2026-12-05,401911824,spread,Tennessee Tech -7.5,home,2635,2535,Tennessee Tech,Samford,-7.5,-7.5,-115.0,FanDuel,3.43,10.93,0.84,yes,2026-12-04T22:16:28+00:00,,,,,,,,open,
 2026-12-05|401917384|spread|home,2026-12-05,401917384,spread,UC Irvine -7.5,home,300,28,UC Irvine,UC San Diego,-7.5,-7.5,-110.0,DraftKings,3.55,11.05,1.26,yes,2026-12-04T22:16:28+00:00,,,,,,,,open,
+2026-12-05|401917558|total|under,2026-12-05,401917558,total,Under 160.5,under,197,2608,Oklahoma State,Saint Mary's,160.5,160.5,-110.0,DraftKings,3.03,157.47,0.94,yes,2026-12-04T22:31:17+00:00,,,,,,,,open,
+2026-12-05|401917956|total|under,2026-12-05,401917956,total,Under 154.5,under,2046,338,Austin Peay,Kennesaw State,154.5,154.5,-110.0,DraftKings,3.95,150.55,0.94,yes,2026-12-04T22:31:17+00:00,,,,,,,,open,
