@@ -1501,3 +1501,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401917970|total|over,2026-12-05,401917970,total,Over 145.5,over,2000,2571,Abilene Christian,South Dakota State,145.5,145.5,-115.0,BetMGM,3.47,148.97,0.94,yes,2026-12-04T23:02:16+00:00,,,,,,,,open,
 2026-12-05|401919852|spread|home|bandB,2026-12-05,401919852,spread,Stonehill -6.5,home,284,107,Stonehill,Holy Cross,-6.5,-6.5,-120.0,FanDuel,2.31,8.81,0.5,yes,2026-12-04T23:02:29+00:00,,,,,,,,open,bandB
 2026-12-05|401921067|spread|away|bandB,2026-12-05,401921067,spread,South Dakota +9.5,away,2539,233,San Francisco,South Dakota,9.5,9.5,-118.0,BetMGM,2.49,7.01,0.5,yes,2026-12-04T23:02:29+00:00,,,,,,,,open,bandB
+2026-12-05|401921160|spread|away,2026-12-05,401921160,spread,North Carolina A&T -3.5,away,2379,2448,Maryland Eastern Shore,North Carolina A&T,-3.5,-3.5,-110.0,FanDuel,3.46,-6.96,0.84,yes,2026-12-04T23:14:01+00:00,,,,,,,,open,
+2026-12-05|401911350|total|over,2026-12-05,401911350,total,Over 162.5,over,2253,2541,Grand Canyon,Santa Clara,162.5,162.5,-110.0,FanDuel,3.0,165.5,0.94,yes,2026-12-04T23:14:01+00:00,,,,,,,,open,
