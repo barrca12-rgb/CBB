@@ -1458,3 +1458,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-04|401911314|total|under,2026-12-04,401911314,total,Under 138.5,under,2803,225,Bryant,Brown,138.5,138.5,-110.0,DraftKings,4.34,134.16,1.33,yes,2026-12-04T02:33:50+00:00,,,,,,,,open,
 2026-12-04|401920416|spread|away|bandB,2026-12-04,401920416,spread,Wagner +29.5,away,2272,2681,High Point,Wagner,29.5,29.5,-105.0,BetMGM,2.19,27.31,0.5,yes,2026-12-04T02:46:41+00:00,,,,,,,,open,bandB
 2026-12-05|401926138|spread|away|bandB,2026-12-05,401926138,spread,Gonzaga +1.5,away,26,2250,UCLA,Gonzaga,1.5,1.5,-112.0,BetRivers,2.16,-0.66,0.5,yes,2026-12-04T02:57:57+00:00,,,,,,,,open,bandB
+2026-12-05|401909497|total|under,2026-12-05,401909497,total,Under 157,under,156,158,Creighton,Nebraska,157.0,157.0,-110.0,Fanatics,3.12,153.88,0.94,yes,2026-12-04T04:27:01+00:00,,,,,,,,open,
+2026-12-05|401909777|total|under,2026-12-05,401909777,total,Under 141.5,under,66,2509,Iowa State,Purdue,141.5,141.5,-109.0,DraftKings,6.88,134.62,1.88,yes,2026-12-04T04:27:01+00:00,,,,,,,,open,
