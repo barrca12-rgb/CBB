@@ -990,3 +990,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-04T13:29:12+00:00,2026-12-04,401925832,2026-12-05T01:00Z,249,71,North Texas,Bradley,spread,home,bandB,North Texas -7.5,-9.5,-110.0,theScore Bet,2026-12-03T18:58:43+00:00,-7.5,-120.0,FanDuel,2.0,1110.5,0.27,2.27,9.77
 2026-12-04T14:03:33+00:00,2026-12-04,401911708,2026-12-04T23:00Z,2634,2755,Tennessee State,Grambling,total,under,v1,Under 155.5,152.5,-120.0,theScore Bet,2026-12-04T02:46:07+00:00,155.5,-110.0,theScore Bet,3.0,677.4,0.46,3.46,152.04
 2026-12-04T14:16:59+00:00,2026-12-05,401909745,2026-12-05T17:00Z,2599,12,St. John's,Arizona,spread,home,bandB,St. John's -2.5,-3.5,-105.0,Fanatics,2026-12-04T04:25:02+00:00,-2.5,-110.0,FanDuel,1.0,592.0,1.21,2.21,4.71
+2026-12-04T15:08:26+00:00,2026-12-04,401921099,2026-12-05T01:00Z,242,2534,Rice,Sam Houston,spread,away,bandB,Sam Houston +1,-1.0,-110.0,Fanatics,2026-12-03T18:22:00+00:00,1.0,-110.0,Caesars,2.0,1246.4,0.33,2.33,-1.33
