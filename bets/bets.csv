@@ -1477,3 +1477,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401911041|spread|home,2026-12-05,401911041,spread,Ball State +3.5,home,2050,2199,Ball State,Eastern Michigan,3.5,3.5,-120.0,FanDuel,2.67,-0.83,0.84,yes,2026-12-04T21:00:39+00:00,,,,,,,,open,
 2026-12-05|401921812|spread|away,2026-12-05,401921812,spread,Hofstra +24.5,away,99,2275,LSU,Hofstra,24.5,24.5,-110.0,FanDuel,2.64,21.86,0.84,yes,2026-12-04T21:14:07+00:00,,,,,,,,open,
 2026-12-05|401919211|total|over,2026-12-05,401919211,total,Over 151.5,over,85,2473,IU Indianapolis,Oakland,151.5,151.5,-110.0,FanDuel,3.26,154.76,0.94,yes,2026-12-04T21:29:15+00:00,,,,,,,,open,
+2026-12-05|401925758|spread|away,2026-12-05,401925758,spread,Drake +25.5,away,127,2181,Michigan State,Drake,25.5,25.5,-110.0,FanDuel,2.78,22.72,0.84,yes,2026-12-04T21:48:12+00:00,,,,,,,,open,
+2026-12-05|401911042|total|over,2026-12-05,401911042,total,Over 153.5,over,2084,193,Buffalo,Miami (OH),153.5,153.5,-110.0,DraftKings,3.21,156.71,0.94,yes,2026-12-04T21:48:12+00:00,,,,,,,,open,
+2026-12-05|401909508|total|over,2026-12-05,401909508,total,Over 144.5,over,305,2567,DePaul,SMU,144.5,144.5,-110.0,DraftKings,4.82,149.32,1.41,yes,2026-12-04T21:48:12+00:00,,,,,,,,open,
+2026-12-05|401911043|spread|home|bandB,2026-12-05,401911043,spread,Central Michigan +1.5,home,2117,195,Central Michigan,Ohio,1.5,1.5,-110.0,DraftKings,2.2,0.7,0.5,yes,2026-12-04T21:48:28+00:00,,,,,,,,open,bandB
