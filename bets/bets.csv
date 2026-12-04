@@ -1457,3 +1457,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-04|401925899|total|over,2026-12-04,401925899,total,Over 138.5,over,2450,50,Norfolk State,Florida A&M,138.5,138.5,-105.0,DraftKings,3.81,142.31,0.89,yes,2026-12-04T02:13:22+00:00,,,,,,,,open,
 2026-12-04|401911314|total|under,2026-12-04,401911314,total,Under 138.5,under,2803,225,Bryant,Brown,138.5,138.5,-110.0,DraftKings,4.34,134.16,1.33,yes,2026-12-04T02:33:50+00:00,,,,,,,,open,
 2026-12-04|401920416|spread|away|bandB,2026-12-04,401920416,spread,Wagner +29.5,away,2272,2681,High Point,Wagner,29.5,29.5,-105.0,BetMGM,2.19,27.31,0.5,yes,2026-12-04T02:46:41+00:00,,,,,,,,open,bandB
+2026-12-05|401926138|spread|away|bandB,2026-12-05,401926138,spread,Gonzaga +1.5,away,26,2250,UCLA,Gonzaga,1.5,1.5,-112.0,BetRivers,2.16,-0.66,0.5,yes,2026-12-04T02:57:57+00:00,,,,,,,,open,bandB
