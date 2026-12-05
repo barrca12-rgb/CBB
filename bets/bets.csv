@@ -1544,3 +1544,8 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-06|401924860|total|over,2026-12-06,401924860,total,Over 161.5,over,2514,2561,Quinnipiac,Siena,161.5,161.5,-110.0,theScore Bet,3.02,164.52,0.89,yes,2026-12-05T18:20:32+00:00,,,,,,,,open,
 2026-12-05|401928362|total|over,2026-12-05,401928362,total,Over 151.5,over,278,2582,Fresno State,Southern,151.5,151.5,-115.0,theScore Bet,4.12,155.62,1.33,yes,2026-12-05T18:38:54+00:00,,,,,,,,open,
 2026-12-05|401929280|spread|home,2026-12-05,401929280,spread,Saint Joseph's +10.5,home,2603,222,Saint Joseph's,Villanova,10.5,10.5,-120.0,theScore Bet,2.52,-7.98,0.88,yes,2026-12-05T19:09:42+00:00,,,,,,,,open,
+2026-12-05|401919208|total|over,2026-12-05,401919208,total,Over 142.5,over,2459,270,Northern Illinois,Milwaukee,142.5,142.5,-109.0,BetRivers,7.37,149.87,1.76,yes,2026-12-05T19:39:52+00:00,,,,,,,,open,
+2026-12-06|401925823|total|over,2026-12-06,401925823,total,Over 143.5,over,2429,2453,Charlotte,North Alabama,143.5,143.5,-115.0,theScore Bet,4.0,147.5,1.32,yes,2026-12-05T19:41:23+00:00,,,,,,,,open,
+2026-12-06|401924846|total|over,2026-12-06,401924846,total,Over 140.5,over,315,2520,Niagara,Rider,140.5,140.5,-115.0,theScore Bet,3.31,143.81,0.88,yes,2026-12-05T19:41:23+00:00,,,,,,,,open,
+2026-12-06|401920311|spread|away,2026-12-06,401920311,spread,Murray State -8.5,away,59,93,Georgia Tech,Murray State,-8.5,-8.5,-105.0,theScore Bet,3.3,-11.8,0.88,yes,2026-12-05T19:41:23+00:00,,,,,,,,open,
+2026-12-06|401911257|spread|away|bandB,2026-12-06,401911257,spread,Southeast Missouri State +25.5,away,139,2546,Saint Louis,Southeast Missouri State,25.5,25.5,-110.0,theScore Bet,2.29,23.21,0.5,yes,2026-12-05T19:41:38+00:00,,,,,,,,open,bandB
