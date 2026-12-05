@@ -1525,3 +1525,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401928362|spread|home|bandB,2026-12-05,401928362,spread,Fresno State -9.5,home,278,2582,Fresno State,Southern,-9.5,-9.5,-115.0,theScore Bet,2.26,11.76,0.5,yes,2026-12-05T02:24:27+00:00,,,,,,,,open,bandB
 2026-12-05|401911709|spread|home|bandB,2026-12-05,401911709,spread,Florida A&M +18.5,home,50,2634,Florida A&M,Tennessee State,18.5,18.5,-105.0,theScore Bet,2.44,-16.06,0.5,yes,2026-12-05T02:24:27+00:00,,,,,,,,open,bandB
 2026-12-05|401911383|spread|home,2026-12-05,401911383,spread,South Carolina State +3.5,home,2569,2127,South Carolina State,Charleston Southern,3.5,3.5,-120.0,theScore Bet,2.88,-0.62,0.86,yes,2026-12-05T02:38:23+00:00,,,,,,,,open,
+2026-12-05|401920985|total|under,2026-12-05,401920985,total,Under 144.5,under,2617,2837,Stephen F. Austin,East Texas A&M,144.5,144.5,-110.0,FanDuel,3.52,140.98,0.91,yes,2026-12-05T04:55:24+00:00,,,,,,,,open,
