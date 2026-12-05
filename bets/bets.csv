@@ -1507,3 +1507,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401920744|spread|home,2026-12-05,401920744,spread,Campbell -10.5,home,2097,2450,Campbell,Norfolk State,-10.5,-10.5,-110.0,FanDuel,5.01,15.51,1.68,yes,2026-12-04T23:37:58+00:00,,,,,,,,open,
 2026-12-05|401921724|spread|home,2026-12-05,401921724,spread,Miami -32.5,home,2390,56,Miami,Stetson,-32.5,-32.5,-110.0,FanDuel,3.65,36.15,1.26,yes,2026-12-05T00:26:58+00:00,,,,,,,,open,
 2026-12-05|401921724|total|over,2026-12-05,401921724,total,Over 149.5,over,2390,56,Miami,Stetson,149.5,149.5,-110.0,FanDuel,6.26,155.76,1.88,yes,2026-12-05T00:26:58+00:00,,,,,,,,open,
+2026-12-05|401913422|spread|home|bandB,2026-12-05,401913422,spread,Portland State -4.5,home,2502,70,Portland State,Idaho,-4.5,-4.5,-112.0,BetRivers,2.38,6.88,0.5,yes,2026-12-05T00:40:03+00:00,,,,,,,,open,bandB
