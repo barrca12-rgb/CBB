@@ -1023,3 +1023,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-05T07:00:27+00:00,2026-12-05,401913423,2026-12-06T02:00Z,3101,304,Utah Tech,Idaho State,total,under,v1,Under 153.5,151.5,-110.0,DraftKings,2026-12-04T22:14:13+00:00,153.5,-110.0,Caesars,2.0,526.2,1.96,3.96,149.54
 2026-12-05T07:11:36+00:00,2026-12-05,401928362,2026-12-05T19:30Z,278,2582,Fresno State,Southern,total,under,v1,Under 157.5,153.5,-108.0,BetRivers,2026-12-05T02:52:25+00:00,157.5,-115.0,theScore Bet,4.0,259.2,-0.63,3.37,154.13
 2026-12-05T07:11:36+00:00,2026-12-05,401929279,2026-12-05T21:45Z,219,218,Pennsylvania,Temple,spread,home,v1,Pennsylvania +2,1.5,-125.0,BetRivers,2026-12-05T01:52:19+00:00,2.0,-110.0,Caesars,0.5,319.3,2.15,2.65,0.65
+2026-12-05T08:12:40+00:00,2026-12-05,401917380,2026-12-06T02:00Z,2540,13,UC Santa Barbara,Cal Poly,total,under,v1,Under 159.5,158.5,-106.0,BetRivers,2026-12-05T03:34:45+00:00,159.5,-110.0,FanDuel,1.0,277.9,2.12,3.12,156.38
