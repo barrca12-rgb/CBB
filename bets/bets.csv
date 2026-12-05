@@ -1560,3 +1560,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-06|401920749|total|over,2026-12-06,401920749,total,Over 146,over,111,163,Northeastern,Princeton,146.0,146.0,-110.0,Fanatics,3.43,149.43,0.91,yes,2026-12-05T22:12:06+00:00,,,,,,,,open,
 2026-12-06|401920800|spread|home,2026-12-06,401920800,spread,Auburn -28.5,home,2,2198,Auburn,Eastern Kentucky,-28.5,-28.5,-115.0,theScore Bet,3.0,31.5,0.91,yes,2026-12-05T22:12:06+00:00,,,,,,,,open,
 2026-12-06|401918078|spread|away|bandB,2026-12-06,401918078,spread,Le Moyne +24,away,228,2330,Clemson,Le Moyne,24.0,24.0,-115.0,Fanatics,2.21,21.79,0.5,yes,2026-12-05T22:42:48+00:00,,,,,,,,open,bandB
+2026-12-06|401920812|spread|home|bandB,2026-12-06,401920812,spread,Texas A&M -50.5,home,245,2029,Texas A&M,Arkansas-Pine Bluff,-50.5,-50.5,-110.0,theScore Bet,2.02,52.52,0.5,yes,2026-12-05T22:56:52+00:00,,,,,,,,open,bandB
