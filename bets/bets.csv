@@ -1467,7 +1467,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401921760|total|under,2026-12-05,401921760,total,Under 144.5,under,254,264,Utah,Washington,144.5,144.5,-110.0,Caesars,4.69,139.81,1.41,yes,2026-12-04T16:12:42+00:00,,,,,,,,open,
 2026-12-05|401925704|spread|home,2026-12-05,401925704,spread,Houston -17.5,home,248,326,Houston,Texas State,-17.5,-17.5,-110.0,Caesars,3.44,20.94,0.84,yes,2026-12-04T16:12:42+00:00,,,,,,,,open,
 2026-12-05|401911474|spread|away,2026-12-05,401911474,spread,Seattle U +1,away,23,2547,San José State,Seattle U,1.0,1.0,-110.0,Caesars,3.46,-2.46,0.84,yes,2026-12-04T16:12:42+00:00,,,,,,,,open,
-2026-12-05|401909700|spread|home|bandB,2026-12-05,401909700,spread,Florida State -8.5,home,52,2168,Florida State,Dayton,-8.5,-8.5,-110.0,Caesars,2.36,10.86,0.5,yes,2026-12-04T16:13:06+00:00,,,,,,,,open,bandB
+2026-12-05|401909700|spread|home|bandB,2026-12-05,401909700,spread,Florida State -8.5,home,52,2168,Florida State,Dayton,-8.5,-8.5,-110.0,Caesars,2.36,10.86,0.5,yes,2026-12-04T16:13:06+00:00,-11.0,2.5,0.08724297620558874,95.0,81.0,W,0.455,settled,bandB
 2026-12-05|401921760|spread|away|bandB,2026-12-05,401921760,spread,Washington +3,away,254,264,Utah,Washington,3.0,3.0,-110.0,Caesars,2.25,0.75,0.5,yes,2026-12-04T16:13:06+00:00,,,,,,,,open,bandB
 2026-12-05|401925704|total|under,2026-12-05,401925704,total,Under 144.5,under,248,326,Houston,Texas State,144.5,144.5,-110.0,Caesars,6.94,137.56,1.88,yes,2026-12-04T19:15:57+00:00,,,,,,,,open,
 2026-12-05|401906809|spread|away,2026-12-05,401906809,spread,Arizona State +1.5,away,201,9,Oklahoma,Arizona State,1.5,1.5,-124.0,FanDuel,3.13,-1.63,0.84,yes,2026-12-04T20:47:16+00:00,-1.5,3.0,0.10432203080282465,54.0,59.0,W,0.677,settled,
@@ -1532,7 +1532,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401917385|total|under,2026-12-05,401917385,total,Under 163,under,2934,2463,Cal State Bakersfield,Cal State Northridge,163.0,163.0,-110.0,Caesars,3.19,159.81,0.89,yes,2026-12-05T05:16:24+00:00,,,,,,,,open,
 2026-12-05|401921011|total|over,2026-12-05,401921011,total,Over 140.5,over,2184,140,Duquesne,Kansas City,140.5,140.5,-112.0,BetRivers,3.24,143.74,0.89,yes,2026-12-05T05:16:24+00:00,,,,,,,,open,
 2026-12-05|401917560|spread|home|bandB,2026-12-05,401917560,spread,Wyoming -9.5,home,2751,301,Wyoming,San Diego,-9.5,-9.5,-107.0,BetRivers,2.07,11.57,0.5,yes,2026-12-05T05:16:43+00:00,,,,,,,,open,bandB
-2026-12-05|401909700|total|under,2026-12-05,401909700,total,Under 152.5,under,52,2168,Florida State,Dayton,152.5,152.5,-112.0,BetRivers,3.06,149.44,0.89,yes,2026-12-05T16:11:23+00:00,,,,,,,,open,
+2026-12-05|401909700|total|under,2026-12-05,401909700,total,Under 152.5,under,52,2168,Florida State,Dayton,152.5,152.5,-112.0,BetRivers,3.06,149.44,0.89,yes,2026-12-05T16:11:23+00:00,151.5,1.0,0.024163526633169896,95.0,81.0,L,-0.89,settled,
 2026-12-05|401911397|total|over,2026-12-05,401911397,total,Over 159.5,over,2241,2511,Gardner-Webb,Queens University,159.5,159.5,-105.0,BetMGM,3.8,163.3,0.89,yes,2026-12-05T17:21:57+00:00,,,,,,,,open,
 2026-12-06|401921822|total|under,2026-12-06,401921822,total,Under 137.5,under,2579,2630,South Carolina,UT Martin,137.5,137.5,-110.0,theScore Bet,3.12,134.38,0.89,yes,2026-12-05T18:02:02+00:00,,,,,,,,open,
 2026-12-06|401921194|total|under,2026-12-06,401921194,total,Under 127.5,under,314,2368,Iona,Marist,127.5,127.5,-105.0,theScore Bet,3.29,124.21,0.89,yes,2026-12-05T18:02:02+00:00,,,,,,,,open,
