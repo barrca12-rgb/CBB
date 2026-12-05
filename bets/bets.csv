@@ -1505,3 +1505,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401911350|total|over,2026-12-05,401911350,total,Over 162.5,over,2253,2541,Grand Canyon,Santa Clara,162.5,162.5,-110.0,FanDuel,3.0,165.5,0.94,yes,2026-12-04T23:14:01+00:00,,,,,,,,open,
 2026-12-05|401926759|total|over,2026-12-05,401926759,total,Over 140.5,over,2329,2405,Lehigh,Monmouth,140.5,140.5,-115.0,FanDuel,3.44,143.94,0.94,yes,2026-12-04T23:27:10+00:00,,,,,,,,open,
 2026-12-05|401920744|spread|home,2026-12-05,401920744,spread,Campbell -10.5,home,2097,2450,Campbell,Norfolk State,-10.5,-10.5,-110.0,FanDuel,5.01,15.51,1.68,yes,2026-12-04T23:37:58+00:00,,,,,,,,open,
+2026-12-05|401921724|spread|home,2026-12-05,401921724,spread,Miami -32.5,home,2390,56,Miami,Stetson,-32.5,-32.5,-110.0,FanDuel,3.65,36.15,1.26,yes,2026-12-05T00:26:58+00:00,,,,,,,,open,
+2026-12-05|401921724|total|over,2026-12-05,401921724,total,Over 149.5,over,2390,56,Miami,Stetson,149.5,149.5,-110.0,FanDuel,6.26,155.76,1.88,yes,2026-12-05T00:26:58+00:00,,,,,,,,open,

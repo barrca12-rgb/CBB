@@ -1210,3 +1210,5 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-05|401911350|total|over,2026-12-05,total,Over 162.5,162.5,-110.0,3.0,0.94,,,True,1.5,1.5,False,,,,,164.0,1.5
 2026-12-05|401926759|total|over,2026-12-05,total,Over 140.5,140.5,-115.0,3.44,0.94,,,False,,,False,,,,,,
 2026-12-05|401920744|spread|home,2026-12-05,spread,Campbell -10.5,-10.5,-110.0,5.01,1.68,,,False,,,False,,,,,,
+2026-12-05|401921724|spread|home,2026-12-05,spread,Miami -32.5,-32.5,-110.0,3.65,1.26,,,False,,,False,,,,,,
+2026-12-05|401921724|total|over,2026-12-05,total,Over 149.5,149.5,-110.0,6.26,1.88,,,False,,,False,,,,,,
