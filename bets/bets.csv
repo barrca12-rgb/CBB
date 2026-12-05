@@ -1562,3 +1562,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-06|401918078|spread|away|bandB,2026-12-06,401918078,spread,Le Moyne +24,away,228,2330,Clemson,Le Moyne,24.0,24.0,-115.0,Fanatics,2.21,21.79,0.5,yes,2026-12-05T22:42:48+00:00,,,,,,,,open,bandB
 2026-12-06|401920812|spread|home|bandB,2026-12-06,401920812,spread,Texas A&M -50.5,home,245,2029,Texas A&M,Arkansas-Pine Bluff,-50.5,-50.5,-110.0,theScore Bet,2.02,52.52,0.5,yes,2026-12-05T22:56:52+00:00,,,,,,,,open,bandB
 2026-12-06|401920812|spread|home,2026-12-06,401920812,spread,Texas A&M -49.5,home,245,2029,Texas A&M,Arkansas-Pine Bluff,-49.5,-49.5,-110.0,Fanatics,3.03,52.53,0.86,yes,2026-12-05T23:11:09+00:00,,,,,,,,open,
+2026-12-06|401918078|spread|away,2026-12-06,401918078,spread,Le Moyne +24.5,away,228,2330,Clemson,Le Moyne,24.5,24.5,-105.0,theScore Bet,2.69,21.81,0.86,yes,2026-12-05T23:40:33+00:00,,,,,,,,open,
