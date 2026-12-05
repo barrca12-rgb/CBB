@@ -1460,7 +1460,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401926138|spread|away|bandB,2026-12-05,401926138,spread,Gonzaga +1.5,away,26,2250,UCLA,Gonzaga,1.5,1.5,-112.0,BetRivers,2.16,-0.66,0.5,yes,2026-12-04T02:57:57+00:00,,,,,,,,open,bandB
 2026-12-05|401909497|total|under,2026-12-05,401909497,total,Under 157,under,156,158,Creighton,Nebraska,157.0,157.0,-110.0,Fanatics,3.12,153.88,0.94,yes,2026-12-04T04:27:01+00:00,,,,,,,,open,
 2026-12-05|401909777|total|under,2026-12-05,401909777,total,Under 141.5,under,66,2509,Iowa State,Purdue,141.5,141.5,-109.0,DraftKings,6.88,134.62,1.88,yes,2026-12-04T04:27:01+00:00,,,,,,,,open,
-2026-12-04|401924765|spread|home,2026-12-04,401924765,spread,Fairfield -7.5,home,2217,2363,Fairfield,Manhattan,-7.5,-7.5,-110.0,Caesars,2.67,10.17,0.84,yes,2026-12-04T11:42:21+00:00,,,,,,,,open,
+2026-12-04|401924765|spread|home,2026-12-04,401924765,spread,Fairfield -7.5,home,2217,2363,Fairfield,Manhattan,-7.5,-7.5,-110.0,Caesars,2.67,10.17,0.84,yes,2026-12-04T11:42:21+00:00,-8.0,0.5,0.01758434989146518,81.0,70.0,W,0.764,settled,
 2026-12-04|401924797|total|over,2026-12-04,401924797,total,Over 142.5,over,2368,2529,Marist,Sacred Heart,142.5,142.5,-108.0,DraftKings,3.1,145.6,0.94,yes,2026-12-04T12:03:27+00:00,142.5,0.0,0.0,54.0,63.0,L,-0.94,settled,
 2026-12-05|401909497|spread|home|bandB,2026-12-05,401909497,spread,Creighton +1.5,home,156,158,Creighton,Nebraska,1.5,1.5,-115.0,BetRivers,2.1,0.6,0.5,yes,2026-12-04T12:06:03+00:00,,,,,,,,open,bandB
 2026-12-05|401909529|spread|home,2026-12-05,401909529,spread,Marquette -6.5,home,269,275,Marquette,Wisconsin,-6.5,-6.5,-110.0,Caesars,3.1,9.6,0.84,yes,2026-12-04T16:12:42+00:00,,,,,,,,open,
@@ -1524,3 +1524,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401909557|total|over,2026-12-05,401909557,total,Over 131.5,over,103,2349,Boston College,UMass Lowell,131.5,131.5,-105.0,BetMGM,5.62,137.12,1.8,yes,2026-12-05T02:24:12+00:00,,,,,,,,open,
 2026-12-05|401928362|spread|home|bandB,2026-12-05,401928362,spread,Fresno State -9.5,home,278,2582,Fresno State,Southern,-9.5,-9.5,-115.0,theScore Bet,2.26,11.76,0.5,yes,2026-12-05T02:24:27+00:00,,,,,,,,open,bandB
 2026-12-05|401911709|spread|home|bandB,2026-12-05,401911709,spread,Florida A&M +18.5,home,50,2634,Florida A&M,Tennessee State,18.5,18.5,-105.0,theScore Bet,2.44,-16.06,0.5,yes,2026-12-05T02:24:27+00:00,,,,,,,,open,bandB
+2026-12-05|401911383|spread|home,2026-12-05,401911383,spread,South Carolina State +3.5,home,2569,2127,South Carolina State,Charleston Southern,3.5,3.5,-120.0,theScore Bet,2.88,-0.62,0.86,yes,2026-12-05T02:38:23+00:00,,,,,,,,open,
