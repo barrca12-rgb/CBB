@@ -1180,7 +1180,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-05|401925704|spread|home,2026-12-05,spread,Houston -17.5,-17.5,-110.0,3.44,0.84,,,False,,,False,,,,,,
 2026-12-05|401911474|spread|away,2026-12-05,spread,Seattle U +1,1.0,-110.0,3.46,0.84,,,False,,,False,,,,,,
 2026-12-05|401925704|total|under,2026-12-05,total,Under 144.5,144.5,-110.0,6.94,1.88,,,False,,,False,,,,,,
-2026-12-05|401906809|spread|away,2026-12-05,spread,Arizona State +1.5,1.5,-124.0,3.13,0.84,,,True,4.5,-1.37,False,,,,,3.0,4.5
+2026-12-05|401906809|spread|away,2026-12-05,spread,Arizona State +1.5,1.5,-124.0,3.13,0.84,W,0.677,True,4.5,-1.37,False,,,,,3.0,4.5
 2026-12-05|401919210|spread|home,2026-12-05,spread,Detroit Mercy +4.5,4.5,-120.0,3.91,1.26,,,True,0.5,3.41,True,,,,,4.0,0.5
 2026-12-05|401919210|total|over,2026-12-05,total,Over 149.5,149.5,-115.0,4.99,1.41,,,True,1.5,3.49,True,,,,,151.0,1.5
 2026-12-05|401911041|spread|home,2026-12-05,spread,Ball State +3.5,3.5,-120.0,2.67,0.84,,,True,0.5,2.17,True,,,,,3.0,0.5
@@ -1242,3 +1242,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-06|401920282|total|over,2026-12-06,total,Over 137.5,137.5,-105.0,5.62,1.78,,,True,0.0,5.62,True,,,,,137.5,0.0
 2026-12-06|401924860|total|over,2026-12-06,total,Over 161.5,161.5,-110.0,3.02,0.89,,,True,-0.5,3.52,True,,,,,161.0,-0.5
 2026-12-05|401928362|total|over,2026-12-05,total,Over 151.5,151.5,-115.0,4.12,1.33,,,True,1.0,3.12,True,152.5,1.0,152.5,1.0,152.0,0.5
+2026-12-05|401929280|spread|home,2026-12-05,spread,Saint Joseph's +10.5,10.5,-120.0,2.52,0.88,,,True,1.0,1.52,False,9.5,1.0,10.0,0.5,10.0,0.5
