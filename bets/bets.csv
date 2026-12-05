@@ -1513,3 +1513,6 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401920851|spread|away,2026-12-05,401920851,spread,St. Thomas -7.5,away,2083,2900,Bucknell,St. Thomas,-7.5,-7.5,-118.0,BetMGM,2.82,-10.32,0.84,yes,2026-12-05T01:19:07+00:00,,,,,,,,open,
 2026-12-05|401919811|spread|home|bandB,2026-12-05,401919811,spread,George Washington -19.5,home,45,112358,George Washington,Long Island University,-19.5,-19.5,-115.0,Caesars,2.25,21.75,0.5,yes,2026-12-05T01:19:22+00:00,,,,,,,,open,bandB
 2026-12-05|401911039|spread|home|bandB,2026-12-05,401911039,spread,Toledo -2.5,home,2649,2309,Toledo,Kent State,-2.5,-2.5,-115.0,theScore Bet,2.32,4.82,0.5,yes,2026-12-05T01:19:22+00:00,,,,,,,,open,bandB
+2026-12-05|401925051|spread|home,2026-12-05,401925051,spread,LSU New Orleans +3.5,home,2443,292,LSU New Orleans,UT Rio Grande Valley,3.5,3.5,-115.0,BetMGM,2.57,-0.93,0.84,yes,2026-12-05T01:33:25+00:00,,,,,,,,open,
+2026-12-05|401925015|total|under,2026-12-05,401925015,total,Under 152.5,under,2320,2466,Lamar,Northwestern State,152.5,152.5,-115.0,BetMGM,6.25,146.25,1.92,yes,2026-12-05T01:33:25+00:00,,,,,,,,open,
+2026-12-05|401917559|spread|away,2026-12-05,401917559,spread,Florida Gulf Coast +9.5,away,2492,526,Pepperdine,Florida Gulf Coast,9.5,9.5,-105.0,DraftKings,2.92,6.58,0.84,yes,2026-12-05T01:33:25+00:00,,,,,,,,open,

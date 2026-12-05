@@ -1215,3 +1215,6 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-05|401921089|spread|home,2026-12-05,spread,Delaware State +4.5,4.5,-110.0,3.86,1.26,,,True,0.0,3.86,True,,,,,4.5,0.0
 2026-12-05|401921089|total|over,2026-12-05,total,Over 140.5,140.5,-110.0,6.98,1.92,,,True,0.0,6.98,True,,,,,140.5,0.0
 2026-12-05|401920851|spread|away,2026-12-05,spread,St. Thomas -7.5,-7.5,-118.0,2.82,0.84,,,True,0.5,2.32,True,,,,,8.0,0.5
+2026-12-05|401925051|spread|home,2026-12-05,spread,LSU New Orleans +3.5,3.5,-115.0,2.57,0.84,,,True,0.5,2.07,True,,,,,3.0,0.5
+2026-12-05|401925015|total|under,2026-12-05,total,Under 152.5,152.5,-115.0,6.25,1.92,,,True,0.5,5.75,True,,,,,152.0,0.5
+2026-12-05|401917559|spread|away,2026-12-05,spread,Florida Gulf Coast +9.5,9.5,-105.0,2.92,0.84,,,True,0.0,2.92,True,,,,,-9.5,0.0
