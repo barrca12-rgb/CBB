@@ -1445,7 +1445,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-03|401922225|spread|home,2026-12-03,401922225,spread,North Florida +1.5,home,2454,233,North Florida,South Dakota,1.5,1.5,-125.0,theScore Bet,2.97,1.47,0.85,yes,2026-12-03T02:02:50+00:00,-1.5,3.0,0.10432203080282465,67.0,78.0,L,-0.85,settled,
 2026-12-03|401920696|total|over,2026-12-03,401920696,total,Over 137,over,261,163,Vermont,Princeton,137.0,137.0,-110.0,Fanatics,3.25,140.25,0.9,yes,2026-12-03T06:03:08+00:00,138.5,1.5,0.036217586696894344,73.0,78.0,W,0.818,settled,
 2026-12-03|401928626|total|under,2026-12-03,401928626,total,Under 159.5,under,2032,2623,Arkansas State,Missouri State,159.5,159.5,-110.0,Fanatics,3.08,156.42,0.9,yes,2026-12-03T06:03:08+00:00,158.5,1.0,0.024163526633169896,89.0,69.0,W,0.818,settled,
-2026-12-04|401924797|spread|home|bandB,2026-12-04,401924797,spread,Marist -3.5,home,2368,2529,Marist,Sacred Heart,-3.5,-3.5,-115.0,FanDuel,2.05,5.55,0.5,yes,2026-12-03T18:08:31+00:00,,,,,,,,open,bandB
+2026-12-04|401924797|spread|home|bandB,2026-12-04,401924797,spread,Marist -3.5,home,2368,2529,Marist,Sacred Heart,-3.5,-3.5,-115.0,FanDuel,2.05,5.55,0.5,yes,2026-12-03T18:08:31+00:00,-2.5,-1.0,-0.03513455315346398,54.0,63.0,L,-0.5,settled,bandB
 2026-12-04|401921193|total|over,2026-12-04,401921193,total,Over 132.5,over,314,2514,Iona,Quinnipiac,132.5,132.5,-110.0,FanDuel,4.1,136.6,1.35,yes,2026-12-03T18:24:32+00:00,,,,,,,,open,
 2026-12-04|401920281|total|over,2026-12-04,401920281,total,Over 139,over,2099,2520,Canisius,Rider,139.0,139.0,-110.0,Fanatics,5.12,144.12,1.8,yes,2026-12-03T18:24:32+00:00,140.0,1.0,0.024163526633169896,59.0,70.0,L,-1.8,settled,
 2026-12-04|401925832|total|under,2026-12-04,401925832,total,Under 132.5,under,249,71,North Texas,Bradley,132.5,132.5,-110.0,FanDuel,3.35,129.15,0.9,yes,2026-12-03T18:24:32+00:00,,,,,,,,open,
@@ -1461,7 +1461,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401909497|total|under,2026-12-05,401909497,total,Under 157,under,156,158,Creighton,Nebraska,157.0,157.0,-110.0,Fanatics,3.12,153.88,0.94,yes,2026-12-04T04:27:01+00:00,,,,,,,,open,
 2026-12-05|401909777|total|under,2026-12-05,401909777,total,Under 141.5,under,66,2509,Iowa State,Purdue,141.5,141.5,-109.0,DraftKings,6.88,134.62,1.88,yes,2026-12-04T04:27:01+00:00,,,,,,,,open,
 2026-12-04|401924765|spread|home,2026-12-04,401924765,spread,Fairfield -7.5,home,2217,2363,Fairfield,Manhattan,-7.5,-7.5,-110.0,Caesars,2.67,10.17,0.84,yes,2026-12-04T11:42:21+00:00,,,,,,,,open,
-2026-12-04|401924797|total|over,2026-12-04,401924797,total,Over 142.5,over,2368,2529,Marist,Sacred Heart,142.5,142.5,-108.0,DraftKings,3.1,145.6,0.94,yes,2026-12-04T12:03:27+00:00,,,,,,,,open,
+2026-12-04|401924797|total|over,2026-12-04,401924797,total,Over 142.5,over,2368,2529,Marist,Sacred Heart,142.5,142.5,-108.0,DraftKings,3.1,145.6,0.94,yes,2026-12-04T12:03:27+00:00,142.5,0.0,0.0,54.0,63.0,L,-0.94,settled,
 2026-12-05|401909497|spread|home|bandB,2026-12-05,401909497,spread,Creighton +1.5,home,156,158,Creighton,Nebraska,1.5,1.5,-115.0,BetRivers,2.1,0.6,0.5,yes,2026-12-04T12:06:03+00:00,,,,,,,,open,bandB
 2026-12-05|401909529|spread|home,2026-12-05,401909529,spread,Marquette -6.5,home,269,275,Marquette,Wisconsin,-6.5,-6.5,-110.0,Caesars,3.1,9.6,0.84,yes,2026-12-04T16:12:42+00:00,,,,,,,,open,
 2026-12-05|401921760|total|under,2026-12-05,401921760,total,Under 144.5,under,254,264,Utah,Washington,144.5,144.5,-110.0,Caesars,4.69,139.81,1.41,yes,2026-12-04T16:12:42+00:00,,,,,,,,open,
@@ -1520,3 +1520,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-05|401929290|spread|home,2026-12-05,401929290,spread,Howard -5.5,home,47,2261,Howard,Hampton,-5.5,-5.5,-108.0,DraftKings,3.43,8.93,0.84,yes,2026-12-05T01:53:06+00:00,,,,,,,,open,
 2026-12-05|401929290|total|over,2026-12-05,401929290,total,Over 134.5,over,47,2261,Howard,Hampton,134.5,134.5,-110.0,DraftKings,3.29,137.79,0.94,yes,2026-12-05T01:53:06+00:00,,,,,,,,open,
 2026-12-05|401922286|total|under,2026-12-05,401922286,total,Under 142.5,under,2428,2908,North Carolina Central,South Carolina Upstate,142.5,142.5,-110.0,FanDuel,3.07,139.43,0.92,yes,2026-12-05T02:04:07+00:00,,,,,,,,open,
+2026-12-05|401925051|total|over,2026-12-05,401925051,total,Over 148,over,2443,292,LSU New Orleans,UT Rio Grande Valley,148.0,148.0,-110.0,Fanatics,3.16,151.16,0.9,yes,2026-12-05T02:24:12+00:00,,,,,,,,open,
+2026-12-05|401909557|total|over,2026-12-05,401909557,total,Over 131.5,over,103,2349,Boston College,UMass Lowell,131.5,131.5,-105.0,BetMGM,5.62,137.12,1.8,yes,2026-12-05T02:24:12+00:00,,,,,,,,open,
+2026-12-05|401928362|spread|home|bandB,2026-12-05,401928362,spread,Fresno State -9.5,home,278,2582,Fresno State,Southern,-9.5,-9.5,-115.0,theScore Bet,2.26,11.76,0.5,yes,2026-12-05T02:24:27+00:00,,,,,,,,open,bandB
+2026-12-05|401911709|spread|home|bandB,2026-12-05,401911709,spread,Florida A&M +18.5,home,50,2634,Florida A&M,Tennessee State,18.5,18.5,-105.0,theScore Bet,2.44,-16.06,0.5,yes,2026-12-05T02:24:27+00:00,,,,,,,,open,bandB
