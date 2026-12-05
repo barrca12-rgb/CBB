@@ -1018,3 +1018,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-05T05:15:40+00:00,2026-12-05,401919208,2026-12-05T20:00Z,2459,270,Northern Illinois,Milwaukee,total,over,v1,Over 144.5,145.5,-110.0,FanDuel,2026-12-04T21:46:08+00:00,144.5,-115.0,DraftKings,1.0,449.5,2.66,3.66,148.16
 2026-12-05T05:15:40+00:00,2026-12-05,401929279,2026-12-05T21:45Z,219,218,Pennsylvania,Temple,spread,home,bandB,Pennsylvania +1.5,1.5,-125.0,BetRivers,2026-12-05T01:52:19+00:00,1.5,-110.0,DraftKings,0.0,203.3,2.15,2.15,0.65
 2026-12-05T05:15:40+00:00,2026-12-05,401919023,2026-12-05T22:15Z,2653,5,Troy,UAB,spread,home,bandB,Troy +2.5,1.5,100.0,theScore Bet,2026-12-05T00:57:18+00:00,2.5,-110.0,Caesars,1.0,258.4,1.31,2.31,-0.19
+2026-12-05T05:43:35+00:00,2026-12-05,401909547,2026-12-06T01:00Z,2132,2752,Cincinnati,Xavier,spread,home,bandB,Cincinnati -3.5,-4.5,-115.0,theScore Bet,2026-12-05T01:18:12+00:00,-3.5,-120.0,FanDuel,1.0,265.4,1.39,2.39,5.89
