@@ -1052,3 +1052,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-05T19:09:17+00:00,2026-12-05,401924899,2026-12-05T19:15Z,167,166,New Mexico,New Mexico State,spread,away,bandB,New Mexico State +21.5,19.5,-110.0,theScore Bet,2026-12-04T23:11:46+00:00,21.5,-106.0,FanDuel,2.0,1197.5,0.36,2.36,19.14
 2026-12-05T19:09:17+00:00,2026-12-05,401911536,2026-12-05T21:00Z,2638,155,UTEP,North Dakota,total,under,v1,Under 146,145.5,-114.0,DraftKings,2026-12-04T22:47:01+00:00,146.0,-110.0,Fanatics,0.5,1222.3,2.55,3.05,142.95
 2026-12-05T22:11:49+00:00,2026-12-06,401906855,2026-12-07T00:00Z,2633,152,Tennessee,NC State,spread,away,bandB,NC State +5,4.5,-104.0,FanDuel,2026-12-05T21:48:38+00:00,5.0,-110.0,Caesars,0.5,23.2,1.57,2.07,2.93
+2026-12-05T22:42:17+00:00,2026-12-06,401906855,2026-12-07T00:00Z,2633,152,Tennessee,NC State,spread,away,v1,NC State +5.5,4.5,-104.0,FanDuel,2026-12-05T21:48:38+00:00,5.5,-105.0,theScore Bet,1.0,53.6,1.56,2.56,2.94
