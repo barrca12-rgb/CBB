@@ -1023,7 +1023,6 @@ game_id,actual_tip,quality,reason,source,fetched_at
 401911820,2026-12-05T18:02:15+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T18:03:58+00:00
 401919210,2026-12-05T18:03:02+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T18:03:58+00:00
 401919852,2026-12-05T18:03:07+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T18:03:58+00:00
-401922213,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T18:03:58+00:00
 401917529,,missing,no play-by-play,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T18:11:19+00:00
 401920529,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T18:11:19+00:00
 401926133,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T18:11:19+00:00
@@ -1040,3 +1039,21 @@ game_id,actual_tip,quality,reason,source,fetched_at
 401922022,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T18:38:55+00:00
 401924894,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T18:38:55+00:00
 401926073,,missing,no play-by-play,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T18:38:55+00:00
+401909529,2026-12-05T19:02:55+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401919211,2026-12-05T19:02:33+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401919212,2026-12-05T19:02:42+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401919811,2026-12-05T19:02:07+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401920851,2026-12-05T19:02:21+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401920967,2026-12-05T19:02:41+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401921089,2026-12-05T19:02:13+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401921109,2026-12-05T19:02:17+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401921160,2026-12-05T19:02:08+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401921812,2026-12-05T19:01:25+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401922286,2026-12-05T19:02:03+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401926759,2026-12-05T19:02:51+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401927370,2026-12-05T19:02:07+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:03:22+00:00
+401911040,2026-12-05T19:03:18+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:05:11+00:00
+401911244,2026-12-05T19:04:07+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:05:11+00:00
+401920744,2026-12-05T19:03:39+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:05:11+00:00
+401922213,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:05:11+00:00
+401919051,2026-12-05T19:05:20+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-05T19:06:39+00:00
