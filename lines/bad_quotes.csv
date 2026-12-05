@@ -1148,3 +1148,4 @@ first_seen,date,game_id,market,side,book,number,price,median_others,books,reason
 2026-12-05T14:30:20+00:00,2026-12-05,401919213,spread,-,BetRivers,1.5,,-1.5,7,off-market
 2026-12-05T14:44:58+00:00,2026-12-05,401911244,spread,-,BetRivers,1.5,,-1.5,7,off-market
 2026-12-05T15:13:37+00:00,2026-12-05,401919211,spread,-,BetRivers,-1.5,,1.5,7,off-market
+2026-12-05T15:35:55+00:00,2026-12-05,401926759,spread,-,BetRivers,1.5,,-1.5,7,off-market
