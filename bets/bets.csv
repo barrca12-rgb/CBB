@@ -1568,3 +1568,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-06|401920749|spread|away,2026-12-06,401920749,spread,Princeton +0.5,away,111,163,Northeastern,Princeton,0.5,0.5,-110.0,FanDuel,2.66,-2.16,0.86,yes,2026-12-06T02:46:19+00:00,,,,,,,,open,
 2026-12-06|401925833|spread|away,2026-12-06,401925833,spread,Mississippi Valley State +26.5,away,249,2400,North Texas,Mississippi Valley State,26.5,26.5,-110.0,Caesars,2.78,23.72,0.86,yes,2026-12-06T02:46:19+00:00,,,,,,,,open,
 2026-12-06|401911315|total|under,2026-12-06,401911315,total,Under 130.5,under,2115,225,Central Connecticut,Brown,130.5,130.5,-115.0,DraftKings,3.28,127.22,1.0,yes,2026-12-06T03:21:15+00:00,,,,,,,,open,
+2026-12-06|401924766|spread|away|bandB,2026-12-06,401924766,spread,Fairfield +7.5,away,2771,2217,Merrimack,Fairfield,7.5,7.5,-109.0,DraftKings,2.48,5.02,0.5,yes,2026-12-06T04:39:16+00:00,,,,,,,,open,bandB

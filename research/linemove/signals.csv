@@ -1059,3 +1059,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-06T02:29:21+00:00,2026-12-06,401920282,2026-12-06T18:00Z,2099,116,Canisius,Mount St. Mary's,spread,home,v1,Canisius +4.5,3.5,-114.0,BetRivers,2026-12-06T01:28:07+00:00,4.5,-115.0,theScore Bet,1.0,61.2,1.59,2.59,-1.91
 2026-12-06T03:35:24+00:00,2026-12-06,401924766,2026-12-06T18:00Z,2771,2217,Merrimack,Fairfield,spread,away,bandB,Fairfield +7.5,6.5,-105.0,Caesars,2026-12-05T23:38:20+00:00,7.5,-102.0,FanDuel,1.0,237.1,1.48,2.48,5.02
 2026-12-06T04:24:53+00:00,2026-12-06,401924766,2026-12-06T18:00Z,2771,2217,Merrimack,Fairfield,spread,away,v1,Fairfield +8.5,6.5,-105.0,Caesars,2026-12-05T23:38:20+00:00,8.5,-110.0,theScore Bet,2.0,286.6,1.48,3.48,5.02
+2026-12-06T04:38:37+00:00,2026-12-06,401911340,2026-12-06T19:00Z,2005,2426,Air Force,Navy,spread,home,v1,Air Force -4.5,-5.5,-107.0,BetRivers,2026-12-06T02:28:48+00:00,-4.5,-115.0,theScore Bet,1.0,129.8,1.53,2.53,7.03
