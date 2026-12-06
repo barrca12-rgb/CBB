@@ -1565,3 +1565,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-06|401918078|spread|away,2026-12-06,401918078,spread,Le Moyne +24.5,away,228,2330,Clemson,Le Moyne,24.5,24.5,-105.0,theScore Bet,2.69,21.81,0.86,yes,2026-12-05T23:40:33+00:00,,,,,,,,open,
 2026-12-05|401917559|total|over,2026-12-05,401917559,total,Over 149,over,2492,526,Pepperdine,Florida Gulf Coast,149.0,149.0,-110.0,Caesars,3.12,152.12,0.95,yes,2026-12-06T00:14:52+00:00,,,,,,,,open,
 2026-12-05|401929193|total|over,2026-12-05,401929193,total,Over 158.5,over,204,2572,Oregon State,Southern Miss,158.5,158.5,-108.0,BetRivers,4.77,163.27,1.42,yes,2026-12-06T00:31:49+00:00,,,,,,,,open,
+2026-12-06|401920749|spread|away,2026-12-06,401920749,spread,Princeton +0.5,away,111,163,Northeastern,Princeton,0.5,0.5,-110.0,FanDuel,2.66,-2.16,0.86,yes,2026-12-06T02:46:19+00:00,,,,,,,,open,
+2026-12-06|401925833|spread|away,2026-12-06,401925833,spread,Mississippi Valley State +26.5,away,249,2400,North Texas,Mississippi Valley State,26.5,26.5,-110.0,Caesars,2.78,23.72,0.86,yes,2026-12-06T02:46:19+00:00,,,,,,,,open,
