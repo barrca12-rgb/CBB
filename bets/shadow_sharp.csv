@@ -1207,7 +1207,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-05|401919739|spread|away,2026-12-05,spread,Illinois State -10.5,-10.5,-110.0,4.06,1.26,L,-1.26,False,,,False,,,,,,
 2026-12-05|401917970|total|over,2026-12-05,total,Over 145.5,145.5,-115.0,3.47,0.94,L,-0.94,True,0.5,2.97,True,,,,,146.0,0.5
 2026-12-05|401921160|spread|away,2026-12-05,spread,North Carolina A&T -3.5,-3.5,-110.0,3.46,0.84,W,0.764,False,,,False,,,,,,
-2026-12-05|401911350|total|over,2026-12-05,total,Over 162.5,162.5,-110.0,3.0,0.94,,,True,1.5,1.5,False,,,,,164.0,1.5
+2026-12-05|401911350|total|over,2026-12-05,total,Over 162.5,162.5,-110.0,3.0,0.94,L,-0.94,True,1.5,1.5,False,,,,,164.0,1.5
 2026-12-05|401926759|total|over,2026-12-05,total,Over 140.5,140.5,-115.0,3.44,0.94,W,0.817,False,,,False,,,,,,
 2026-12-05|401920744|spread|home,2026-12-05,spread,Campbell -10.5,-10.5,-110.0,5.01,1.68,W,1.527,False,,,False,,,,,,
 2026-12-05|401921724|spread|home,2026-12-05,spread,Miami -32.5,-32.5,-110.0,3.65,1.26,W,1.145,False,,,False,,,,,,
