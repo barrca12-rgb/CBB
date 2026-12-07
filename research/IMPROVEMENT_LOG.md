@@ -2,6 +2,29 @@
 
 Dated findings from each review, newest first. "Nothing new" is a valid entry.
 
+## 2026-12-07: weekly review (Nov 30-Dec 6)
+
+- **Main 131-88, +30.63u, line move +1.73** (backtest +0.95; last week +1.60). Spreads 54-31 (63.5%, +13.33u),
+  totals 77-57 (57.5%, +17.30u). Band B 24-22 (-0.23u, move +1.12).
+- **Most notable: the model matched the closing line on all games.** 313 games: totals miss 12.41 vs close 12.42 (gap
+  -0.01; backtest +0.68, last week +0.36); margins 8.92 vs 8.96 (gap -0.04; backtest +0.18, last week +0.21). One
+  week, so a lead; if it holds into January the early-season gap to the close has closed faster than the backtest.
+- **Neutral sites (lead #11) faded with the tournaments:** week neutral 8-5, CLV +0.36% (n 13) vs other games 123-83,
+  +28.96u, CLV +4.37% (n 196). Season neutral 134-95-2, +4.56% (n 220) vs 573-462-4, +2.89% (n 994). Consistent with
+  soft holiday-tournament lines; the read stays for Jan 15 with next season's November as the real test.
+- **Inside or back in range:** spread favorites 63.3% (31-18; season 52.6% vs backtest 56.2%), underdogs 57.3%;
+  spreads under 7 points 54.9% (51 plays; season still 50.0%, -12.16u on 300, lead #8); plays posted under 6 hours
+  before tip 69.2% (18-8).
+- **Outside the backtest range:**
+  - Totals split again: Unders 64.0% (32-18, +13.11u, move +2.00), Overs 53.6% (45-39, +4.18u). Season Unders 59.6%
+    (+70.52u) vs Overs 53.7% (+23.75u); four of five weeks favored Unders. Lead #7 notes this is a market effect.
+  - Plays posted 6-18 hours before tip 12-12 (-2.42u, move +1.31); season 49.3%, -11.65u on 203 (lead #9).
+  - Spread edge 2-2.5 (band B) 52.2%, -0.23u; total edge 3-4 55.7% this week but 52.0%, -3.51u on the season, while
+    edge 4+ totals are 63.2%, +97.78u on 299. All of the season's totals profit is in edge 4+.
+  - BetMGM 6-9 again (season 44.0%, -9.76u on 84); BetRivers 11-7 this week (season 37.7%, -10.40u on 61). Lead #12.
+- **Ops:** no Barttorvik daily file after Nov 29 reached the runners; the card used Barttorvik's live ratings every
+  day as designed, and the morning shadow fell back Dec 1-6 (health line, Dec 7).
+
 ## 2026-11-30: weekly review (Nov 23-29)
 
 - **Main 163-121, +24.13u staked (+25.75u flat), line move +1.60** (backtest +0.95; last week +1.78), the best week of
