@@ -1588,3 +1588,6 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-07|401917562|spread|away,2026-12-07,401917562,spread,Florida Gulf Coast +9.5,away,2351,526,Loyola Marymount,Florida Gulf Coast,9.5,9.5,-110.0,BetMGM,2.91,6.59,0.91,yes,2026-12-07T02:05:09+00:00,,,,,,,,open,
 2026-12-07|401906810|spread|away,2026-12-07,401906810,spread,Alabama State +25.5,away,201,2011,Oklahoma,Alabama State,25.5,25.5,-110.0,BetMGM,4.75,20.75,1.82,yes,2026-12-07T02:05:09+00:00,,,,,,,,open,
 2026-12-07|401906810|total|over,2026-12-07,401906810,total,Over 139.5,over,201,2011,Oklahoma,Alabama State,139.5,139.5,-110.0,BetMGM,5.43,144.93,2.0,yes,2026-12-07T02:05:09+00:00,,,,,,,,open,
+2026-12-08|401906764|spread|home,2026-12-08,401906764,spread,Houston -11.5,home,248,333,Houston,Alabama,-11.5,-11.5,-110.0,Fanatics,2.83,14.33,0.91,yes,2026-12-07T19:59:42+00:00,,,,,,,,open,
+2026-12-08|401921883|spread|away,2026-12-08,401921883,spread,Illinois -10.5,away,135,356,Minnesota,Illinois,-10.5,-10.5,-115.0,Fanatics,2.71,-13.21,0.91,yes,2026-12-07T19:59:42+00:00,,,,,,,,open,
+2026-12-08|401921883|total|over,2026-12-08,401921883,total,Over 154.5,over,135,356,Minnesota,Illinois,154.5,154.5,-115.0,Fanatics,4.84,159.34,1.5,yes,2026-12-07T19:59:42+00:00,,,,,,,,open,

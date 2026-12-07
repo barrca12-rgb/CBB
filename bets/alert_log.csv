@@ -4214,3 +4214,9 @@ CBB injury: Mississippi,ntfy,message,2026-12-07T01:42:43+00:00,True,
 CBB injury: Oklahoma,ntfy,message,2026-12-07T06:30:34+00:00,True,
 CBB injury: Iowa,ntfy,message,2026-12-07T06:30:34+00:00,True,
 CBB injury: Seton Hall,ntfy,message,2026-12-07T06:30:35+00:00,True,
+2026-12-08|401906764|spread|home,ntfy,bet,2026-12-07T19:59:42+00:00,True,
+2026-12-08|401921883|spread|away,ntfy,bet,2026-12-07T19:59:43+00:00,True,
+2026-12-08|401921883|total|over,ntfy,bet,2026-12-07T19:59:43+00:00,True,
+2026-12-08|401906764|spread|home,discord,post,2026-12-07T20:00:04+00:00,True,1579588326007120024
+2026-12-08|401921883|spread|away,discord,post,2026-12-07T20:00:05+00:00,True,1579588329257832510
+2026-12-08|401921883|total|over,discord,post,2026-12-07T20:00:06+00:00,True,1579588332881711116
