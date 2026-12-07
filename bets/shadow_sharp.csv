@@ -1285,3 +1285,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-08|401906764|spread|home,2026-12-08,spread,Houston -11.5,-11.5,-110.0,2.83,0.91,,,True,-1.0,3.83,True,,,,,-10.5,-1.0
 2026-12-08|401921883|spread|away,2026-12-08,spread,Illinois -10.5,-10.5,-115.0,2.71,0.91,,,True,0.5,2.21,True,,,,,11.0,0.5
 2026-12-08|401921883|total|over,2026-12-08,total,Over 154.5,154.5,-115.0,4.84,1.5,,,True,1.0,3.84,True,,,,,155.5,1.0
+2026-12-08|401921135|spread|away,2026-12-08,spread,Omaha +33,33.0,-110.0,2.55,0.91,,,True,0.0,2.55,True,,,,,-33.0,0.0
