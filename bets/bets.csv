@@ -1593,3 +1593,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-08|401921883|total|over,2026-12-08,401921883,total,Over 154.5,over,135,356,Minnesota,Illinois,154.5,154.5,-115.0,Fanatics,4.84,159.34,1.5,yes,2026-12-07T19:59:42+00:00,,,,,,,,open,
 2026-12-08|401921135|spread|away,2026-12-08,401921135,spread,Omaha +33,away,2641,2437,Texas Tech,Omaha,33.0,33.0,-110.0,Fanatics,2.55,30.45,0.91,yes,2026-12-07T20:19:52+00:00,,,,,,,,open,
 2026-12-08|401928815|spread|away|bandB,2026-12-08,401928815,spread,Oakland +26.5,away,8,2473,Arkansas,Oakland,26.5,26.5,-115.0,Fanatics,2.09,24.41,0.5,yes,2026-12-07T20:20:03+00:00,,,,,,,,open,bandB
+2026-12-08|401921736|spread|away,2026-12-08,401921736,spread,Mercer +19.5,away,9,2382,Arizona State,Mercer,19.5,19.5,-110.0,FanDuel,3.31,16.19,0.91,yes,2026-12-07T20:31:45+00:00,,,,,,,,open,
