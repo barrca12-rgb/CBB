@@ -1596,3 +1596,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-08|401921736|spread|away,2026-12-08,401921736,spread,Mercer +19.5,away,9,2382,Arizona State,Mercer,19.5,19.5,-110.0,FanDuel,3.31,16.19,0.91,yes,2026-12-07T20:31:45+00:00,,,,,,,,open,
 2026-12-08|401926870|total|over,2026-12-08,401926870,total,Over 145.5,over,2571,270,South Dakota State,Milwaukee,145.5,145.5,-115.0,DraftKings,3.35,148.85,1.0,yes,2026-12-07T22:16:19+00:00,,,,,,,,open,
 2026-12-07|401920204|total|under,2026-12-07,401920204,total,Under 141.5,under,2670,2428,VCU,North Carolina Central,141.5,141.5,-105.0,BetMGM,4.68,136.82,1.5,yes,2026-12-07T23:10:38+00:00,,,,,,,,open,
+2026-12-07|401925052|total|over,2026-12-07,401925052,total,Over 146.5,over,2443,357,LSU New Orleans,Texas A&M-Corpus Christi,146.5,146.5,-109.0,BetRivers,3.17,149.67,1.0,yes,2026-12-07T23:57:55+00:00,,,,,,,,open,
