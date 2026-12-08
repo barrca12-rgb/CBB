@@ -1585,7 +1585,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-07|401919832|spread|home,2026-12-07,401919832,spread,Coppin State +3.5,home,2154,2385,Coppin State,Mercyhurst,3.5,3.5,-105.0,DraftKings,3.19,-0.31,0.91,yes,2026-12-07T02:05:09+00:00,,,,,,,,open,
 2026-12-07|401911205|spread|home,2026-12-07,401911205,spread,Fordham -14.5,home,2230,161,Fordham,Fairleigh Dickinson,-14.5,-14.5,-105.0,BetMGM,3.38,17.88,0.91,yes,2026-12-07T02:05:09+00:00,-17.5,3.0,0.10432203080282465,89.0,88.0,L,-0.91,settled,
 2026-12-07|401906796|spread|away,2026-12-07,401906796,spread,Alabama A&M +26,away,344,2010,Mississippi State,Alabama A&M,26.0,26.0,-110.0,Fanatics,3.29,22.71,0.91,yes,2026-12-07T02:05:09+00:00,26.0,0.0,0.0,89.0,57.0,L,-0.91,settled,
-2026-12-07|401917562|spread|away,2026-12-07,401917562,spread,Florida Gulf Coast +9.5,away,2351,526,Loyola Marymount,Florida Gulf Coast,9.5,9.5,-110.0,BetMGM,2.91,6.59,0.91,yes,2026-12-07T02:05:09+00:00,,,,,,,,open,
+2026-12-07|401917562|spread|away,2026-12-07,401917562,spread,Florida Gulf Coast +9.5,away,2351,526,Loyola Marymount,Florida Gulf Coast,9.5,9.5,-110.0,BetMGM,2.91,6.59,0.91,yes,2026-12-07T02:05:09+00:00,7.5,2.0,0.06999712412436032,73.0,69.0,W,0.827,settled,
 2026-12-07|401906810|spread|away,2026-12-07,401906810,spread,Alabama State +25.5,away,201,2011,Oklahoma,Alabama State,25.5,25.5,-110.0,BetMGM,4.75,20.75,1.82,yes,2026-12-07T02:05:09+00:00,,,,,,,,open,
 2026-12-07|401906810|total|over,2026-12-07,401906810,total,Over 139.5,over,201,2011,Oklahoma,Alabama State,139.5,139.5,-110.0,BetMGM,5.43,144.93,2.0,yes,2026-12-07T02:05:09+00:00,,,,,,,,open,
 2026-12-08|401906764|spread|home,2026-12-08,401906764,spread,Houston -11.5,home,248,333,Houston,Alabama,-11.5,-11.5,-110.0,Fanatics,2.83,14.33,0.91,yes,2026-12-07T19:59:42+00:00,,,,,,,,open,
@@ -1612,3 +1612,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-08|401921269|spread|home|bandB,2026-12-08,401921269,spread,Manhattan -5.5,home,2363,2352,Manhattan,Loyola Maryland,-5.5,-5.5,-110.0,Caesars,2.48,7.98,0.5,yes,2026-12-08T02:02:53+00:00,,,,,,,,open,bandB
 2026-12-08|401919052|spread|away|bandB,2026-12-08,401919052,spread,Alabama State +31.5,away,2628,2011,TCU,Alabama State,31.5,31.5,-110.0,BetMGM,2.02,29.48,0.5,yes,2026-12-08T02:02:53+00:00,,,,,,,,open,bandB
 2026-12-08|401909509|total|over,2026-12-08,401909509,total,Over 130.5,over,305,311,DePaul,Maine,130.5,130.5,-110.0,Fanatics,5.45,135.95,1.98,yes,2026-12-08T02:20:14+00:00,,,,,,,,open,
+2026-12-08|401906871|total|over,2026-12-08,401906871,total,Over 153.5,over,251,2296,Texas,Jackson State,153.5,153.5,-115.0,FanDuel,3.46,156.96,0.99,yes,2026-12-08T02:35:15+00:00,,,,,,,,open,
