@@ -1614,3 +1614,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-08|401909509|total|over,2026-12-08,401909509,total,Over 130.5,over,305,311,DePaul,Maine,130.5,130.5,-110.0,Fanatics,5.45,135.95,1.98,yes,2026-12-08T02:20:14+00:00,,,,,,,,open,
 2026-12-08|401906871|total|over,2026-12-08,401906871,total,Over 153.5,over,251,2296,Texas,Jackson State,153.5,153.5,-115.0,FanDuel,3.46,156.96,0.99,yes,2026-12-08T02:35:15+00:00,,,,,,,,open,
 2026-12-08|401921806|total|over,2026-12-08,401921806,total,Over 142.5,over,96,2803,Kentucky,Bryant,142.5,142.5,-110.0,FanDuel,3.0,145.5,0.98,yes,2026-12-08T05:07:22+00:00,,,,,,,,open,
+2026-12-09|401921887|total|over,2026-12-09,401921887,total,Over 161.5,over,164,130,Rutgers,Michigan,161.5,161.5,-110.0,FanDuel,3.49,164.99,0.98,yes,2026-12-08T19:42:51+00:00,,,,,,,,open,
+2026-12-09|401926148|total|under,2026-12-09,401926148,total,Under 142.5,under,2565,155,SIU Edwardsville,North Dakota,142.5,142.5,-105.0,FanDuel,3.85,138.65,0.98,yes,2026-12-08T19:42:51+00:00,,,,,,,,open,
+2026-12-09|401921161|spread|home,2026-12-09,401921161,spread,North Carolina A&T +4.5,home,2448,256,North Carolina A&T,James Madison,4.5,4.5,-110.0,FanDuel,2.54,-1.96,0.93,yes,2026-12-08T19:42:51+00:00,,,,,,,,open,
+2026-12-09|401911461|total|over,2026-12-09,401911461,total,Over 145.5,over,2440,2351,Nevada,Loyola Marymount,145.5,145.5,-110.0,FanDuel,3.86,149.36,0.98,yes,2026-12-08T19:42:51+00:00,,,,,,,,open,

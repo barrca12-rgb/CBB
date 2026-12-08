@@ -4282,3 +4282,11 @@ CBB injury: DePaul,ntfy,message,2026-12-08T14:13:11+00:00,True,
 CBB injury: Syracuse,ntfy,message,2026-12-08T14:32:17+00:00,True,
 CBB injury: Alabama Crimson Tide,ntfy,message,2026-12-08T16:11:56+00:00,True,
 CBB injury: Minnesota Golden Gophers,ntfy,message,2026-12-08T18:18:38+00:00,True,
+2026-12-09|401921887|total|over,ntfy,bet,2026-12-08T19:42:52+00:00,True,
+2026-12-09|401926148|total|under,ntfy,bet,2026-12-08T19:42:52+00:00,True,
+2026-12-09|401921161|spread|home,ntfy,bet,2026-12-08T19:42:53+00:00,True,
+2026-12-09|401911461|total|over,ntfy,bet,2026-12-08T19:42:53+00:00,True,
+2026-12-09|401921887|total|over,discord,post,2026-12-08T19:43:18+00:00,True,1579946492322385951
+2026-12-09|401926148|total|under,discord,post,2026-12-08T19:43:19+00:00,True,1579946497456345240
+2026-12-09|401921161|spread|home,discord,post,2026-12-08T19:43:20+00:00,True,1579946501122293871
+2026-12-09|401911461|total|over,discord,post,2026-12-08T19:43:20+00:00,True,1579946505039773749
