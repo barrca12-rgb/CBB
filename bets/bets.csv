@@ -1613,3 +1613,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-08|401919052|spread|away|bandB,2026-12-08,401919052,spread,Alabama State +31.5,away,2628,2011,TCU,Alabama State,31.5,31.5,-110.0,BetMGM,2.02,29.48,0.5,yes,2026-12-08T02:02:53+00:00,,,,,,,,open,bandB
 2026-12-08|401909509|total|over,2026-12-08,401909509,total,Over 130.5,over,305,311,DePaul,Maine,130.5,130.5,-110.0,Fanatics,5.45,135.95,1.98,yes,2026-12-08T02:20:14+00:00,,,,,,,,open,
 2026-12-08|401906871|total|over,2026-12-08,401906871,total,Over 153.5,over,251,2296,Texas,Jackson State,153.5,153.5,-115.0,FanDuel,3.46,156.96,0.99,yes,2026-12-08T02:35:15+00:00,,,,,,,,open,
+2026-12-08|401921806|total|over,2026-12-08,401921806,total,Over 142.5,over,96,2803,Kentucky,Bryant,142.5,142.5,-110.0,FanDuel,3.0,145.5,0.98,yes,2026-12-08T05:07:22+00:00,,,,,,,,open,
