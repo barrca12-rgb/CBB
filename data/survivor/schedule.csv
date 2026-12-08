@@ -1992,25 +1992,25 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401925868,2026-12-07T00:00Z,2623,202,Missouri State,Tulsa,False,post,True,202.0,False,2026-12-06
 401918059,2026-12-07T01:00Z,25,238,California,Vanderbilt,False,post,True,238.0,False,2026-12-06
 401926209,2026-12-07T16:00Z,2717,2896,Western Carolina,Southern Virginia,False,post,True,2717.0,False,2026-12-07
-401926204,2026-12-07T23:00Z,2678,111180,VMI,Christendom,False,in,False,,False,2026-12-07
-401912235,2026-12-07T23:00Z,349,122196,Army,York (NY),False,in,False,,False,2026-12-07
-401921882,2026-12-08T00:00Z,2294,84,Iowa,Indiana,False,in,False,,False,2026-12-07
-401921188,2026-12-08T00:00Z,322,219,Lafayette,Pennsylvania,False,in,False,,False,2026-12-07
-401920986,2026-12-08T00:00Z,2320,2837,Lamar,East Texas A&M,False,in,False,,False,2026-12-07
-401920871,2026-12-08T00:00Z,2550,2885,Seton Hall,NJIT,False,in,False,,False,2026-12-07
-401920821,2026-12-08T00:00Z,2545,2277,SE Louisiana,Houston Christian,False,in,False,,False,2026-12-07
-401920204,2026-12-08T00:00Z,2670,2428,VCU,North Carolina Central,False,in,False,,False,2026-12-07
-401919832,2026-12-08T00:00Z,2154,2385,Coppin State,Mercyhurst,False,in,False,,False,2026-12-07
-401911384,2026-12-08T00:00Z,2127,2684,Charleston Southern,Warren Wilson,False,in,False,,False,2026-12-07
-401911205,2026-12-08T00:00Z,2230,161,Fordham,Fairleigh Dickinson,False,in,False,,False,2026-12-07
-401906796,2026-12-08T00:00Z,344,2010,Mississippi State,Alabama A&M,False,in,False,,False,2026-12-07
-401926220,2026-12-08T00:30Z,2635,111922,Tennessee Tech,Welch,False,in,False,,False,2026-12-07
-401925052,2026-12-08T00:30Z,2443,357,LSU New Orleans,Texas A&M-Corpus Christi,False,in,False,,False,2026-12-07
-401924994,2026-12-08T00:30Z,2377,2916,McNeese,Incarnate Word,False,in,False,,False,2026-12-07
-401917562,2026-12-08T00:30Z,2351,526,Loyola Marymount,Florida Gulf Coast,False,in,False,,False,2026-12-07
-401918458,2026-12-08T01:00Z,145,2729,Ole Miss,William & Mary,False,pre,False,,False,2026-12-07
-401925882,2026-12-08T02:00Z,147,110418,Montana State,West Coast Baptist,False,pre,False,,False,2026-12-07
-401906810,2026-12-08T02:00Z,201,2011,Oklahoma,Alabama State,False,pre,False,,False,2026-12-07
+401926204,2026-12-07T23:00Z,2678,111180,VMI,Christendom,False,post,True,2678.0,False,2026-12-07
+401912235,2026-12-07T23:00Z,349,122196,Army,York (NY),False,post,True,349.0,False,2026-12-07
+401921882,2026-12-08T00:00Z,2294,84,Iowa,Indiana,False,post,True,84.0,False,2026-12-07
+401921188,2026-12-08T00:00Z,322,219,Lafayette,Pennsylvania,False,post,True,219.0,False,2026-12-07
+401920986,2026-12-08T00:00Z,2320,2837,Lamar,East Texas A&M,False,post,True,2320.0,False,2026-12-07
+401920871,2026-12-08T00:00Z,2550,2885,Seton Hall,NJIT,False,post,True,2550.0,False,2026-12-07
+401920821,2026-12-08T00:00Z,2545,2277,SE Louisiana,Houston Christian,False,post,True,2545.0,False,2026-12-07
+401920204,2026-12-08T00:00Z,2670,2428,VCU,North Carolina Central,False,post,True,2670.0,False,2026-12-07
+401919832,2026-12-08T00:00Z,2154,2385,Coppin State,Mercyhurst,False,post,True,2385.0,False,2026-12-07
+401911384,2026-12-08T00:00Z,2127,2684,Charleston Southern,Warren Wilson,False,post,True,2127.0,False,2026-12-07
+401911205,2026-12-08T00:00Z,2230,161,Fordham,Fairleigh Dickinson,False,post,True,2230.0,False,2026-12-07
+401906796,2026-12-08T00:00Z,344,2010,Mississippi State,Alabama A&M,False,post,True,344.0,False,2026-12-07
+401926220,2026-12-08T00:30Z,2635,111922,Tennessee Tech,Welch,False,post,True,2635.0,False,2026-12-07
+401925052,2026-12-08T00:30Z,2443,357,LSU New Orleans,Texas A&M-Corpus Christi,False,post,True,357.0,False,2026-12-07
+401924994,2026-12-08T00:30Z,2377,2916,McNeese,Incarnate Word,False,post,True,2377.0,False,2026-12-07
+401917562,2026-12-08T00:30Z,2351,526,Loyola Marymount,Florida Gulf Coast,False,post,True,2351.0,False,2026-12-07
+401918458,2026-12-08T01:00Z,145,2729,Ole Miss,William & Mary,False,post,True,145.0,False,2026-12-07
+401925882,2026-12-08T02:00Z,147,110418,Montana State,West Coast Baptist,False,post,True,147.0,False,2026-12-07
+401906810,2026-12-08T02:00Z,201,2011,Oklahoma,Alabama State,False,post,True,201.0,False,2026-12-07
 401921090,2026-12-08T23:00Z,2378,2083,UMBC,Bucknell,False,pre,False,,False,2026-12-08
 401906764,2026-12-08T23:30Z,248,333,Houston,Alabama,True,pre,False,,False,2026-12-08
 401920684,2026-12-08T23:30Z,2599,2681,St. John's,Wagner,False,pre,False,,False,2026-12-08
@@ -2121,7 +2121,7 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401917564,2026-12-10T03:00Z,2608,166,Saint Mary's,New Mexico State,False,pre,False,,False,2026-12-09
 401911461,2026-12-10T03:00Z,2440,2351,Nevada,Loyola Marymount,False,pre,False,,False,2026-12-09
 401929006,2026-12-10T04:59Z,62,2267,Hawai'i,Hawaiʻi Hilo,False,pre,False,,False,2026-12-09
-401917565,2026-12-10T19:00Z,2501,2320,Portland,Lamar,False,pre,False,,False,2026-12-10
+401917565,2026-12-10T21:00Z,2501,2320,Portland,Lamar,False,pre,False,,False,2026-12-10
 401926205,2026-12-10T23:00Z,2678,495,VMI,Bluefield,False,pre,False,,False,2026-12-10
 401924269,2026-12-11T00:00Z,2287,299,Illinois State,Long Beach State,False,pre,False,,False,2026-12-10
 401921110,2026-12-11T00:00Z,91,2589,Bellarmine,Spalding,False,pre,False,,False,2026-12-10
@@ -2163,6 +2163,7 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401909559,2026-12-12T17:00Z,103,45,Boston College,George Washington,False,pre,False,,False,2026-12-12
 401909520,2026-12-12T17:00Z,46,153,Georgetown,North Carolina,False,pre,False,,False,2026-12-12
 401920080,2026-12-12T17:30Z,2244,295,George Mason,Old Dominion,False,pre,False,,False,2026-12-12
+401928627,2026-12-12T18:00Z,2627,2623,Tarleton State,Missouri State,False,pre,False,,False,2026-12-12
 401926213,2026-12-12T18:00Z,2747,3229,Wofford,Virginia Lynchburg,False,pre,False,,False,2026-12-12
 401923309,2026-12-12T18:00Z,311,104,Maine,Boston University,False,pre,False,,False,2026-12-12
 401921091,2026-12-12T18:00Z,2681,2378,Wagner,UMBC,False,pre,False,,False,2026-12-12
@@ -2219,7 +2220,6 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401921014,2026-12-12T21:30Z,2546,140,Southeast Missouri State,Kansas City,False,pre,False,,False,2026-12-12
 401920891,2026-12-12T21:30Z,164,2550,Rutgers,Seton Hall,False,pre,False,,False,2026-12-12
 401918079,2026-12-12T21:30Z,2628,228,TCU,Clemson,False,pre,False,,False,2026-12-12
-401928627,2026-12-12T22:00Z,2627,2623,Tarleton State,Missouri State,False,pre,False,,False,2026-12-12
 401926109,2026-12-12T22:00Z,55,2193,Jacksonville State,East Tennessee State,False,pre,False,,False,2026-12-12
 401925919,2026-12-12T22:00Z,2502,415,Portland State,George Fox,False,pre,False,,False,2026-12-12
 401921035,2026-12-12T22:00Z,290,350,Georgia Southern,UNC Wilmington,False,pre,False,,False,2026-12-12
@@ -2401,13 +2401,13 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401911948,2026-12-17T01:00Z,2032,6,Arkansas State,South Alabama,False,pre,False,,False,2026-12-16
 401921069,2026-12-17T01:30Z,326,2539,Texas State,San Francisco,False,pre,False,,False,2026-12-16
 401916310,2026-12-17T01:30Z,135,2640,Minnesota,Texas Southern,False,pre,False,,False,2026-12-16
+401911950,2026-12-17T01:30Z,2653,2348,Troy,Louisiana Tech,False,pre,False,,False,2026-12-16
 401906873,2026-12-17T02:00Z,251,235,Texas,Memphis,False,pre,False,,False,2026-12-16
 401918953,2026-12-17T02:00Z,97,112358,Louisville,Long Island University,False,pre,False,,False,2026-12-16
 401930159,2026-12-17T02:00Z,2638,3081,UTEP,UT Permian Basin,False,pre,False,,False,2026-12-16
 401926232,2026-12-17T02:00Z,2172,2862,Denver,Colorado Christian,False,pre,False,,False,2026-12-16
 401920437,2026-12-17T02:00Z,68,3084,Boise State,Utah Valley,False,pre,False,,False,2026-12-16
 401917576,2026-12-17T02:00Z,254,2501,Utah,Portland,False,pre,False,,False,2026-12-16
-401911950,2026-12-17T02:15Z,2653,2348,Troy,Louisiana Tech,False,pre,False,,False,2026-12-16
 401926075,2026-12-17T03:30Z,2483,2582,Oregon,Southern,False,pre,False,,False,2026-12-16
 401921179,2026-12-17T19:00Z,85,546,IU Indianapolis,Judson,False,pre,False,,False,2026-12-17
 401922513,2026-12-17T23:00Z,93,2287,Murray State,Illinois State,False,pre,False,,False,2026-12-17
@@ -6071,3 +6071,78 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401922017,2027-03-07T20:00Z,213,164,Penn State,Rutgers,False,pre,False,,False,2027-03-07
 401927746,2027-03-07T21:00Z,249,242,North Texas,Rice,False,pre,False,,False,2027-03-07
 401922015,2027-03-08T00:00Z,158,135,Nebraska,Minnesota,False,pre,False,,False,2027-03-07
+401940167,2027-03-16T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-16
+401940166,2027-03-16T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-16
+401940165,2027-03-16T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-16
+401940164,2027-03-16T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-16
+401940163,2027-03-16T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-16
+401940162,2027-03-16T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-16
+401940173,2027-03-17T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-17
+401940172,2027-03-17T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-17
+401940171,2027-03-17T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-17
+401940170,2027-03-17T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-17
+401940169,2027-03-17T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-17
+401940168,2027-03-17T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-17
+401940249,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940248,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940247,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940246,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940244,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940242,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940240,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940228,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940214,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940212,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940210,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940208,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940205,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940203,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940201,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940199,2027-03-18T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-18
+401940260,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940258,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940256,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940255,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940253,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940252,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940251,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940230,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940225,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940224,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940222,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940221,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940220,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940219,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940218,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940217,2027-03-19T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-19
+401940273,2027-03-20T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-20
+401940271,2027-03-20T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-20
+401940270,2027-03-20T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-20
+401940269,2027-03-20T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-20
+401940268,2027-03-20T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-20
+401940266,2027-03-20T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-20
+401940264,2027-03-20T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-20
+401940263,2027-03-20T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-20
+401940287,2027-03-21T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-21
+401940286,2027-03-21T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-21
+401940284,2027-03-21T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-21
+401940282,2027-03-21T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-21
+401940280,2027-03-21T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-21
+401940279,2027-03-21T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-21
+401940277,2027-03-21T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-21
+401940276,2027-03-21T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-21
+401940300,2027-03-25T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-25
+401940299,2027-03-25T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-25
+401940298,2027-03-25T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-25
+401940297,2027-03-25T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-25
+401940311,2027-03-26T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-26
+401940310,2027-03-26T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-26
+401940309,2027-03-26T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-26
+401940302,2027-03-26T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-26
+401940313,2027-03-27T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-27
+401940312,2027-03-27T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-27
+401940315,2027-03-28T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-28
+401940314,2027-03-28T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-03-28
+401940317,2027-04-03T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-04-03
+401940316,2027-04-03T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-04-03
+401940318,2027-04-05T04:00Z,-1,-2,TBD,TBD,True,pre,False,,False,2027-04-05
