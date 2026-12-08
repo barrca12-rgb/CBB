@@ -1618,3 +1618,8 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-09|401926148|total|under,2026-12-09,401926148,total,Under 142.5,under,2565,155,SIU Edwardsville,North Dakota,142.5,142.5,-105.0,FanDuel,3.85,138.65,0.98,yes,2026-12-08T19:42:51+00:00,,,,,,,,open,
 2026-12-09|401921161|spread|home,2026-12-09,401921161,spread,North Carolina A&T +4.5,home,2448,256,North Carolina A&T,James Madison,4.5,4.5,-110.0,FanDuel,2.54,-1.96,0.93,yes,2026-12-08T19:42:51+00:00,,,,,,,,open,
 2026-12-09|401911461|total|over,2026-12-09,401911461,total,Over 145.5,over,2440,2351,Nevada,Loyola Marymount,145.5,145.5,-110.0,FanDuel,3.86,149.36,0.98,yes,2026-12-08T19:42:51+00:00,,,,,,,,open,
+2026-12-09|401920312|total|under,2026-12-09,401920312,total,Under 156.5,under,59,2643,Georgia Tech,The Citadel,156.5,156.5,-110.0,FanDuel,3.73,152.77,0.98,yes,2026-12-08T20:07:07+00:00,,,,,,,,open,
+2026-12-09|401909548|total|over,2026-12-09,401909548,total,Over 155,over,2752,2870,Xavier,Purdue Fort Wayne,155.0,155.0,-110.0,Fanatics,4.36,159.36,1.47,yes,2026-12-08T20:07:07+00:00,,,,,,,,open,
+2026-12-09|401926736|total|under,2026-12-09,401926736,total,Under 147.5,under,2453,2630,North Alabama,UT Martin,147.5,147.5,-110.0,FanDuel,5.71,141.79,1.96,yes,2026-12-08T20:07:07+00:00,,,,,,,,open,
+2026-12-09|401926736|spread|home|bandB,2026-12-09,401926736,spread,North Alabama +4.5,home,2453,2630,North Alabama,UT Martin,4.5,4.5,-110.0,FanDuel,2.47,-2.03,0.5,yes,2026-12-08T20:07:34+00:00,,,,,,,,open,bandB
+2026-12-09|401921688|spread|home|bandB,2026-12-09,401921688,spread,Robert Morris +10.5,home,2523,2184,Robert Morris,Duquesne,10.5,10.5,-105.0,Caesars,2.01,-8.49,0.5,yes,2026-12-08T20:07:34+00:00,,,,,,,,open,bandB
