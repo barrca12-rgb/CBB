@@ -1627,3 +1627,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-09|401909558|spread|home,2026-12-09,401909558,spread,Boston College -13.5,home,103,111,Boston College,Northeastern,-13.5,-13.5,-118.0,DraftKings,3.03,16.53,0.93,yes,2026-12-08T23:42:48+00:00,,,,,,,,open,
 2026-12-08|401919024|total|over,2026-12-08,401919024,total,Over 147.5,over,5,2057,UAB,Belmont,147.5,147.5,-109.0,DraftKings,6.37,153.87,1.96,yes,2026-12-08T23:56:25+00:00,,,,,,,,open,
 2026-12-09|401911266|spread|home|bandB,2026-12-09,401911266,spread,Siena +3.5,home,2561,179,Siena,St. Bonaventure,3.5,3.5,-112.0,BetRivers,2.08,-1.42,0.5,yes,2026-12-09T00:28:46+00:00,,,,,,,,open,bandB
+2026-12-09|401911047|spread|home|bandB,2026-12-09,401911047,spread,Central Michigan +4.5,home,2117,2309,Central Michigan,Kent State,4.5,4.5,-112.0,BetRivers,2.37,-2.13,0.5,yes,2026-12-09T00:44:47+00:00,,,,,,,,open,bandB
+2026-12-09|401921743|spread|away|bandB,2026-12-09,401921743,spread,Utah State +5.5,away,252,328,BYU,Utah State,5.5,5.5,-108.0,DraftKings,2.08,3.42,0.5,yes,2026-12-09T00:44:47+00:00,,,,,,,,open,bandB
