@@ -1114,3 +1114,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-09T13:35:13+00:00,2026-12-09,401921013,2026-12-09T23:30Z,140,2197,Kansas City,Eastern Illinois,total,over,v1,Over 138.5,142.5,-114.0,BetRivers,2026-12-09T02:37:27+00:00,138.5,-110.0,FanDuel,4.0,657.8,0.0,4.0,142.5
 2026-12-09T13:35:13+00:00,2026-12-09,401920346,2026-12-10T02:00Z,254,2856,Utah,California Baptist,spread,home,bandB,Utah -11.5,-14.5,-103.0,DraftKings,2026-12-08T23:40:18+00:00,-11.5,-118.0,FanDuel,3.0,834.9,-0.76,2.24,13.74
 2026-12-09T14:18:57+00:00,2026-12-09,401920745,2026-12-10T00:30Z,2166,2097,Davidson,Campbell,spread,home,bandB,Davidson -10.5,-11.5,-104.0,BetRivers,2026-12-09T01:20:32+00:00,-10.5,-110.0,FanDuel,1.0,778.4,1.29,2.29,12.79
+2026-12-09T14:42:37+00:00,2026-12-09,401911266,2026-12-10T00:00Z,2561,179,Siena,St. Bonaventure,total,under,v1,Under 163.5,163.5,-115.0,theScore Bet,2026-12-08T23:40:18+00:00,163.5,-105.0,FanDuel,0.0,902.3,3.04,3.04,160.46
