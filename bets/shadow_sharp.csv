@@ -1313,3 +1313,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-09|401926736|total|under,2026-12-09,total,Under 147.5,147.5,-110.0,5.71,1.96,,,True,0.5,5.21,True,,,,,147.0,0.5
 2026-12-09|401921688|total|over,2026-12-09,total,Over 132.5,132.5,-108.0,3.28,0.98,,,False,,,False,,,,,,
 2026-12-09|401909558|spread|home,2026-12-09,spread,Boston College -13.5,-13.5,-118.0,3.03,0.93,,,True,0.5,2.53,True,,,,,-14.0,0.5
+2026-12-08|401919024|total|over,2026-12-08,total,Over 147.5,147.5,-109.0,6.37,1.96,,,True,0.0,6.37,True,146.5,-1.0,147.0,-0.5,147.5,0.0

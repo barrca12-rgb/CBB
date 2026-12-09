@@ -1625,3 +1625,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-09|401921688|spread|home|bandB,2026-12-09,401921688,spread,Robert Morris +10.5,home,2523,2184,Robert Morris,Duquesne,10.5,10.5,-105.0,Caesars,2.01,-8.49,0.5,yes,2026-12-08T20:07:34+00:00,,,,,,,,open,bandB
 2026-12-09|401921688|total|over,2026-12-09,401921688,total,Over 132.5,over,2523,2184,Robert Morris,Duquesne,132.5,132.5,-108.0,DraftKings,3.28,135.78,0.98,yes,2026-12-08T23:42:48+00:00,,,,,,,,open,
 2026-12-09|401909558|spread|home,2026-12-09,401909558,spread,Boston College -13.5,home,103,111,Boston College,Northeastern,-13.5,-13.5,-118.0,DraftKings,3.03,16.53,0.93,yes,2026-12-08T23:42:48+00:00,,,,,,,,open,
+2026-12-08|401919024|total|over,2026-12-08,401919024,total,Over 147.5,over,5,2057,UAB,Belmont,147.5,147.5,-109.0,DraftKings,6.37,153.87,1.96,yes,2026-12-08T23:56:25+00:00,,,,,,,,open,
