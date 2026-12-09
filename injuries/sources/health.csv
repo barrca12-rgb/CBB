@@ -33623,3 +33623,7 @@ pulled_at,source,ok,rows,teams_matched,players_matched,unmatched_teams,error,sec
 2026-12-09T22:40:49+00:00,rotowire,True,5,1.0,1.0,,,0.2,1284.0
 2026-12-09T22:40:49+00:00,covers,True,125,0.976,0.0,Miami (FL) Hurricanes; Utah Runnin' Utes,,1.7,1938744.0
 2026-12-09T22:40:49+00:00,cbs,True,0,,,,,0.9,466823.0
+2026-12-09T22:50:47+00:00,espn,True,0,,,,,1.1,149.0
+2026-12-09T22:50:47+00:00,rotowire,True,5,1.0,1.0,,,0.2,1284.0
+2026-12-09T22:50:47+00:00,covers,True,125,0.976,0.0,Miami (FL) Hurricanes; Utah Runnin' Utes,,1.6,1938744.0
+2026-12-09T22:50:47+00:00,cbs,True,0,,,,,0.1,466774.0
