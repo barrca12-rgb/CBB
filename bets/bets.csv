@@ -1646,6 +1646,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-10|401925034|total|under,2026-12-10,401925034,total,Under 154.5,under,2377,2572,McNeese,Southern Miss,154.5,154.5,-110.0,FanDuel,3.21,151.29,0.88,yes,2026-12-09T18:07:05+00:00,,,,,,,,open,
 2026-12-10|401911341|spread|home,2026-12-10,401911341,spread,Austin Peay -6.5,home,2046,2005,Austin Peay,Air Force,-6.5,-6.5,-105.0,FanDuel,2.8,9.3,0.83,yes,2026-12-09T18:07:05+00:00,,,,,,,,open,
 2026-12-10|401927394|spread|home|bandB,2026-12-10,401927394,spread,Howard +1.5,home,47,2350,Howard,Loyola Chicago,1.5,1.5,100.0,theScore Bet,2.03,0.53,0.5,yes,2026-12-09T18:07:23+00:00,,,,,,,,open,bandB
-2026-12-09|401926230|total|over,2026-12-09,401926230,total,Over 147.5,over,2172,2534,Denver,Sam Houston,147.5,147.5,-105.0,theScore Bet,4.58,152.08,1.29,yes,2026-12-09T20:35:34+00:00,,,,,,,,open,
+2026-12-09|401926230|total|over,2026-12-09,401926230,total,Over 147.5,over,2172,2534,Denver,Sam Houston,147.5,147.5,-105.0,theScore Bet,4.58,152.08,1.29,yes,2026-12-09T20:35:34+00:00,147.5,0.0,0.0,64.0,77.0,L,-1.29,settled,
 2026-12-10|401918459|spread|away|bandB,2026-12-10,401918459,spread,William & Mary +1.5,away,48,2729,Delaware,William & Mary,1.5,1.5,-110.0,theScore Bet,2.2,-0.7,0.5,yes,2026-12-09T20:38:21+00:00,,,,,,,,open,bandB
 2026-12-10|401917565|spread|away,2026-12-10,401917565,spread,Lamar +1.5,away,2501,2320,Portland,Lamar,1.5,1.5,-114.0,DraftKings,3.11,-1.61,0.83,yes,2026-12-09T21:21:59+00:00,,,,,,,,open,
+2026-12-09|401911266|total|under,2026-12-09,401911266,total,Under 163.5,under,2561,179,Siena,St. Bonaventure,163.5,163.5,-105.0,DraftKings,5.02,158.48,1.68,yes,2026-12-09T23:00:57+00:00,,,,,,,,open,
