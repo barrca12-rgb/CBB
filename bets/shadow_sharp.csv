@@ -1323,3 +1323,5 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-09|401927384|spread|home,2026-12-09,spread,Murray State -42.5,-42.5,-110.0,4.25,1.29,,,True,0.0,4.25,True,,,,,-42.5,0.0
 2026-12-09|401927384|total|over,2026-12-09,total,Over 161.5,161.5,-110.0,3.03,0.88,,,True,1.0,2.03,True,162.5,1.0,,,162.0,0.5
 2026-12-09|401926736|spread|home,2026-12-09,spread,North Alabama +4.5,4.5,-110.0,2.54,0.83,,,True,0.0,2.54,True,4.5,0.0,,,4.5,0.0
+2026-12-10|401917565|total|under,2026-12-10,total,Under 161,161.0,-110.0,3.68,0.88,,,False,,,False,,,,,,
+2026-12-10|401909778|total|under,2026-12-10,total,Under 134,134.0,-110.0,3.44,0.88,,,True,-1.0,4.44,True,,,,,135.0,-1.0

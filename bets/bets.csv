@@ -1640,3 +1640,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-09|401927384|total|over,2026-12-09,401927384,total,Over 161.5,over,93,2029,Murray State,Arkansas-Pine Bluff,161.5,161.5,-110.0,Caesars,3.03,164.53,0.88,yes,2026-12-09T04:23:55+00:00,,,,,,,,open,
 2026-12-09|401917564|spread|home|bandB,2026-12-09,401917564,spread,Saint Mary's -17.5,home,2608,166,Saint Mary's,New Mexico State,-17.5,-17.5,100.0,theScore Bet,2.46,19.96,0.5,yes,2026-12-09T11:57:43+00:00,,,,,,,,open,bandB
 2026-12-09|401926736|spread|home,2026-12-09,401926736,spread,North Alabama +4.5,home,2453,2630,North Alabama,UT Martin,4.5,4.5,-110.0,DraftKings,2.54,-1.96,0.83,yes,2026-12-09T12:19:29+00:00,,,,,,,,open,
+2026-12-10|401917565|total|under,2026-12-10,401917565,total,Under 161,under,2501,2320,Portland,Lamar,161.0,161.0,-110.0,Fanatics,3.68,157.32,0.88,yes,2026-12-09T17:45:42+00:00,,,,,,,,open,
+2026-12-10|401909778|total|under,2026-12-10,401909778,total,Under 134,under,2294,66,Iowa,Iowa State,134.0,134.0,-110.0,Fanatics,3.44,130.56,0.88,yes,2026-12-09T17:45:42+00:00,,,,,,,,open,
