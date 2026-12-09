@@ -1630,7 +1630,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-09|401911047|spread|home|bandB,2026-12-09,401911047,spread,Central Michigan +4.5,home,2117,2309,Central Michigan,Kent State,4.5,4.5,-112.0,BetRivers,2.37,-2.13,0.5,yes,2026-12-09T00:44:47+00:00,,,,,,,,open,bandB
 2026-12-09|401921743|spread|away|bandB,2026-12-09,401921743,spread,Utah State +5.5,away,252,328,BYU,Utah State,5.5,5.5,-108.0,DraftKings,2.08,3.42,0.5,yes,2026-12-09T00:44:47+00:00,,,,,,,,open,bandB
 2026-12-09|401909519|total|over,2026-12-09,401909519,total,Over 147.5,over,46,2520,Georgetown,Rider,147.5,147.5,-110.0,DraftKings,3.95,151.45,0.95,yes,2026-12-09T02:16:05+00:00,,,,,,,,open,
-2026-12-09|401923326|total|over,2026-12-09,401923326,total,Over 149.5,over,2529,2349,Sacred Heart,UMass Lowell,149.5,149.5,-115.0,BetMGM,3.44,152.94,0.91,yes,2026-12-09T02:52:23+00:00,,,,,,,,open,
+2026-12-09|401923326|total|over,2026-12-09,401923326,total,Over 149.5,over,2529,2349,Sacred Heart,UMass Lowell,149.5,149.5,-115.0,BetMGM,3.44,152.94,0.91,yes,2026-12-09T02:52:23+00:00,150.5,1.0,0.024163526633169896,62.0,63.0,L,-0.91,settled,
 2026-12-09|401909755|spread|away,2026-12-09,401909755,spread,Queens University +27.5,away,239,2511,Baylor,Queens University,27.5,27.5,-110.0,BetMGM,3.6,23.9,1.35,yes,2026-12-09T02:52:23+00:00,,,,,,,,open,
 2026-12-09|401929188|total|over,2026-12-09,401929188,total,Over 144.5,over,2250,2916,Gonzaga,Incarnate Word,144.5,144.5,-110.0,BetMGM,9.65,154.15,1.82,yes,2026-12-09T02:52:23+00:00,,,,,,,,open,
 2026-12-09|401926120|spread|away,2026-12-09,401926120,spread,Prairie View A&M +16,away,2492,2504,Pepperdine,Prairie View A&M,16.0,16.0,-110.0,Fanatics,3.81,12.19,1.35,yes,2026-12-09T02:52:23+00:00,,,,,,,,open,
