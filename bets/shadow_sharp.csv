@@ -1329,3 +1329,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-10|401925034|total|under,2026-12-10,total,Under 154.5,154.5,-110.0,3.21,0.88,,,False,,,False,,,,,,
 2026-12-10|401911341|spread|home,2026-12-10,spread,Austin Peay -6.5,-6.5,-105.0,2.8,0.83,,,True,0.0,2.8,True,,,,,-6.5,0.0
 2026-12-09|401926230|total|over,2026-12-09,total,Over 147.5,147.5,-105.0,4.58,1.29,,,False,,,False,,,,,,
+2026-12-10|401917565|spread|away,2026-12-10,spread,Lamar +1.5,1.5,-114.0,3.11,0.83,,,True,0.0,3.11,True,-1.5,0.0,,,,

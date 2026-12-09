@@ -1648,3 +1648,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-10|401927394|spread|home|bandB,2026-12-10,401927394,spread,Howard +1.5,home,47,2350,Howard,Loyola Chicago,1.5,1.5,100.0,theScore Bet,2.03,0.53,0.5,yes,2026-12-09T18:07:23+00:00,,,,,,,,open,bandB
 2026-12-09|401926230|total|over,2026-12-09,401926230,total,Over 147.5,over,2172,2534,Denver,Sam Houston,147.5,147.5,-105.0,theScore Bet,4.58,152.08,1.29,yes,2026-12-09T20:35:34+00:00,,,,,,,,open,
 2026-12-10|401918459|spread|away|bandB,2026-12-10,401918459,spread,William & Mary +1.5,away,48,2729,Delaware,William & Mary,1.5,1.5,-110.0,theScore Bet,2.2,-0.7,0.5,yes,2026-12-09T20:38:21+00:00,,,,,,,,open,bandB
+2026-12-10|401917565|spread|away,2026-12-10,401917565,spread,Lamar +1.5,away,2501,2320,Portland,Lamar,1.5,1.5,-114.0,DraftKings,3.11,-1.61,0.83,yes,2026-12-09T21:21:59+00:00,,,,,,,,open,
