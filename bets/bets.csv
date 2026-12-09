@@ -1637,3 +1637,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-09|401926120|total|over,2026-12-09,401926120,total,Over 143.5,over,2492,2504,Pepperdine,Prairie View A&M,143.5,143.5,-105.0,BetMGM,3.13,146.63,0.91,yes,2026-12-09T02:52:23+00:00,,,,,,,,open,
 2026-12-09|401927384|spread|home|bandB,2026-12-09,401927384,spread,Murray State -44.5,home,93,2029,Murray State,Arkansas-Pine Bluff,-44.5,-44.5,-110.0,BetMGM,2.25,46.75,0.5,yes,2026-12-09T02:52:43+00:00,,,,,,,,open,bandB
 2026-12-09|401927384|spread|home,2026-12-09,401927384,spread,Murray State -42.5,home,93,2029,Murray State,Arkansas-Pine Bluff,-42.5,-42.5,-110.0,BetMGM,4.25,46.75,1.29,yes,2026-12-09T03:22:46+00:00,,,,,,,,open,
+2026-12-09|401927384|total|over,2026-12-09,401927384,total,Over 161.5,over,93,2029,Murray State,Arkansas-Pine Bluff,161.5,161.5,-110.0,Caesars,3.03,164.53,0.88,yes,2026-12-09T04:23:55+00:00,,,,,,,,open,

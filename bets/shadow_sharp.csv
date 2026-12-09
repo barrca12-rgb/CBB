@@ -1321,3 +1321,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-09|401926120|spread|away,2026-12-09,spread,Prairie View A&M +16,16.0,-110.0,3.81,1.35,,,True,0.0,3.81,True,,,,,-16.0,0.0
 2026-12-09|401926120|total|over,2026-12-09,total,Over 143.5,143.5,-105.0,3.13,0.91,,,True,-0.5,3.63,True,,,,,143.0,-0.5
 2026-12-09|401927384|spread|home,2026-12-09,spread,Murray State -42.5,-42.5,-110.0,4.25,1.29,,,True,0.0,4.25,True,,,,,-42.5,0.0
+2026-12-09|401927384|total|over,2026-12-09,total,Over 161.5,161.5,-110.0,3.03,0.88,,,True,1.0,2.03,True,162.5,1.0,,,162.0,0.5
