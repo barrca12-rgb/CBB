@@ -1659,3 +1659,6 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-10|401920926|total|over,2026-12-10,401920926,total,Over 133.5,over,2154,116,Coppin State,Mount St. Mary's,133.5,133.5,-112.0,FanDuel,3.39,136.89,0.79,yes,2026-12-10T07:20:00+00:00,,,,,,,,open,
 2026-12-10|401920697|total|over,2026-12-10,401920697,total,Over 126.5,over,2771,261,Merrimack,Vermont,126.5,126.5,-105.0,BetMGM,3.31,129.81,0.79,yes,2026-12-10T07:20:00+00:00,,,,,,,,open,
 2026-12-11|401906856|spread|home,2026-12-11,401906856,spread,Purdue +2.5,home,2509,2633,Purdue,Tennessee,2.5,2.5,-120.0,FanDuel,2.56,0.06,0.82,yes,2026-12-10T17:22:02+00:00,,,,,,,,open,
+2026-12-11|401926231|spread|away,2026-12-11,401926231,spread,Denver +2.5,away,2636,2172,UTSA,Denver,2.5,2.5,-114.0,FanDuel,2.74,-0.24,0.82,yes,2026-12-10T18:06:42+00:00,,,,,,,,open,
+2026-12-11|401924923|spread|away,2026-12-11,401924923,spread,Wyoming +1.5,away,36,2751,Colorado State,Wyoming,1.5,1.5,-115.0,FanDuel,3.0,-1.5,0.82,yes,2026-12-10T18:06:42+00:00,,,,,,,,open,
+2026-12-11|401924923|total|under,2026-12-11,401924923,total,Under 150.5,under,36,2751,Colorado State,Wyoming,150.5,150.5,-110.0,FanDuel,4.71,145.79,1.19,yes,2026-12-10T18:06:42+00:00,,,,,,,,open,
