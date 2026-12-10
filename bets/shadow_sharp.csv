@@ -1342,3 +1342,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-11|401924923|spread|away,2026-12-11,spread,Wyoming +1.5,1.5,-115.0,3.0,0.82,,,True,0.5,2.5,True,,,,,-1.0,0.5
 2026-12-11|401924923|total|under,2026-12-11,total,Under 150.5,150.5,-110.0,4.71,1.19,,,True,1.0,3.71,True,,,,,149.5,1.0
 2026-12-12|401909792|spread|home,2026-12-12,spread,UConn +1.5,1.5,-120.0,4.04,1.23,,,False,,,False,,,,,,
+2026-12-12|401906765|spread|away,2026-12-12,spread,St. John's -3.5,-3.5,-112.0,2.51,0.82,,,False,,,False,,,,,,
