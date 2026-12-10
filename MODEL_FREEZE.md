@@ -1557,3 +1557,20 @@ f6788be4a6f10c477f9d383688173547c4247c8ca2706d75bf69428ba559da94  data/team_alia
 ```
 1a9b036af27086897271be7c5228519254091f40f940c1852b7dd25f12bdb38e  data/team_aliases.csv
 ```
+
+## 2026-12-10: live injury source ESPN -> RotoWire (approved by Chad)
+
+- **Why:** ESPN's league-wide injury feed returned 0 rows on all 8,501 pulls this season, so the model's injury
+  adjustment has been zero since opening night (research/injury_reports/PLUMBING.md). RotoWire returned rows on every
+  pull (8,502) and 100% of its players match ESPN athlete ids. Chad approved the switch on Dec 10.
+- **Change (`injuries/sources/choice.json`, new file):** `"source": "rotowire"`. `cbb/injuries.py` already reads it.
+  No code changed: P(miss) by status, the missing-minutes weight and every bet rule are the same. If RotoWire fails or
+  comes back empty on a run while ESPN has rows, that run falls back to ESPN as before.
+- **Effect:** small. RotoWire's free table shows only 5 players at a time, and a player counts only if he played his
+  team's last game. On the Dec 10 15:12 UTC pull that came to one team (Memphis, 1.4% of minutes expected missing).
+  Discord note: `2026-12-10-injury-source`.
+- **New fingerprint:**
+
+```
+41e6ca3855079203d8b7e2f9be7e3183c280b0e41fc3cd01ebcf50c28226b7b5  injuries/sources/choice.json
+```

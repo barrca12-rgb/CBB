@@ -193,5 +193,10 @@
   "id": "2026-11-24-team-names",
   "date": "2026-11-24",
   "text": "Data update, Nov 24: our previous odds feed ends after Nov 25, so all lines now come from our main odds feed. We matched four more team names in that feed (Army, Purdue Fort Wayne, Gardner-Webb, Sam Houston) so their games keep every sportsbook. The model, thresholds and stakes are unchanged."
+ },
+ {
+  "id": "2026-12-10-injury-source",
+  "date": "2026-12-10",
+  "text": "Data update, Dec 10: the model now takes its injury report from a different outlet. Our previous injury feed returned no listings all season, so injuries were not being counted. The new report lists fewer players at a time, so expect only small changes. The model, thresholds and stakes are unchanged."
  }
 ]

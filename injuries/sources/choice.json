@@ -1,0 +1,6 @@
+{
+ "source": "rotowire",
+ "approved": "2026-12-10, Chad (\"yes\" to switching the live injury source from ESPN to RotoWire)",
+ "reason": "ESPN's feed has returned 0 rows on every pull this season (8,501 pulls), so the live injury adjustment has been zero. RotoWire returned rows on every pull (8,502) with 100% of players matched. Caveat: its free table shows only 5 players at a time.",
+ "previous": "espn"
+}
