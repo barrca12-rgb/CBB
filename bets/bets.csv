@@ -1652,3 +1652,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-09|401911266|total|under,2026-12-09,401911266,total,Under 163.5,under,2561,179,Siena,St. Bonaventure,163.5,163.5,-105.0,DraftKings,5.02,158.48,1.68,yes,2026-12-09T23:00:57+00:00,,,,,,,,open,
 2026-12-10|401918060|spread|away,2026-12-10,401918060,spread,SE Louisiana +20.5,away,25,2545,California,SE Louisiana,20.5,20.5,-112.0,DraftKings,2.69,17.81,0.83,yes,2026-12-10T00:21:53+00:00,,,,,,,,open,
 2026-12-10|401924269|spread|away|bandB,2026-12-10,401924269,spread,Long Beach State +14.5,away,2287,299,Illinois State,Long Beach State,14.5,14.5,-115.0,theScore Bet,2.26,12.24,0.5,yes,2026-12-10T00:22:08+00:00,,,,,,,,open,bandB
+2026-12-10|401920385|spread|away,2026-12-10,401920385,spread,Maryland Eastern Shore +37,away,259,2379,Virginia Tech,Maryland Eastern Shore,37.0,37.0,-115.0,Fanatics,2.79,34.21,0.83,yes,2026-12-10T00:37:01+00:00,,,,,,,,open,
+2026-12-10|401920385|total|over,2026-12-10,401920385,total,Over 132.5,over,259,2379,Virginia Tech,Maryland Eastern Shore,132.5,132.5,-105.0,BetMGM,4.58,137.08,1.26,yes,2026-12-10T00:37:01+00:00,,,,,,,,open,
+2026-12-10|401920852|total|under,2026-12-10,401920852,total,Under 151.5,under,2900,2427,St. Thomas,UNC Asheville,151.5,151.5,-115.0,BetMGM,3.44,148.06,0.84,yes,2026-12-10T00:37:01+00:00,,,,,,,,open,
+2026-12-10|401920926|spread|home|bandB,2026-12-10,401920926,spread,Coppin State +1.5,home,2154,116,Coppin State,Mount St. Mary's,1.5,1.5,-110.0,Fanatics,2.3,0.8,0.5,yes,2026-12-10T00:37:19+00:00,,,,,,,,open,bandB
