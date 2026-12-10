@@ -1662,3 +1662,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-11|401926231|spread|away,2026-12-11,401926231,spread,Denver +2.5,away,2636,2172,UTSA,Denver,2.5,2.5,-114.0,FanDuel,2.74,-0.24,0.82,yes,2026-12-10T18:06:42+00:00,,,,,,,,open,
 2026-12-11|401924923|spread|away,2026-12-11,401924923,spread,Wyoming +1.5,away,36,2751,Colorado State,Wyoming,1.5,1.5,-115.0,FanDuel,3.0,-1.5,0.82,yes,2026-12-10T18:06:42+00:00,,,,,,,,open,
 2026-12-11|401924923|total|under,2026-12-11,401924923,total,Under 150.5,under,36,2751,Colorado State,Wyoming,150.5,150.5,-110.0,FanDuel,4.71,145.79,1.19,yes,2026-12-10T18:06:42+00:00,,,,,,,,open,
+2026-12-12|401909792|spread|home,2026-12-12,401909792,spread,UConn +1.5,home,41,2305,UConn,Kansas,1.5,1.5,-120.0,DraftKings,4.04,2.54,1.23,yes,2026-12-10T18:37:38+00:00,,,,,,,,open,
