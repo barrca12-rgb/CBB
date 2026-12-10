@@ -1664,3 +1664,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-11|401924923|total|under,2026-12-11,401924923,total,Under 150.5,under,36,2751,Colorado State,Wyoming,150.5,150.5,-110.0,FanDuel,4.71,145.79,1.19,yes,2026-12-10T18:06:42+00:00,,,,,,,,open,
 2026-12-12|401909792|spread|home,2026-12-12,401909792,spread,UConn +1.5,home,41,2305,UConn,Kansas,1.5,1.5,-120.0,DraftKings,4.04,2.54,1.23,yes,2026-12-10T18:37:38+00:00,,,,,,,,open,
 2026-12-12|401906765|spread|away,2026-12-12,401906765,spread,St. John's -3.5,away,333,2599,Alabama,St. John's,-3.5,-3.5,-112.0,FanDuel,2.51,-6.01,0.82,yes,2026-12-10T20:02:37+00:00,,,,,,,,open,
+2026-12-11|401911710|total|under,2026-12-11,401911710,total,Under 144.5,under,2710,2634,Western Illinois,Tennessee State,144.5,144.5,-110.0,FanDuel,3.12,141.38,0.79,yes,2026-12-10T21:21:15+00:00,,,,,,,,open,
