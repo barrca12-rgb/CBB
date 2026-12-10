@@ -1656,3 +1656,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-10|401920385|total|over,2026-12-10,401920385,total,Over 132.5,over,259,2379,Virginia Tech,Maryland Eastern Shore,132.5,132.5,-105.0,BetMGM,4.58,137.08,1.26,yes,2026-12-10T00:37:01+00:00,,,,,,,,open,
 2026-12-10|401920852|total|under,2026-12-10,401920852,total,Under 151.5,under,2900,2427,St. Thomas,UNC Asheville,151.5,151.5,-115.0,BetMGM,3.44,148.06,0.84,yes,2026-12-10T00:37:01+00:00,,,,,,,,open,
 2026-12-10|401920926|spread|home|bandB,2026-12-10,401920926,spread,Coppin State +1.5,home,2154,116,Coppin State,Mount St. Mary's,1.5,1.5,-110.0,Fanatics,2.3,0.8,0.5,yes,2026-12-10T00:37:19+00:00,,,,,,,,open,bandB
+2026-12-10|401920926|total|over,2026-12-10,401920926,total,Over 133.5,over,2154,116,Coppin State,Mount St. Mary's,133.5,133.5,-112.0,FanDuel,3.39,136.89,0.79,yes,2026-12-10T07:20:00+00:00,,,,,,,,open,
+2026-12-10|401920697|total|over,2026-12-10,401920697,total,Over 126.5,over,2771,261,Merrimack,Vermont,126.5,126.5,-105.0,BetMGM,3.31,129.81,0.79,yes,2026-12-10T07:20:00+00:00,,,,,,,,open,
