@@ -1691,3 +1691,10 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-12|401924861|spread|home,2026-12-12,401924861,spread,Quinnipiac +3.5,home,2514,2275,Quinnipiac,Hofstra,3.5,3.5,-120.0,FanDuel,3.0,-0.5,0.84,yes,2026-12-11T22:07:15+00:00,,,,,,,,open,
 2026-12-12|401920918|total|over,2026-12-12,401920918,total,Over 144,over,2815,2459,Lindenwood,Northern Illinois,144.0,144.0,-110.0,Fanatics,3.24,147.24,0.8,yes,2026-12-11T22:07:15+00:00,,,,,,,,open,
 2026-12-12|401928627|spread|away|bandB,2026-12-12,401928627,spread,Missouri State +8.5,away,2627,2623,Tarleton State,Missouri State,8.5,8.5,-110.0,FanDuel,2.26,6.24,0.5,yes,2026-12-11T22:07:41+00:00,,,,,,,,open,bandB
+2026-12-12|401920313|total|over,2026-12-12,401920313,total,Over 155.5,over,57,59,Florida,Georgia Tech,155.5,155.5,-105.0,theScore Bet,3.55,159.05,0.8,yes,2026-12-11T22:31:13+00:00,,,,,,,,open,
+2026-12-12|401917908|total|over,2026-12-12,401917908,total,Over 156,over,238,2698,Vanderbilt,West Georgia,156.0,156.0,-110.0,Fanatics,5.74,161.74,1.6,yes,2026-12-11T22:31:13+00:00,,,,,,,,open,
+2026-12-12|401917986|spread|home,2026-12-12,401917986,spread,Ole Miss -30.5,home,145,2433,Ole Miss,UL Monroe,-30.5,-30.5,-110.0,Caesars,2.59,33.09,0.84,yes,2026-12-11T22:31:13+00:00,,,,,,,,open,
+2026-12-12|401921162|spread|away,2026-12-12,401921162,spread,North Carolina A&T +10.5,away,231,2448,Furman,North Carolina A&T,10.5,10.5,-110.0,FanDuel,2.67,7.83,0.84,yes,2026-12-11T22:31:13+00:00,,,,,,,,open,
+2026-12-12|401920162|spread|home,2026-12-12,401920162,spread,BYU -21.5,home,252,2239,BYU,Cal State Fullerton,-21.5,-21.5,-110.0,FanDuel,2.55,24.05,0.84,yes,2026-12-11T22:31:13+00:00,,,,,,,,open,
+2026-12-12|401920126|spread|home,2026-12-12,401920126,spread,Cal Poly -4,home,13,149,Cal Poly,Montana,-4.0,-4.0,-115.0,Fanatics,4.02,8.02,1.26,yes,2026-12-11T22:31:13+00:00,,,,,,,,open,
+2026-12-12|401920853|spread|home|bandB,2026-12-12,401920853,spread,St. Thomas -2,home,2900,2032,St. Thomas,Arkansas State,-2.0,-2.0,-110.0,Fanatics,2.22,4.22,0.5,yes,2026-12-11T22:31:44+00:00,,,,,,,,open,bandB
