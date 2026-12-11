@@ -1698,3 +1698,9 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-12|401920162|spread|home,2026-12-12,401920162,spread,BYU -21.5,home,252,2239,BYU,Cal State Fullerton,-21.5,-21.5,-110.0,FanDuel,2.55,24.05,0.84,yes,2026-12-11T22:31:13+00:00,,,,,,,,open,
 2026-12-12|401920126|spread|home,2026-12-12,401920126,spread,Cal Poly -4,home,13,149,Cal Poly,Montana,-4.0,-4.0,-115.0,Fanatics,4.02,8.02,1.26,yes,2026-12-11T22:31:13+00:00,,,,,,,,open,
 2026-12-12|401920853|spread|home|bandB,2026-12-12,401920853,spread,St. Thomas -2,home,2900,2032,St. Thomas,Arkansas State,-2.0,-2.0,-110.0,Fanatics,2.22,4.22,0.5,yes,2026-12-11T22:31:44+00:00,,,,,,,,open,bandB
+2026-12-12|401924813|spread|away,2026-12-12,401924813,spread,Merrimack +28.5,away,127,2771,Michigan State,Merrimack,28.5,28.5,-110.0,DraftKings,2.99,25.51,0.84,yes,2026-12-11T22:54:19+00:00,,,,,,,,open,
+2026-12-12|401920853|spread|home,2026-12-12,401920853,spread,St. Thomas -1.5,home,2900,2032,St. Thomas,Arkansas State,-1.5,-1.5,-116.0,DraftKings,2.72,4.22,0.84,yes,2026-12-11T22:54:19+00:00,,,,,,,,open,
+2026-12-12|401911191|spread|away,2026-12-12,401911191,spread,South Florida +2.5,away,2168,58,Dayton,South Florida,2.5,2.5,-115.0,DraftKings,2.7,-0.2,0.84,yes,2026-12-11T22:54:19+00:00,,,,,,,,open,
+2026-12-12|401911476|spread|away,2026-12-12,401911476,spread,Southern Utah +15.5,away,23,253,San José State,Southern Utah,15.5,15.5,-110.0,DraftKings,3.19,12.31,0.84,yes,2026-12-11T22:54:19+00:00,,,,,,,,open,
+2026-12-12|401917569|spread|away|bandB,2026-12-12,401917569,spread,Utah Valley +3.5,away,279,3084,Pacific,Utah Valley,3.5,3.5,-115.0,DraftKings,2.09,1.41,0.5,yes,2026-12-11T22:54:34+00:00,,,,,,,,open,bandB
+2026-12-12|401920301|spread|home|bandB,2026-12-12,401920301,spread,Cal State Northridge -8.5,home,2463,155,Cal State Northridge,North Dakota,-8.5,-8.5,-110.0,Caesars,2.11,10.61,0.5,yes,2026-12-11T22:54:34+00:00,,,,,,,,open,bandB

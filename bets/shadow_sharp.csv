@@ -1370,3 +1370,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-12|401921162|spread|away,2026-12-12,spread,North Carolina A&T +10.5,10.5,-110.0,2.67,0.84,,,True,0.0,2.67,True,,,,,-10.5,0.0
 2026-12-12|401920162|spread|home,2026-12-12,spread,BYU -21.5,-21.5,-110.0,2.55,0.84,,,True,0.0,2.55,True,-21.5,0.0,,,-20.5,-1.0
 2026-12-12|401920126|spread|home,2026-12-12,spread,Cal Poly -4,-4.0,-115.0,4.02,1.26,,,True,0.0,4.02,True,,,,,-4.0,0.0
+2026-12-12|401924813|spread|away,2026-12-12,spread,Merrimack +28.5,28.5,-110.0,2.99,0.84,,,True,1.0,1.99,False,-27.5,1.0,,,-28.5,0.0
+2026-12-12|401920853|spread|home,2026-12-12,spread,St. Thomas -1.5,-1.5,-116.0,2.72,0.84,,,True,1.0,1.72,False,-2.5,1.0,,,-2.0,0.5
+2026-12-12|401911191|spread|away,2026-12-12,spread,South Florida +2.5,2.5,-115.0,2.7,0.84,,,True,0.0,2.7,True,,,,,-2.5,0.0
+2026-12-12|401911476|spread|away,2026-12-12,spread,Southern Utah +15.5,15.5,-110.0,3.19,0.84,,,True,1.0,2.19,True,,,,,-14.5,1.0
