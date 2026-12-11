@@ -1667,3 +1667,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-11|401911710|total|under,2026-12-11,401911710,total,Under 144.5,under,2710,2634,Western Illinois,Tennessee State,144.5,144.5,-110.0,FanDuel,3.12,141.38,0.79,yes,2026-12-10T21:21:15+00:00,,,,,,,,open,
 2026-12-12|401906872|spread|away,2026-12-12,401906872,spread,Miami +1.5,away,251,2390,Texas,Miami,1.5,1.5,-102.0,FanDuel,3.0,-1.5,0.82,yes,2026-12-10T22:31:12+00:00,,,,,,,,open,
 2026-12-11|401912236|total|over,2026-12-11,401912236,total,Over 135.5,over,171,349,Columbia,Army,135.5,135.5,-115.0,FanDuel,3.62,139.12,0.79,yes,2026-12-10T23:01:12+00:00,,,,,,,,open,
+2026-12-10|401911341|total|under,2026-12-10,401911341,total,Under 168.5,under,2046,2005,Austin Peay,Air Force,168.5,168.5,-105.0,theScore Bet,5.78,162.72,1.56,yes,2026-12-11T00:21:41+00:00,,,,,,,,open,
