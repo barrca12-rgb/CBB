@@ -1684,3 +1684,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-12|401916309|spread|home,2026-12-12,401916309,spread,SMU +2.5,home,2567,135,SMU,Minnesota,2.5,2.5,-110.0,Fanatics,3.37,0.87,0.84,yes,2026-12-11T21:15:33+00:00,,,,,,,,open,
 2026-12-12|401921888|total|over,2026-12-12,401921888,total,Over 172.5,over,356,213,Illinois,Penn State,172.5,172.5,-115.0,FanDuel,3.48,175.98,0.8,yes,2026-12-11T21:15:33+00:00,,,,,,,,open,
 2026-12-12|401920897|spread|home|bandB,2026-12-12,401920897,spread,Wisconsin +2.5,home,275,222,Wisconsin,Villanova,2.5,2.5,-105.0,Fanatics,2.37,-0.13,0.5,yes,2026-12-11T21:15:51+00:00,,,,,,,,open,bandB
+2026-12-12|401920897|spread|home,2026-12-12,401920897,spread,Wisconsin +3.5,home,275,222,Wisconsin,Villanova,3.5,3.5,-110.0,FanDuel,3.37,-0.13,0.84,yes,2026-12-11T21:32:42+00:00,,,,,,,,open,
