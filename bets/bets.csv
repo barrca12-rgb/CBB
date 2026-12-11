@@ -1678,3 +1678,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-12|401920283|spread|home,2026-12-12,401920283,spread,Duquesne -18.5,home,2184,2099,Duquesne,Canisius,-18.5,-18.5,-110.0,FanDuel,4.1,22.6,1.23,yes,2026-12-11T18:04:33+00:00,,,,,,,,open,
 2026-12-12|401921889|spread|home,2026-12-12,401921889,spread,Michigan -14,home,130,77,Michigan,Northwestern,-14.0,-14.0,-110.0,Fanatics,4.02,18.02,1.26,yes,2026-12-11T18:54:29+00:00,,,,,,,,open,
 2026-12-12|401920313|spread|home|bandB,2026-12-12,401920313,spread,Florida -22.5,home,57,59,Florida,Georgia Tech,-22.5,-22.5,-120.0,FanDuel,2.35,24.85,0.5,yes,2026-12-11T18:54:44+00:00,,,,,,,,open,bandB
+2026-12-12|401916321|total|under,2026-12-12,401916321,total,Under 153.5,under,87,194,Notre Dame,Ohio State,153.5,153.5,-110.0,FanDuel,5.25,148.25,1.6,yes,2026-12-11T20:30:14+00:00,,,,,,,,open,
+2026-12-12|401916321|spread|away|bandB,2026-12-12,401916321,spread,Ohio State +1.5,away,87,194,Notre Dame,Ohio State,1.5,1.5,-115.0,FanDuel,2.16,-0.66,0.5,yes,2026-12-11T20:30:37+00:00,,,,,,,,open,bandB
