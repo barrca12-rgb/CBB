@@ -1207,3 +1207,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-12T18:50:33+00:00,2026-12-12,401922051,2026-12-12T19:00Z,2169,2344,Delaware State,Longwood,total,under,v1,Under 150.5,148.5,-110.0,Caesars,2026-12-12T05:36:33+00:00,150.5,-110.0,Caesars,2.0,794.0,1.73,3.73,146.77
 2026-12-12T19:06:24+00:00,2026-12-12,401925869,2026-12-12T20:00Z,202,50,Tulsa,Florida A&M,spread,away,bandB,Florida A&M +34.5,32.5,-109.0,BetRivers,2026-12-12T05:51:49+00:00,34.5,-110.0,Caesars,2.0,794.6,0.38,2.38,32.12
 2026-12-12T19:06:24+00:00,2026-12-12,401919740,2026-12-12T20:00Z,2674,2130,Valparaiso,Chicago State,spread,away,bandB,Chicago State +17.5,15.5,-110.0,Fanatics,2026-12-12T03:46:13+00:00,17.5,-112.0,DraftKings,2.0,920.2,0.17,2.17,15.33
+2026-12-12T19:53:29+00:00,2026-12-12,401929401,2026-12-12T20:00Z,198,309,Oral Roberts,Louisiana,total,over,v1,Over 133.5,134.5,-109.0,BetRivers,2026-12-11T22:27:27+00:00,133.5,-105.0,BetMGM,1.0,1286.0,2.44,3.44,136.94

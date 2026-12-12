@@ -1734,3 +1734,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-12|401920080|total|over,2026-12-12,401920080,total,Over 126.5,over,2244,295,George Mason,Old Dominion,126.5,126.5,-105.0,theScore Bet,4.15,130.65,1.17,yes,2026-12-12T16:48:29+00:00,,,,,,,,open,
 2026-12-12|401911398|total|over,2026-12-12,401911398,total,Over 146.5,over,2241,2097,Gardner-Webb,Campbell,146.5,146.5,-105.0,theScore Bet,3.89,150.39,0.78,yes,2026-12-12T17:24:53+00:00,,,,,,,,open,
 2026-12-12|401918061|total|over,2026-12-12,401918061,total,Over 150.5,over,25,27,California,UC Riverside,150.5,150.5,-109.0,BetRivers,3.05,153.55,0.76,yes,2026-12-12T19:07:02+00:00,,,,,,,,open,
+2026-12-13|401920432|spread|away,2026-12-13,401920432,spread,Western Carolina +28.5,away,258,2717,Virginia,Western Carolina,28.5,28.5,-105.0,theScore Bet,2.54,25.96,0.83,yes,2026-12-12T19:55:28+00:00,,,,,,,,open,
+2026-12-13|401926832|spread|away|bandB,2026-12-13,401926832,spread,Monmouth +1.5,away,2523,2405,Robert Morris,Monmouth,1.5,1.5,-115.0,theScore Bet,2.08,-0.58,0.5,yes,2026-12-12T19:55:43+00:00,,,,,,,,open,bandB
