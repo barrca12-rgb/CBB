@@ -1706,3 +1706,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-12|401920301|spread|home|bandB,2026-12-12,401920301,spread,Cal State Northridge -8.5,home,2463,155,Cal State Northridge,North Dakota,-8.5,-8.5,-110.0,Caesars,2.11,10.61,0.5,yes,2026-12-11T22:54:34+00:00,,,,,,,,open,bandB
 2026-12-12|401909766|spread|home,2026-12-12,401909766,spread,Colorado -10.5,home,38,2110,Colorado,Central Arkansas,-10.5,-10.5,-120.0,FanDuel,2.6,13.1,0.84,yes,2026-12-12T00:10:29+00:00,,,,,,,,open,
 2026-12-12|401924915|total|under,2026-12-12,401924915,total,Under 155.5,under,2439,265,UNLV,Washington State,155.5,155.5,-110.0,FanDuel,3.01,152.49,0.81,yes,2026-12-12T02:22:43+00:00,,,,,,,,open,
+2026-12-12|401920241|spread|home,2026-12-12,401920241,spread,New Hampshire +2.5,home,160,159,New Hampshire,Dartmouth,2.5,2.5,-110.0,DraftKings,4.23,1.73,1.29,yes,2026-12-12T03:02:23+00:00,,,,,,,,open,
