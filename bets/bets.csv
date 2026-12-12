@@ -1658,7 +1658,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-10|401920926|spread|home|bandB,2026-12-10,401920926,spread,Coppin State +1.5,home,2154,116,Coppin State,Mount St. Mary's,1.5,1.5,-110.0,Fanatics,2.3,0.8,0.5,yes,2026-12-10T00:37:19+00:00,1.0,0.5,0.01758434989146518,63.0,60.0,W,0.455,settled,bandB
 2026-12-10|401920926|total|over,2026-12-10,401920926,total,Over 133.5,over,2154,116,Coppin State,Mount St. Mary's,133.5,133.5,-112.0,FanDuel,3.39,136.89,0.79,yes,2026-12-10T07:20:00+00:00,136.5,3.0,0.07213729233996413,63.0,60.0,L,-0.79,settled,
 2026-12-10|401920697|total|over,2026-12-10,401920697,total,Over 126.5,over,2771,261,Merrimack,Vermont,126.5,126.5,-105.0,BetMGM,3.31,129.81,0.79,yes,2026-12-10T07:20:00+00:00,126.5,0.0,0.0,74.0,84.0,W,0.752,settled,
-2026-12-11|401906856|spread|home,2026-12-11,401906856,spread,Purdue +2.5,home,2509,2633,Purdue,Tennessee,2.5,2.5,-120.0,FanDuel,2.56,0.06,0.82,yes,2026-12-10T17:22:02+00:00,,,,,,,,open,
+2026-12-11|401906856|spread|home,2026-12-11,401906856,spread,Purdue +2.5,home,2509,2633,Purdue,Tennessee,2.5,2.5,-120.0,FanDuel,2.56,0.06,0.82,yes,2026-12-10T17:22:02+00:00,3.5,-1.0,-0.03513455315346398,90.0,63.0,W,0.683,settled,
 2026-12-11|401926231|spread|away,2026-12-11,401926231,spread,Denver +2.5,away,2636,2172,UTSA,Denver,2.5,2.5,-114.0,FanDuel,2.74,-0.24,0.82,yes,2026-12-10T18:06:42+00:00,1.5,1.0,0.03513455315346392,73.0,81.0,W,0.719,settled,
 2026-12-11|401924923|spread|away,2026-12-11,401924923,spread,Wyoming +1.5,away,36,2751,Colorado State,Wyoming,1.5,1.5,-115.0,FanDuel,3.0,-1.5,0.82,yes,2026-12-10T18:06:42+00:00,,,,,,,,open,
 2026-12-11|401924923|total|under,2026-12-11,401924923,total,Under 150.5,under,36,2751,Colorado State,Wyoming,150.5,150.5,-110.0,FanDuel,4.71,145.79,1.19,yes,2026-12-10T18:06:42+00:00,,,,,,,,open,
@@ -1707,3 +1707,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-12|401909766|spread|home,2026-12-12,401909766,spread,Colorado -10.5,home,38,2110,Colorado,Central Arkansas,-10.5,-10.5,-120.0,FanDuel,2.6,13.1,0.84,yes,2026-12-12T00:10:29+00:00,,,,,,,,open,
 2026-12-12|401924915|total|under,2026-12-12,401924915,total,Under 155.5,under,2439,265,UNLV,Washington State,155.5,155.5,-110.0,FanDuel,3.01,152.49,0.81,yes,2026-12-12T02:22:43+00:00,,,,,,,,open,
 2026-12-12|401920241|spread|home,2026-12-12,401920241,spread,New Hampshire +2.5,home,160,159,New Hampshire,Dartmouth,2.5,2.5,-110.0,DraftKings,4.23,1.73,1.29,yes,2026-12-12T03:02:23+00:00,,,,,,,,open,
+2026-12-12|401925101|total|under,2026-12-12,401925101,total,Under 157,under,68,357,Boise State,Texas A&M-Corpus Christi,157.0,157.0,-110.0,Fanatics,3.04,153.96,0.81,yes,2026-12-12T03:14:53+00:00,,,,,,,,open,
+2026-12-12|401925869|total|over,2026-12-12,401925869,total,Over 142.5,over,202,50,Tulsa,Florida A&M,142.5,142.5,-110.0,DraftKings,4.97,147.47,1.22,yes,2026-12-12T03:14:53+00:00,,,,,,,,open,
