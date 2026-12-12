@@ -1709,3 +1709,17 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-12|401920241|spread|home,2026-12-12,401920241,spread,New Hampshire +2.5,home,160,159,New Hampshire,Dartmouth,2.5,2.5,-110.0,DraftKings,4.23,1.73,1.29,yes,2026-12-12T03:02:23+00:00,,,,,,,,open,
 2026-12-12|401925101|total|under,2026-12-12,401925101,total,Under 157,under,68,357,Boise State,Texas A&M-Corpus Christi,157.0,157.0,-110.0,Fanatics,3.04,153.96,0.81,yes,2026-12-12T03:14:53+00:00,,,,,,,,open,
 2026-12-12|401925869|total|over,2026-12-12,401925869,total,Over 142.5,over,202,50,Tulsa,Florida A&M,142.5,142.5,-110.0,DraftKings,4.97,147.47,1.22,yes,2026-12-12T03:14:53+00:00,,,,,,,,open,
+2026-12-12|401921091|spread|home,2026-12-12,401921091,spread,Wagner +1.5,home,2681,2378,Wagner,UMBC,1.5,1.5,-120.0,DraftKings,2.67,1.17,0.88,yes,2026-12-12T03:30:27+00:00,,,,,,,,open,
+2026-12-12|401921091|total|over,2026-12-12,401921091,total,Over 133.5,over,2681,2378,Wagner,UMBC,133.5,133.5,-115.0,theScore Bet,3.53,137.03,0.81,yes,2026-12-12T03:30:27+00:00,,,,,,,,open,
+2026-12-12|401919813|total|under,2026-12-12,401919813,total,Under 144.5,under,112358,163,Long Island University,Princeton,144.5,144.5,-110.0,DraftKings,3.11,141.39,0.81,yes,2026-12-12T03:30:27+00:00,,,,,,,,open,
+2026-12-12|401922227|total|over,2026-12-12,401922227,total,Over 156.5,over,233,2454,South Dakota,North Florida,156.5,156.5,-115.0,DraftKings,5.26,161.76,1.62,yes,2026-12-12T03:30:27+00:00,,,,,,,,open,
+2026-12-12|401925091|spread|away,2026-12-12,401925091,spread,Stephen F. Austin +2.5,away,2348,2617,Louisiana Tech,Stephen F. Austin,2.5,2.5,-120.0,theScore Bet,2.77,-0.27,0.88,yes,2026-12-12T03:30:27+00:00,,,,,,,,open,
+2026-12-12|401909722|total|over,2026-12-12,401909722,total,Over 135.5,over,183,2385,Syracuse,Mercyhurst,135.5,135.5,-104.0,DraftKings,4.01,139.51,1.22,yes,2026-12-12T03:30:27+00:00,,,,,,,,open,
+2026-12-12|401926118|spread|home,2026-12-12,401926118,spread,Presbyterian +2.5,home,2506,2535,Presbyterian,Samford,2.5,2.5,100.0,theScore Bet,3.44,0.94,0.88,yes,2026-12-12T03:30:27+00:00,,,,,,,,open,
+2026-12-12|401923319|spread|home,2026-12-12,401923319,spread,UAlbany +11.5,home,399,2561,UAlbany,Siena,11.5,11.5,-118.0,DraftKings,2.7,-8.8,0.88,yes,2026-12-12T03:30:27+00:00,,,,,,,,open,
+2026-12-12|401923319|total|under,2026-12-12,401923319,total,Under 171.5,under,399,2561,UAlbany,Siena,171.5,171.5,-105.0,DraftKings,3.63,167.87,0.81,yes,2026-12-12T03:30:27+00:00,,,,,,,,open,
+2026-12-12|401925714|spread|home,2026-12-12,401925714,spread,Utah State -32,home,328,2737,Utah State,Winthrop,-32.0,-32.0,-110.0,Fanatics,4.47,36.47,1.32,yes,2026-12-12T03:30:27+00:00,,,,,,,,open,
+2026-12-12|401929007|spread|away,2026-12-12,401929007,spread,SE Louisiana +11.5,away,62,2545,Hawai'i,SE Louisiana,11.5,11.5,-105.0,theScore Bet,2.54,8.96,0.88,yes,2026-12-12T03:30:27+00:00,,,,,,,,open,
+2026-12-12|401919813|spread|home|bandB,2026-12-12,401919813,spread,Long Island University +6.5,home,112358,163,Long Island University,Princeton,6.5,6.5,-118.0,DraftKings,2.19,-4.31,0.5,yes,2026-12-12T03:30:58+00:00,,,,,,,,open,bandB
+2026-12-12|401919853|spread|home|bandB,2026-12-12,401919853,spread,UMass Lowell -9.5,home,2349,284,UMass Lowell,Stonehill,-9.5,-9.5,-117.0,DraftKings,2.45,11.95,0.5,yes,2026-12-12T03:30:58+00:00,,,,,,,,open,bandB
+2026-12-12|401922287|spread|home|bandB,2026-12-12,401922287,spread,Davidson -21.5,home,2166,2908,Davidson,South Carolina Upstate,-21.5,-21.5,-115.0,theScore Bet,2.0,23.5,0.5,yes,2026-12-12T03:30:58+00:00,,,,,,,,open,bandB
