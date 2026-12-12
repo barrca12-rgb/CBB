@@ -2139,24 +2139,24 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401911341,2026-12-11T01:00Z,2046,2005,Austin Peay,Air Force,False,post,True,2046.0,False,2026-12-10
 401925944,2026-12-11T02:00Z,3101,130183,Utah Tech,Justice,False,post,True,3101.0,False,2026-12-10
 401920161,2026-12-11T02:00Z,304,2239,Idaho State,Cal State Fullerton,False,post,True,2239.0,False,2026-12-10
-401918060,2026-12-11T03:00Z,25,2545,California,SE Louisiana,False,in,False,,False,2026-12-10
-401927372,2026-12-11T17:00Z,339,2855,Evansville,Brescia,False,pre,False,,False,2026-12-11
-401926231,2026-12-11T17:00Z,2636,2172,UTSA,Denver,False,pre,False,,False,2026-12-11
-401929375,2026-12-12T00:00Z,2453,2161,North Alabama,Cumberland,False,pre,False,,False,2026-12-11
-401926798,2026-12-12T00:00Z,2335,3077,Liberty,Kentucky Christian,False,pre,False,,False,2026-12-11
-401925928,2026-12-12T00:00Z,94,2569,Northern Kentucky,South Carolina State,False,pre,False,,False,2026-12-11
-401918963,2026-12-12T00:00Z,152,2430,NC State,UNC Greensboro,False,pre,False,,False,2026-12-11
-401912236,2026-12-12T00:00Z,171,349,Columbia,Army,False,pre,False,,False,2026-12-11
-401911710,2026-12-12T00:00Z,2710,2634,Western Illinois,Tennessee State,False,pre,False,,False,2026-12-11
-401927355,2026-12-12T00:30Z,2181,2428,Drake,North Carolina Central,False,pre,False,,False,2026-12-11
-401906856,2026-12-12T01:00Z,2509,2633,Purdue,Tennessee,False,pre,False,,False,2026-12-11
-401924923,2026-12-12T01:00Z,36,2751,Colorado State,Wyoming,False,pre,False,,False,2026-12-11
-401911402,2026-12-12T01:00Z,235,2253,Memphis,Grand Canyon,False,pre,False,,False,2026-12-11
-401909803,2026-12-12T01:30Z,2306,2724,Kansas State,Wichita State,True,pre,False,,False,2026-12-11
-401925016,2026-12-12T02:30Z,204,2320,Oregon State,Lamar,False,pre,False,,False,2026-12-11
-401917566,2026-12-12T02:30Z,301,2504,San Diego,Prairie View A&M,False,pre,False,,False,2026-12-11
-401927391,2026-12-12T03:00Z,300,2460,UC Irvine,Northern Iowa,False,pre,False,,False,2026-12-11
-401925883,2026-12-12T03:00Z,21,147,San Diego State,Montana State,False,pre,False,,False,2026-12-11
+401918060,2026-12-11T03:00Z,25,2545,California,SE Louisiana,False,post,True,25.0,False,2026-12-10
+401927372,2026-12-11T17:00Z,339,2855,Evansville,Brescia,False,post,True,339.0,False,2026-12-11
+401926231,2026-12-11T17:00Z,2636,2172,UTSA,Denver,False,post,True,2172.0,False,2026-12-11
+401929375,2026-12-12T00:00Z,2453,2161,North Alabama,Cumberland,False,post,True,2453.0,False,2026-12-11
+401926798,2026-12-12T00:00Z,2335,3077,Liberty,Kentucky Christian,False,post,True,2335.0,False,2026-12-11
+401925928,2026-12-12T00:00Z,94,2569,Northern Kentucky,South Carolina State,False,post,True,94.0,False,2026-12-11
+401918963,2026-12-12T00:00Z,152,2430,NC State,UNC Greensboro,False,post,True,152.0,False,2026-12-11
+401912236,2026-12-12T00:00Z,171,349,Columbia,Army,False,post,True,171.0,False,2026-12-11
+401911710,2026-12-12T00:00Z,2710,2634,Western Illinois,Tennessee State,False,post,True,2634.0,False,2026-12-11
+401927355,2026-12-12T00:30Z,2181,2428,Drake,North Carolina Central,False,post,True,2181.0,False,2026-12-11
+401906856,2026-12-12T01:00Z,2509,2633,Purdue,Tennessee,False,post,True,2509.0,False,2026-12-11
+401924923,2026-12-12T01:00Z,36,2751,Colorado State,Wyoming,False,post,True,36.0,False,2026-12-11
+401911402,2026-12-12T01:00Z,235,2253,Memphis,Grand Canyon,False,post,True,2253.0,False,2026-12-11
+401909803,2026-12-12T01:30Z,2306,2724,Kansas State,Wichita State,True,post,True,2306.0,False,2026-12-11
+401925016,2026-12-12T02:30Z,204,2320,Oregon State,Lamar,False,in,False,,False,2026-12-11
+401917566,2026-12-12T02:30Z,301,2504,San Diego,Prairie View A&M,False,in,False,,False,2026-12-11
+401927391,2026-12-12T03:00Z,300,2460,UC Irvine,Northern Iowa,False,in,False,,False,2026-12-11
+401925883,2026-12-12T03:00Z,21,147,San Diego State,Montana State,False,in,False,,False,2026-12-11
 401920313,2026-12-12T17:00Z,57,59,Florida,Georgia Tech,True,pre,False,,False,2026-12-12
 401916293,2026-12-12T17:00Z,84,2116,Indiana,UCF,False,pre,False,,False,2026-12-12
 401920897,2026-12-12T17:00Z,275,222,Wisconsin,Villanova,True,pre,False,,False,2026-12-12
@@ -2234,14 +2234,13 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401917568,2026-12-12T23:30Z,167,2608,New Mexico,Saint Mary's,False,pre,False,,False,2026-12-12
 401909510,2026-12-12T23:30Z,139,305,Saint Louis,DePaul,False,pre,False,,False,2026-12-12
 401906797,2026-12-12T23:30Z,269,344,Marquette,Mississippi State,False,pre,False,,False,2026-12-12
-401921690,2026-12-13T00:00Z,142,158,Missouri,Nebraska,True,pre,False,,False,2026-12-12
+401921690,2026-12-13T00:00Z,158,142,Nebraska,Missouri,True,pre,False,,False,2026-12-12
 401926118,2026-12-13T00:00Z,2506,2535,Presbyterian,Samford,False,pre,False,,False,2026-12-12
 401924798,2026-12-13T00:00Z,2368,355,Marist,SUNY Oneonta,False,pre,False,,False,2026-12-12
 401923319,2026-12-13T00:00Z,399,2561,UAlbany,Siena,False,pre,False,,False,2026-12-12
 401920862,2026-12-13T00:00Z,276,3077,Marshall,Kentucky Christian,False,pre,False,,False,2026-12-12
 401920778,2026-12-13T00:00Z,314,2142,Iona,Colgate,False,pre,False,,False,2026-12-12
 401919025,2026-12-13T00:00Z,98,5,Western Kentucky,UAB,False,pre,False,,False,2026-12-12
-401917570,2026-12-13T00:00Z,93,2541,Murray State,Santa Clara,True,pre,False,,False,2026-12-12
 401911191,2026-12-13T00:00Z,2168,58,Dayton,South Florida,False,pre,False,,False,2026-12-12
 401911051,2026-12-13T00:00Z,2309,113,Kent State,Massachusetts,False,pre,False,,False,2026-12-12
 401920283,2026-12-13T00:30Z,2184,2099,Duquesne,Canisius,False,pre,False,,False,2026-12-12
@@ -2259,6 +2258,7 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401911462,2026-12-13T03:00Z,2440,2534,Nevada,Sam Houston,False,pre,False,,False,2026-12-12
 401909498,2026-12-13T03:00Z,156,2250,Creighton,Gonzaga,False,pre,False,,False,2026-12-12
 401929007,2026-12-13T04:59Z,62,2545,Hawai'i,SE Louisiana,False,pre,False,,False,2026-12-12
+401917570,2026-12-13T04:59Z,93,2541,Murray State,Santa Clara,True,pre,False,,False,2026-12-12
 401920432,2026-12-13T17:00Z,258,2717,Virginia,Western Carolina,False,pre,False,,False,2026-12-13
 401922214,2026-12-13T17:00Z,526,2016,Florida Gulf Coast,Alcorn State,False,pre,False,,False,2026-12-13
 401921246,2026-12-13T18:00Z,2697,2426,West Florida,Navy,False,pre,False,,False,2026-12-13
@@ -2416,12 +2416,12 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401924782,2026-12-18T00:00Z,2681,2363,Wagner,Manhattan,False,pre,False,,False,2026-12-17
 401920813,2026-12-18T00:00Z,245,107,Texas A&M,Holy Cross,False,pre,False,,False,2026-12-17
 401919026,2026-12-18T00:30Z,5,2393,UAB,Middle Tennessee,False,pre,False,,False,2026-12-17
-401917944,2026-12-18T00:30Z,2110,3134,Central Arkansas,Champion Christian,False,pre,False,,False,2026-12-17
 401909691,2026-12-18T01:00Z,150,2755,Duke,Grambling,False,pre,False,,False,2026-12-17
 401928809,2026-12-18T01:00Z,155,2739,North Dakota,Green Bay,False,pre,False,,False,2026-12-17
 401921163,2026-12-18T01:00Z,47,2448,Howard,North Carolina A&T,False,pre,False,,False,2026-12-17
 401928792,2026-12-18T01:30Z,166,3154,New Mexico State,Southwest,False,pre,False,,False,2026-12-17
 401924957,2026-12-18T01:30Z,2277,2447,Houston Christian,Nicholls,False,pre,False,,False,2026-12-17
+401917944,2026-12-18T01:30Z,2110,3134,Central Arkansas,Champion Christian,False,pre,False,,False,2026-12-17
 401920730,2026-12-18T02:00Z,2294,2065,Iowa,Bethune-Cookman,False,pre,False,,False,2026-12-17
 401920724,2026-12-18T02:00Z,331,2548,Eastern Washington,Seattle Pacific,False,pre,False,,False,2026-12-17
 401911528,2026-12-18T02:00Z,302,304,UC Davis,Idaho State,False,pre,False,,False,2026-12-17
@@ -2862,11 +2862,11 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401920731,2026-12-30T01:30Z,2294,233,Iowa,South Dakota,False,pre,False,,False,2026-12-29
 401917592,2026-12-30T02:00Z,328,279,Utah State,Pacific,False,pre,False,,False,2026-12-29
 401929618,2026-12-30T02:00Z,2638,2424,UTEP,New Mexico Highlands,False,pre,False,,False,2026-12-29
+401929183,2026-12-30T02:00Z,300,278,UC Irvine,Fresno State,False,pre,False,,False,2026-12-29
 401925019,2026-12-30T02:00Z,68,2320,Boise State,Lamar,False,pre,False,,False,2026-12-29
 401922525,2026-12-30T02:00Z,71,2674,Bradley,Valparaiso,False,pre,False,,False,2026-12-29
 401920958,2026-12-30T02:00Z,9,79,Arizona State,Southern Illinois,False,pre,False,,False,2026-12-29
 401926140,2026-12-30T03:00Z,26,21,UCLA,San Diego State,False,pre,False,,False,2026-12-29
-401929183,2026-12-30T03:00Z,300,278,UC Irvine,Fresno State,False,pre,False,,False,2026-12-29
 401921070,2026-12-30T03:00Z,2539,43,San Francisco,Yale,False,pre,False,,False,2026-12-29
 401917594,2026-12-30T03:00Z,2351,2492,Loyola Marymount,Pepperdine,False,pre,False,,False,2026-12-29
 401917591,2026-12-30T03:00Z,2608,163,Saint Mary's,Princeton,False,pre,False,,False,2026-12-29
@@ -3083,6 +3083,7 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401922229,2027-01-02T22:00Z,2627,2454,Tarleton State,North Florida,False,pre,False,,False,2027-01-02
 401921272,2027-01-02T22:00Z,2352,349,Loyola Maryland,Army,False,pre,False,,False,2027-01-02
 401920715,2027-01-02T22:00Z,288,2453,Lipscomb,North Alabama,False,pre,False,,False,2027-01-02
+401917395,2027-01-02T22:00Z,27,2540,UC Riverside,UC Santa Barbara,False,pre,False,,False,2027-01-02
 401913432,2027-01-02T22:00Z,70,253,Idaho,Southern Utah,False,pre,False,,False,2027-01-02
 401913431,2027-01-02T22:00Z,331,3101,Eastern Washington,Utah Tech,False,pre,False,,False,2027-01-02
 401911840,2027-01-02T22:00Z,2535,2193,Samford,East Tennessee State,False,pre,False,,False,2027-01-02
@@ -3115,7 +3116,6 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401922771,2027-01-03T01:00Z,197,38,Oklahoma State,Colorado,False,pre,False,,False,2027-01-02
 401922217,2027-01-03T01:00Z,2031,526,Little Rock,Florida Gulf Coast,False,pre,False,,False,2027-01-02
 401917598,2027-01-03T01:00Z,2501,2492,Portland,Pepperdine,False,pre,False,,False,2027-01-02
-401917395,2027-01-03T01:00Z,27,2540,UC Riverside,UC Santa Barbara,False,pre,False,,False,2027-01-02
 401917393,2027-01-03T01:00Z,2856,13,California Baptist,Cal Poly,False,pre,False,,False,2027-01-02
 401913435,2027-01-03T01:00Z,147,2458,Montana State,Northern Colorado,False,pre,False,,False,2027-01-02
 401911537,2027-01-03T01:00Z,2638,167,UTEP,New Mexico,False,pre,False,,False,2027-01-02
@@ -3340,7 +3340,6 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401925741,2027-01-09T05:00Z,2400,2504,Mississippi Valley State,Prairie View A&M,False,pre,False,,False,2027-01-09
 401925661,2027-01-09T05:00Z,2016,2010,Alcorn State,Alabama A&M,False,pre,False,,False,2027-01-09
 401911481,2027-01-09T05:00Z,23,2439,San José State,UNLV,False,pre,False,,False,2027-01-09
-401918124,2027-01-09T15:00Z,153,152,North Carolina,NC State,False,pre,False,,False,2027-01-09
 401902324,2027-01-09T16:00Z,57,238,Florida,Vanderbilt,False,pre,False,,False,2027-01-09
 401902325,2027-01-09T17:00Z,145,251,Ole Miss,Texas,False,pre,False,,False,2027-01-09
 401922785,2027-01-09T17:00Z,2306,12,Kansas State,Arizona,False,pre,False,,False,2027-01-09
@@ -3348,6 +3347,7 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401921251,2027-01-09T17:00Z,104,2426,Boston University,Navy,False,pre,False,,False,2027-01-09
 401920596,2027-01-09T17:00Z,46,156,Georgetown,Creighton,False,pre,False,,False,2027-01-09
 401918125,2027-01-09T17:00Z,228,154,Clemson,Wake Forest,False,pre,False,,False,2027-01-09
+401918124,2027-01-09T17:00Z,153,152,North Carolina,NC State,False,pre,False,,False,2027-01-09
 401913280,2027-01-09T17:00Z,160,2885,New Hampshire,NJIT,False,pre,False,,False,2027-01-09
 401918123,2027-01-09T17:30Z,59,87,Georgia Tech,Notre Dame,False,pre,False,,False,2027-01-09
 401913279,2027-01-09T17:30Z,311,2378,Maine,UMBC,False,pre,False,,False,2027-01-09
@@ -3510,6 +3510,7 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401927345,2027-01-12T00:00Z,2169,47,Delaware State,Howard,False,pre,False,,False,2027-01-11
 401925638,2027-01-12T00:00Z,2569,2154,South Carolina State,Coppin State,False,pre,False,,False,2027-01-11
 401924999,2027-01-12T00:00Z,2916,2617,Incarnate Word,Stephen F. Austin,False,pre,False,,False,2027-01-11
+401911856,2027-01-12T00:00Z,2382,2535,Mercer,Samford,False,pre,False,,False,2027-01-11
 401928395,2027-01-12T00:30Z,2755,50,Grambling,Florida A&M,False,pre,False,,False,2027-01-11
 401925084,2027-01-12T00:30Z,292,2466,UT Rio Grande Valley,Northwestern State,False,pre,False,,False,2027-01-11
 401925037,2027-01-12T00:30Z,2447,2377,Nicholls,McNeese,False,pre,False,,False,2027-01-11
@@ -3585,7 +3586,6 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401911986,2027-01-14T00:00Z,290,256,Georgia Southern,James Madison,False,pre,False,,False,2027-01-13
 401911985,2027-01-14T00:00Z,295,2026,Old Dominion,App State,False,pre,False,,False,2027-01-13
 401911857,2027-01-14T00:00Z,2430,2717,UNC Greensboro,Western Carolina,False,pre,False,,False,2027-01-13
-401911856,2027-01-14T00:00Z,2382,2535,Mercer,Samford,False,pre,False,,False,2027-01-13
 401911855,2027-01-14T00:00Z,2193,2635,East Tennessee State,Tennessee Tech,False,pre,False,,False,2027-01-13
 401911854,2027-01-14T00:00Z,2643,231,The Citadel,Furman,False,pre,False,,False,2027-01-13
 401911578,2027-01-14T00:45Z,2413,88,Morehead State,Southern Indiana,False,pre,False,,False,2027-01-13
@@ -3678,6 +3678,7 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401921045,2027-01-16T05:00Z,2504,2296,Prairie View A&M,Jackson State,False,pre,False,,False,2027-01-16
 401917613,2027-01-16T05:00Z,301,2172,San Diego,Denver,False,pre,False,,False,2027-01-16
 401911859,2027-01-16T15:00Z,2678,2643,VMI,The Citadel,False,pre,False,,False,2027-01-16
+401918141,2027-01-16T16:00Z,183,97,Syracuse,Louisville,False,pre,False,,False,2027-01-16
 401902342,2027-01-16T17:00Z,251,201,Texas,Oklahoma,False,pre,False,,False,2027-01-16
 401902341,2027-01-16T17:00Z,2633,8,Tennessee,Arkansas,False,pre,False,,False,2027-01-16
 401920608,2027-01-16T17:00Z,41,2752,UConn,Xavier,False,pre,False,,False,2027-01-16
@@ -3685,6 +3686,7 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401918136,2027-01-16T17:00Z,259,2567,Virginia Tech,SMU,False,pre,False,,False,2027-01-16
 401911579,2027-01-16T17:00Z,2634,2413,Tennessee State,Morehead State,False,pre,False,,False,2027-01-16
 401905629,2027-01-16T17:00Z,2335,98,Liberty,Western Kentucky,False,pre,False,,False,2027-01-16
+401902335,2027-01-16T18:00Z,333,57,Alabama,Florida,False,pre,False,,False,2027-01-16
 401921786,2027-01-16T18:00Z,84,130,Indiana,Michigan,False,pre,False,,False,2027-01-16
 401924787,2027-01-16T18:00Z,2363,2520,Manhattan,Rider,False,pre,False,,False,2027-01-16
 401924053,2027-01-16T18:00Z,2241,2427,Gardner-Webb,UNC Asheville,False,pre,False,,False,2027-01-16
@@ -3698,8 +3700,6 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401920606,2027-01-16T18:30Z,269,305,Marquette,DePaul,False,pre,False,,False,2027-01-16
 401921920,2027-01-16T19:00Z,120,356,Maryland,Illinois,False,pre,False,,False,2027-01-16
 401922802,2027-01-16T19:00Z,2305,2116,Kansas,UCF,False,pre,False,,False,2027-01-16
-401902335,2027-01-16T19:00Z,333,57,Alabama,Florida,False,pre,False,,False,2027-01-16
-401918141,2027-01-16T19:00Z,183,97,Syracuse,Louisville,False,pre,False,,False,2027-01-16
 401924883,2027-01-16T19:00Z,2612,2561,Saint Peter's,Siena,False,pre,False,,False,2027-01-16
 401924851,2027-01-16T19:00Z,2514,315,Quinnipiac,Niagara,False,pre,False,,False,2027-01-16
 401924054,2027-01-16T19:00Z,2506,2737,Presbyterian,Winthrop,False,pre,False,,False,2027-01-16
@@ -3875,10 +3875,10 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401922552,2027-01-19T01:00Z,2287,2181,Illinois State,Drake,False,pre,False,,False,2027-01-18
 401913456,2027-01-19T01:00Z,2692,70,Weber State,Idaho,False,pre,False,,False,2027-01-18
 401913458,2027-01-19T01:30Z,253,147,Southern Utah,Montana State,False,pre,False,,False,2027-01-18
+401911868,2027-01-19T01:30Z,236,2635,Chattanooga,Tennessee Tech,False,pre,False,,False,2027-01-18
 401913457,2027-01-19T02:00Z,3101,149,Utah Tech,Montana,False,pre,False,,False,2027-01-18
 401913455,2027-01-19T02:00Z,331,304,Eastern Washington,Idaho State,False,pre,False,,False,2027-01-18
 401905251,2027-01-19T02:00Z,2448,2261,North Carolina A&T,Hampton,False,pre,False,,False,2027-01-18
-401911868,2027-01-19T02:30Z,236,2635,Chattanooga,Tennessee Tech,False,pre,False,,False,2027-01-18
 401925932,2027-01-19T05:00Z,2569,108806,South Carolina State,Mid Atlantic Christian,False,pre,False,,False,2027-01-19
 401911865,2027-01-19T23:00Z,231,2747,Furman,Wofford,False,pre,False,,False,2027-01-19
 401920611,2027-01-19T23:30Z,222,2752,Villanova,Xavier,False,pre,False,,False,2027-01-19
@@ -4143,7 +4143,6 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401905832,2027-01-23T23:00Z,2453,250,North Alabama,UT Arlington,False,pre,False,,False,2027-01-23
 401905637,2027-01-23T23:00Z,2393,2623,Middle Tennessee,Missouri State,False,pre,False,,False,2027-01-23
 401905636,2027-01-23T23:00Z,338,2335,Kennesaw State,Liberty,False,pre,False,,False,2027-01-23
-401905635,2027-01-23T23:00Z,98,2229,Western Kentucky,Florida International,False,pre,False,,False,2027-01-23
 401927777,2027-01-23T23:45Z,328,265,Utah State,Washington State,False,pre,False,,False,2027-01-23
 401918151,2027-01-24T00:00Z,221,103,Pittsburgh,Boston College,False,pre,False,,False,2027-01-23
 401924061,2027-01-24T00:00Z,2272,2344,High Point,Longwood,False,pre,False,,False,2027-01-23
@@ -4152,6 +4151,7 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401917624,2027-01-24T00:00Z,2539,2492,San Francisco,Pepperdine,False,pre,False,,False,2027-01-23
 401917433,2027-01-24T00:00Z,13,2463,Cal Poly,Cal State Northridge,False,pre,False,,False,2027-01-23
 401912007,2027-01-24T00:00Z,295,2032,Old Dominion,Arkansas State,False,pre,False,,False,2027-01-23
+401905635,2027-01-24T00:00Z,98,2229,Western Kentucky,Florida International,False,pre,False,,False,2027-01-23
 401922818,2027-01-24T01:00Z,9,248,Arizona State,Houston,False,pre,False,,False,2027-01-23
 401902357,2027-01-24T01:00Z,238,142,Vanderbilt,Missouri,False,pre,False,,False,2027-01-23
 401927257,2027-01-24T01:00Z,2603,139,Saint Joseph's,Saint Louis,False,pre,False,,False,2027-01-23
