@@ -1374,3 +1374,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-12|401920853|spread|home,2026-12-12,spread,St. Thomas -1.5,-1.5,-116.0,2.72,0.84,,,True,1.0,1.72,False,-2.5,1.0,,,-2.0,0.5
 2026-12-12|401911191|spread|away,2026-12-12,spread,South Florida +2.5,2.5,-115.0,2.7,0.84,,,True,0.0,2.7,True,,,,,-2.5,0.0
 2026-12-12|401911476|spread|away,2026-12-12,spread,Southern Utah +15.5,15.5,-110.0,3.19,0.84,,,True,1.0,2.19,True,,,,,-14.5,1.0
+2026-12-12|401909766|spread|home,2026-12-12,spread,Colorado -10.5,-10.5,-120.0,2.6,0.84,,,True,1.0,1.6,False,,,,,-11.5,1.0

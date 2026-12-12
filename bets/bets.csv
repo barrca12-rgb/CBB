@@ -1704,3 +1704,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-12|401911476|spread|away,2026-12-12,401911476,spread,Southern Utah +15.5,away,23,253,San José State,Southern Utah,15.5,15.5,-110.0,DraftKings,3.19,12.31,0.84,yes,2026-12-11T22:54:19+00:00,,,,,,,,open,
 2026-12-12|401917569|spread|away|bandB,2026-12-12,401917569,spread,Utah Valley +3.5,away,279,3084,Pacific,Utah Valley,3.5,3.5,-115.0,DraftKings,2.09,1.41,0.5,yes,2026-12-11T22:54:34+00:00,,,,,,,,open,bandB
 2026-12-12|401920301|spread|home|bandB,2026-12-12,401920301,spread,Cal State Northridge -8.5,home,2463,155,Cal State Northridge,North Dakota,-8.5,-8.5,-110.0,Caesars,2.11,10.61,0.5,yes,2026-12-11T22:54:34+00:00,,,,,,,,open,bandB
+2026-12-12|401909766|spread|home,2026-12-12,401909766,spread,Colorado -10.5,home,38,2110,Colorado,Central Arkansas,-10.5,-10.5,-120.0,FanDuel,2.6,13.1,0.84,yes,2026-12-12T00:10:29+00:00,,,,,,,,open,
