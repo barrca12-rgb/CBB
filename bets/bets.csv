@@ -1724,3 +1724,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-12|401919853|spread|home|bandB,2026-12-12,401919853,spread,UMass Lowell -9.5,home,2349,284,UMass Lowell,Stonehill,-9.5,-9.5,-117.0,DraftKings,2.45,11.95,0.5,yes,2026-12-12T03:30:58+00:00,,,,,,,,open,bandB
 2026-12-12|401922287|spread|home|bandB,2026-12-12,401922287,spread,Davidson -21.5,home,2166,2908,Davidson,South Carolina Upstate,-21.5,-21.5,-115.0,theScore Bet,2.0,23.5,0.5,yes,2026-12-12T03:30:58+00:00,,,,,,,,open,bandB
 2026-12-12|401919025|spread|home,2026-12-12,401919025,spread,Western Kentucky -6.5,home,98,5,Western Kentucky,UAB,-6.5,-6.5,-114.0,BetRivers,2.8,9.3,0.85,yes,2026-12-12T03:47:07+00:00,,,,,,,,open,
+2026-12-12|401919011|total|over,2026-12-12,401919011,total,Over 145.5,over,2655,227,Tulane,Rhode Island,145.5,145.5,-112.0,BetRivers,3.07,148.57,0.78,yes,2026-12-12T05:21:23+00:00,,,,,,,,open,
+2026-12-12|401922266|total|over,2026-12-12,401922266,total,Over 144.5,over,2571,70,South Dakota State,Idaho,144.5,144.5,-114.0,BetRivers,3.11,147.61,0.78,yes,2026-12-12T05:21:23+00:00,,,,,,,,open,
+2026-12-12|401920301|total|under,2026-12-12,401920301,total,Under 165.5,under,2463,155,Cal State Northridge,North Dakota,165.5,165.5,-109.0,BetRivers,3.17,162.33,0.78,yes,2026-12-12T05:21:23+00:00,,,,,,,,open,
+2026-12-12|401906797|spread|home|bandB,2026-12-12,401906797,spread,Marquette -8.5,home,269,344,Marquette,Mississippi State,-8.5,-8.5,-105.0,theScore Bet,2.07,10.57,0.5,yes,2026-12-12T05:21:40+00:00,,,,,,,,open,bandB
