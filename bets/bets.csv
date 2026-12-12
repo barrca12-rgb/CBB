@@ -1729,3 +1729,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-12|401920301|total|under,2026-12-12,401920301,total,Under 165.5,under,2463,155,Cal State Northridge,North Dakota,165.5,165.5,-109.0,BetRivers,3.17,162.33,0.78,yes,2026-12-12T05:21:23+00:00,,,,,,,,open,
 2026-12-12|401906797|spread|home|bandB,2026-12-12,401906797,spread,Marquette -8.5,home,269,344,Marquette,Mississippi State,-8.5,-8.5,-105.0,theScore Bet,2.07,10.57,0.5,yes,2026-12-12T05:21:40+00:00,,,,,,,,open,bandB
 2026-12-12|401922051|spread|home|bandB,2026-12-12,401922051,spread,Delaware State +6,home,2169,2344,Delaware State,Longwood,6.0,6.0,-110.0,Fanatics,2.01,-3.99,0.5,yes,2026-12-12T13:23:08+00:00,,,,,,,,open,bandB
+2026-12-12|401924861|total|over,2026-12-12,401924861,total,Over 132.5,over,2514,2275,Quinnipiac,Hofstra,132.5,132.5,-105.0,theScore Bet,3.22,135.72,0.78,yes,2026-12-12T15:56:50+00:00,,,,,,,,open,
