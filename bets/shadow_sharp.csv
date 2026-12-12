@@ -1347,7 +1347,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-12|401906872|spread|away,2026-12-12,spread,Miami +1.5,1.5,-102.0,3.0,0.82,,,False,,,False,,,,,,
 2026-12-11|401912236|total|over,2026-12-11,total,Over 135.5,135.5,-115.0,3.62,0.79,W,0.687,False,,,False,,,,,,
 2026-12-10|401911341|total|under,2026-12-10,total,Under 168.5,168.5,-105.0,5.78,1.56,W,1.486,True,0.5,5.28,True,168.5,0.0,168.0,0.5,168.5,0.0
-2026-12-11|401927355|spread|away,2026-12-11,spread,North Carolina Central +19.5,19.5,-110.0,4.02,1.19,,,True,0.0,4.02,True,,,,,-19.5,0.0
+2026-12-11|401927355|spread|away,2026-12-11,spread,North Carolina Central +19.5,19.5,-110.0,4.02,1.19,W,1.082,True,0.0,4.02,True,,,,,-19.5,0.0
 2026-12-11|401925016|total|under,2026-12-11,total,Under 168.5,168.5,-110.0,5.29,1.6,,,True,0.5,4.79,True,,,,,168.0,0.5
 2026-12-11|401918963|total|over,2026-12-11,total,Over 149.5,149.5,-110.0,5.05,1.6,L,-1.6,True,6.0,-0.95,False,155.5,6.0,151.0,1.5,150.0,0.5
 2026-12-12|401909520|total|over,2026-12-12,total,Over 157.5,157.5,-110.0,3.77,0.8,,,False,,,False,,,,,,
