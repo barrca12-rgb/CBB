@@ -1162,3 +1162,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-11T23:53:30+00:00,2026-12-11,401925016,2026-12-12T02:30Z,204,2320,Oregon State,Lamar,spread,away,v1,Lamar +16,13.5,-105.0,theScore Bet,2026-12-11T02:29:57+00:00,16.0,-110.0,Caesars,2.5,1283.5,0.35,2.85,13.15
 2026-12-12T01:24:59+00:00,2026-12-12,401919025,2026-12-13T00:00Z,98,5,Western Kentucky,UAB,spread,home,bandB,Western Kentucky -7,-7.5,-110.0,FanDuel,2026-12-11T22:52:31+00:00,-7.0,-110.0,Caesars,0.5,152.5,1.8,2.3,9.3
 2026-12-12T01:24:59+00:00,2026-12-12,401920301,2026-12-13T03:00Z,2463,155,Cal State Northridge,North Dakota,total,under,v1,Under 166.5,165.5,-105.0,BetMGM,2026-12-11T23:41:18+00:00,166.5,-115.0,DraftKings,1.0,103.7,2.35,3.35,163.15
+2026-12-12T01:41:50+00:00,2026-12-12,401919025,2026-12-13T00:00Z,98,5,Western Kentucky,UAB,spread,home,v1,Western Kentucky -6.5,-7.5,-110.0,FanDuel,2026-12-11T22:52:31+00:00,-6.5,-120.0,FanDuel,1.0,169.3,1.8,2.8,9.3
