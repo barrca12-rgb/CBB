@@ -1747,3 +1747,11 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-13|401920729|spread|away,2026-12-13,401920729,spread,Western Illinois +33.5,away,2294,2710,Iowa,Western Illinois,33.5,33.5,-110.0,theScore Bet,3.0,30.5,0.87,yes,2026-12-12T22:34:44+00:00,,,,,,,,open,
 2026-12-12|401926118|total|over,2026-12-12,401926118,total,Over 149.5,over,2506,2535,Presbyterian,Samford,149.5,149.5,-110.0,theScore Bet,4.74,154.24,1.09,yes,2026-12-12T23:17:57+00:00,149.5,0.0,0.0,73.0,57.0,L,-1.09,settled,
 2026-12-13|401917571|spread|home,2026-12-13,401917571,spread,McNeese -1.5,home,2377,2351,McNeese,Loyola Marymount,-1.5,-1.5,-120.0,BetRivers,2.67,4.17,0.84,yes,2026-12-13T00:35:10+00:00,,,,,,,,open,
+2026-12-13|401922214|total|over,2026-12-13,401922214,total,Over 152.5,over,526,2016,Florida Gulf Coast,Alcorn State,152.5,152.5,-110.0,BetMGM,3.35,155.85,0.74,yes,2026-12-13T03:26:34+00:00,,,,,,,,open,
+2026-12-13|401921246|spread|away,2026-12-13,401921246,spread,Navy +5.5,away,2697,2426,West Florida,Navy,5.5,5.5,-115.0,BetMGM,4.73,0.77,1.6,yes,2026-12-13T03:26:34+00:00,,,,,,,,open,
+2026-12-13|401925053|total|over,2026-12-13,401925053,total,Over 147.5,over,2755,2443,Grambling,LSU New Orleans,147.5,147.5,-110.0,BetMGM,5.25,152.75,1.48,yes,2026-12-13T03:26:34+00:00,,,,,,,,open,
+2026-12-13|401920873|total|over,2026-12-13,401920873,total,Over 133.5,over,2885,2182,NJIT,Drexel,133.5,133.5,-110.0,BetMGM,4.83,138.33,1.11,yes,2026-12-13T03:26:34+00:00,,,,,,,,open,
+2026-12-13|401920801|spread|away,2026-12-13,401920801,spread,Alabama State +35.5,away,2,2011,Auburn,Alabama State,35.5,35.5,-105.0,BetMGM,2.92,32.58,0.8,yes,2026-12-13T03:26:34+00:00,,,,,,,,open,
+2026-12-13|401920801|total|over,2026-12-13,401920801,total,Over 143.5,over,2,2011,Auburn,Alabama State,143.5,143.5,-105.0,BetMGM,6.41,149.91,1.48,yes,2026-12-13T03:26:34+00:00,,,,,,,,open,
+2026-12-13|401920698|total|over,2026-12-13,401920698,total,Over 149,over,261,111,Vermont,Northeastern,149.0,149.0,-110.0,Fanatics,3.23,152.23,0.74,yes,2026-12-13T03:26:34+00:00,,,,,,,,open,
+2026-12-13|401919789|spread|home|bandB,2026-12-13,401919789,spread,Fairfield -5.5,home,2217,2330,Fairfield,Le Moyne,-5.5,-5.5,-118.0,BetMGM,2.31,7.81,0.5,yes,2026-12-13T03:26:55+00:00,,,,,,,,open,bandB
