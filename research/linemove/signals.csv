@@ -1217,3 +1217,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-13T03:42:10+00:00,2026-12-13,401909779,2026-12-13T23:00Z,66,2428,Iowa State,North Carolina Central,total,over,v1,Over 135.5,136.0,-110.0,Fanatics,2026-12-13T03:25:51+00:00,135.5,-115.0,BetMGM,0.5,16.3,2.79,3.29,138.79
 2026-12-13T04:01:04+00:00,2026-12-13,401921769,2026-12-13T20:00Z,277,2154,West Virginia,Coppin State,spread,away,v1,Coppin State +40.5,39.5,-110.0,Fanatics,2026-12-13T03:25:51+00:00,40.5,-105.0,BetMGM,1.0,35.2,1.98,2.98,37.52
 2026-12-13T04:53:34+00:00,2026-12-13,401906787,2026-12-13T19:00Z,61,2010,Georgia,Alabama A&M,spread,away,bandB,Alabama A&M +28,26.5,-110.0,Fanatics,2026-12-13T03:25:51+00:00,28.0,-110.0,Caesars,1.5,87.7,0.55,2.05,25.95
+2026-12-13T06:04:24+00:00,2026-12-13,401906787,2026-12-13T19:00Z,61,2010,Georgia,Alabama A&M,spread,away,v1,Alabama A&M +28.5,26.5,-110.0,Fanatics,2026-12-13T03:25:51+00:00,28.5,-114.0,DraftKings,2.0,158.6,0.55,2.55,25.95
