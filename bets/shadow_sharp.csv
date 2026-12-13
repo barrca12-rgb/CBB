@@ -1422,3 +1422,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-13|401909779|spread|away,2026-12-13,spread,North Carolina Central +41.5,41.5,-105.0,2.69,0.82,,,True,0.5,2.19,True,-41.5,0.0,,,-41.0,0.5
 2026-12-13|401909779|total|over,2026-12-13,total,Over 135.5,135.5,-109.0,3.28,0.74,,,True,0.5,2.78,True,135.5,0.0,,,136.0,0.5
 2026-12-13|401921421|total|over,2026-12-13,total,Over 132.5,132.5,-115.0,3.55,0.75,,,True,2.0,1.55,False,133.5,1.0,134.5,2.0,134.0,1.5
+2026-12-13|401919789|total|over,2026-12-13,total,Over 140.5,140.5,-110.0,3.21,0.75,,,True,0.5,2.71,True,140.5,0.0,,,141.0,0.5

@@ -1759,3 +1759,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-13|401909779|spread|away,2026-12-13,401909779,spread,North Carolina Central +41.5,away,66,2428,Iowa State,North Carolina Central,41.5,41.5,-105.0,BetMGM,2.69,38.81,0.82,yes,2026-12-13T04:23:55+00:00,,,,,,,,open,
 2026-12-13|401909779|total|over,2026-12-13,401909779,total,Over 135.5,over,66,2428,Iowa State,North Carolina Central,135.5,135.5,-109.0,BetRivers,3.28,138.78,0.74,yes,2026-12-13T04:23:55+00:00,,,,,,,,open,
 2026-12-13|401921421|total|over,2026-12-13,401921421,total,Over 132.5,over,249,326,North Texas,Texas State,132.5,132.5,-115.0,FanDuel,3.55,136.05,0.75,yes,2026-12-13T07:23:28+00:00,,,,,,,,open,
+2026-12-13|401919789|total|over,2026-12-13,401919789,total,Over 140.5,over,2217,2330,Fairfield,Le Moyne,140.5,140.5,-110.0,Caesars,3.21,143.71,0.75,yes,2026-12-13T11:56:38+00:00,,,,,,,,open,
+2026-12-13|401912218|spread|home|bandB,2026-12-13,401912218,spread,Maryland Eastern Shore +13.5,home,2379,44,Maryland Eastern Shore,American University,13.5,13.5,-110.0,theScore Bet,2.19,-11.31,0.5,yes,2026-12-13T11:56:54+00:00,,,,,,,,open,bandB
