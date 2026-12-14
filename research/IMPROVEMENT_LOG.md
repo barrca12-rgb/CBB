@@ -2,6 +2,30 @@
 
 Dated findings from each review, newest first. "Nothing new" is a valid entry.
 
+## 2026-12-14: weekly review (Dec 7-13)
+
+- **Main 71-82, -25.88u staked, line move +1.28** (backtest +0.95; last week +1.73), the worst week of the season.
+  Spreads 35-33 (51.5%, -1.14u), totals 36-49 (42.4%, -24.74u). Band B 13-19 (-3.61u, move +0.80).
+- **Most notable: the totals loss was results, not prices.** Edge 4+ totals, the segment that carries the season, went
+  10-21 (-20.48u) with line move +1.27; season edge 4+ is still 60.3%, +77.30u on 330. Both sides lost (Overs 41.9%,
+  -16.28u; Unders 43.5%, -8.46u), and all 239 games finished +0.27 points over the closing total on average, so there
+  is no sign of a scoring shift against the model. Recap check for Dec 7-13 main totals: Pinnacle CLV +1.18% on 85.
+  Lead #13 updated; no change proposed from one week.
+- **All games vs the close (239):** totals miss 13.68 vs close 13.54 (gap +0.14; backtest +0.68, last week -0.01);
+  margins 8.92 vs 8.86 (gap +0.06; backtest +0.18). In line.
+- **Outside the backtest range:**
+  - Spread underdogs 44.9% (69 plays, -5.12u; backtest 56.4%), mostly big lines: 15+ 42.9% (35 plays), 7-14.5 40.9%
+    (22). Season 15+ is still 56.3%, +12.14u on 375. Spreads under 7 went 55.8% (+1.60u) but stay 50.7%, -10.56u on
+    343 for the season (lead #8).
+  - Plays posted 6-18 hours before tip 10-18 (35.7%, -5.64u, move +0.71); season 47.6%, -17.29u on 231 (lead #9).
+  - BetMGM 12-22 (-13.55u, move +1.06); season 49-69, -23.31u on 118, now the largest losing book. BetRivers 8-4
+    this week (season 42.5%, -7.86u on 73). Lead #12 updated.
+- **Inside range:** spread favorites 54.8% (17-14); season totals Unders 58.6% vs Overs 52.0% (lead #7).
+- **Ops:** the morning shadow fell back on all 486 decisions this week: no Barttorvik daily file has reached the runners
+  since Nov 29 (the card used live ratings as designed; the run log does not say why; logging fix awaiting Chad).
+  Live injury source switched from ESPN to RotoWire on Dec 10 (Chad's approval).
+- **New leads:** none beyond the updates to #12 and #13.
+
 ## 2026-12-07: weekly review (Nov 30-Dec 6)
 
 - **Main 131-88, +30.63u, line move +1.73** (backtest +0.95; last week +1.60). Spreads 54-31 (63.5%, +13.33u),
