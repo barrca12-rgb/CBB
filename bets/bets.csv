@@ -1769,3 +1769,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-14|401911527|spread|home|bandB,2026-12-14,401911527,spread,UC Davis -1.5,home,302,2856,UC Davis,California Baptist,-1.5,-1.5,-110.0,BetMGM,2.41,3.91,0.5,yes,2026-12-13T22:21:49+00:00,,,,,,,,open,bandB
 2026-12-14|401926860|spread|home,2026-12-14,401926860,spread,Howard +1,home,47,119,Howard,Towson,1.0,1.0,-115.0,Fanatics,3.56,2.56,1.14,yes,2026-12-14T00:42:03+00:00,,,,,,,,open,
 2026-12-15|401912713|spread|home,2026-12-15,401912713,spread,NC State +1.5,home,152,153,NC State,North Carolina,1.5,1.5,-114.0,FanDuel,2.72,1.22,0.77,yes,2026-12-14T17:37:58+00:00,,,,,,,,open,
+2026-12-15|401918080|spread|away|bandB,2026-12-15,401918080,spread,Clemson +5.5,away,2579,228,South Carolina,Clemson,5.5,5.5,-105.0,Fanatics,2.41,3.09,0.5,yes,2026-12-14T17:56:13+00:00,,,,,,,,open,bandB
