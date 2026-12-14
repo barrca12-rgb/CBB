@@ -1426,3 +1426,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-14|401921750|total|over,2026-12-14,total,Over 147.5,147.5,-115.0,3.36,0.79,,,True,0.5,2.86,True,,,,,148.0,0.5
 2026-12-14|401924924|spread|home,2026-12-14,spread,Wyoming -21,-21.0,-110.0,3.0,0.78,,,True,0.0,3.0,True,,,,,-21.0,0.0
 2026-12-14|401925945|spread|away,2026-12-14,spread,Denver +2.5,2.5,-110.0,2.62,0.78,,,True,0.0,2.62,True,,,,,-2.5,0.0
+2026-12-14|401926860|spread|home,2026-12-14,spread,Howard +1,1.0,-115.0,3.56,1.14,,,False,,,False,,,,,,

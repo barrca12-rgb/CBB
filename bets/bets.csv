@@ -1767,3 +1767,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-14|401921750|spread|away|bandB,2026-12-14,401921750,spread,Stetson +31,away,2132,56,Cincinnati,Stetson,31.0,31.0,-110.0,Caesars,2.4,28.6,0.5,yes,2026-12-13T22:21:49+00:00,,,,,,,,open,bandB
 2026-12-14|401920764|spread|home|bandB,2026-12-14,401920764,spread,Belmont +1,home,2057,232,Belmont,Charleston,1.0,1.0,-110.0,Fanatics,2.18,1.18,0.5,yes,2026-12-13T22:21:49+00:00,,,,,,,,open,bandB
 2026-12-14|401911527|spread|home|bandB,2026-12-14,401911527,spread,UC Davis -1.5,home,302,2856,UC Davis,California Baptist,-1.5,-1.5,-110.0,BetMGM,2.41,3.91,0.5,yes,2026-12-13T22:21:49+00:00,,,,,,,,open,bandB
+2026-12-14|401926860|spread|home,2026-12-14,401926860,spread,Howard +1,home,47,119,Howard,Towson,1.0,1.0,-115.0,Fanatics,3.56,2.56,1.14,yes,2026-12-14T00:42:03+00:00,,,,,,,,open,
