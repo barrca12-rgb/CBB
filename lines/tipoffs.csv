@@ -1250,7 +1250,6 @@ game_id,actual_tip,quality,reason,source,fetched_at
 401920352,2026-12-13T22:02:11+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-13T22:05:01+00:00
 401909779,2026-12-13T23:01:34+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-13T23:01:59+00:00
 401920729,2026-12-13T23:01:26+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-13T23:01:59+00:00
-401922213,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-14T20:38:12+00:00
 401921423,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-14T20:56:09+00:00
 401924923,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-14T20:56:09+00:00
 401928791,,missing,no play-by-play,"espn play-by-play, earliest period-1 play at 20:00",2026-12-14T20:56:09+00:00
@@ -1271,3 +1270,4 @@ game_id,actual_tip,quality,reason,source,fetched_at
 401929182,,missing,no play-by-play,"espn play-by-play, earliest period-1 play at 20:00",2026-12-14T21:03:40+00:00
 401920313,,ambiguous,game length on the wall clock outside 60-300 min,"espn play-by-play, earliest period-1 play at 20:00",2026-12-14T21:08:42+00:00
 401917571,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-14T21:23:39+00:00
+401922213,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-14T21:39:07+00:00
