@@ -1795,3 +1795,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-15|401917943|spread|away|bandB,2026-12-15,401917943,spread,East Texas A&M +14.5,away,2110,2837,Central Arkansas,East Texas A&M,14.5,14.5,-110.0,Fanatics,2.06,12.44,0.5,yes,2026-12-14T20:10:59+00:00,,,,,,,,open,bandB
 2026-12-15|401926872|total|over,2026-12-15,401926872,total,Over 150.5,over,2031,270,Little Rock,Milwaukee,150.5,150.5,-105.0,DraftKings,3.89,154.39,0.71,yes,2026-12-14T20:53:32+00:00,,,,,,,,open,
 2026-12-15|401922511|total|under,2026-12-15,401922511,total,Under 144.5,under,339,2181,Evansville,Drake,144.5,144.5,-110.0,DraftKings,3.37,141.13,0.71,yes,2026-12-14T20:53:32+00:00,,,,,,,,open,
+2026-12-15|401917574|total|under,2026-12-15,401917574,total,Under 146.5,under,2547,2046,Seattle U,Austin Peay,146.5,146.5,-110.0,theScore Bet,3.12,143.38,0.71,yes,2026-12-14T22:25:29+00:00,,,,,,,,open,
