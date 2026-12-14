@@ -1,23 +1,23 @@
-Morning shadow vs live v1 (research/morning_shadow/PLAN.md), games 2026-11-04 to 2026-12-06
-Universe: 2944 game-markets with a final score; decision kinds: ready 1572, fallback 1372
+Morning shadow vs live v1 (research/morning_shadow/PLAN.md), games 2026-11-04 to 2026-12-13
+Universe: 3430 game-markets with a final score; decision kinds: fallback 1858, ready 1572
 C plays outside the universe (no shadow row, or no final score yet): 0
 
-Cells: neither 1803, C only 669, both, same side 468, both, opposite sides 4
+Cells: neither 2135, C only 755, both, same side 535, both, opposite sides 5
 
                   C (live) M (morning)
-bets                  1141         472
-graded                1141         472
-W-L-P            631-504-6   243-227-2
-risked (flat)       1141.0       472.0
-profit (flat)        68.68       -2.15
-ROI (flat)           +6.0%       -0.5%
-risked (staked)    1065.55       334.4
-profit (staked)      87.86       -6.84
-with close            1133         470
-mean CLV              1.55        0.69
-beat close             67%         55%
+bets                  1295         540
+graded                1295         540
+W-L-P            702-586-7   269-268-3
+risked (flat)       1295.0       540.0
+profit (flat)        50.78      -19.22
+ROI (flat)           +3.9%       -3.6%
+risked (staked)    1226.06      391.93
+profit (staked)      61.99      -21.62
+with close            1287         538
+mean CLV              1.52        0.65
+beat close             68%         54%
 
-Primary: M minus C, flat profit -70.83 u, 95% [-122.14, -17.43] (bootstrap by game date, 2000 draws)
-M minus C, mean CLV per play: 95% [-1.13, -0.62]
-Disagreeing game-markets: 673 (decision needs 200)
+Primary: M minus C, flat profit -70.01 u, 95% [-125.92, -15.58] (bootstrap by game date, 2000 draws)
+M minus C, mean CLV per play: 95% [-1.09, -0.68]
+Disagreeing game-markets: 760 (decision needs 200)
 This read is descriptive only (PLAN.md section 4): no decision.
