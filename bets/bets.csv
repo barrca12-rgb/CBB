@@ -1788,3 +1788,8 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-15|401922511|spread|home|bandB,2026-12-15,401922511,spread,Evansville +3.5,home,339,2181,Evansville,Drake,3.5,3.5,-105.0,Caesars,2.0,-1.5,0.5,yes,2026-12-14T19:53:44+00:00,,,,,,,,open,bandB
 2026-12-15|401920375|spread|home|bandB,2026-12-15,401920375,spread,St. Thomas -5.5,home,2900,28,St. Thomas,UC San Diego,-5.5,-5.5,-110.0,FanDuel,2.35,7.85,0.5,yes,2026-12-14T19:53:44+00:00,,,,,,,,open,bandB
 2026-12-15|401924900|spread|away|bandB,2026-12-15,401924900,spread,Mercer +23.5,away,167,2382,New Mexico,Mercer,23.5,23.5,-110.0,FanDuel,2.16,21.34,0.5,yes,2026-12-14T19:53:44+00:00,,,,,,,,open,bandB
+2026-12-15|401917943|total|under,2026-12-15,401917943,total,Under 145.5,under,2110,2837,Central Arkansas,East Texas A&M,145.5,145.5,-105.0,FanDuel,3.61,141.89,0.71,yes,2026-12-14T20:10:36+00:00,,,,,,,,open,
+2026-12-15|401921039|spread|away,2026-12-15,401921039,spread,Jackson State +24.5,away,202,2296,Tulsa,Jackson State,24.5,24.5,-115.0,Fanatics,3.11,21.39,0.77,yes,2026-12-14T20:10:36+00:00,,,,,,,,open,
+2026-12-15|401921039|total|under,2026-12-15,401921039,total,Under 147,under,202,2296,Tulsa,Jackson State,147.0,147.0,-115.0,Fanatics,3.49,143.51,0.71,yes,2026-12-14T20:10:36+00:00,,,,,,,,open,
+2026-12-15|401911258|total|over,2026-12-15,401911258,total,Over 158.5,over,139,50,Saint Louis,Florida A&M,158.5,158.5,-110.0,FanDuel,3.49,161.99,0.71,yes,2026-12-14T20:10:36+00:00,,,,,,,,open,
+2026-12-15|401917943|spread|away|bandB,2026-12-15,401917943,spread,East Texas A&M +14.5,away,2110,2837,Central Arkansas,East Texas A&M,14.5,14.5,-110.0,Fanatics,2.06,12.44,0.5,yes,2026-12-14T20:10:59+00:00,,,,,,,,open,bandB
