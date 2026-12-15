@@ -1809,3 +1809,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-16|401911950|spread|home,2026-12-16,401911950,spread,Troy +2.5,home,2653,2348,Troy,Louisiana Tech,2.5,2.5,-115.0,theScore Bet,3.0,0.5,0.71,yes,2026-12-15T19:14:03+00:00,,,,,,,,open,
 2026-12-16|401909723|spread|home|bandB,2026-12-16,401909723,spread,Syracuse -31.5,home,183,2099,Syracuse,Canisius,-31.5,-31.5,-115.0,Caesars,2.21,33.71,0.5,yes,2026-12-15T19:14:26+00:00,,,,,,,,open,bandB
 2026-12-16|401906857|spread|home|bandB,2026-12-16,401906857,spread,Tennessee -29.5,home,2633,2413,Tennessee,Morehead State,-29.5,-29.5,-115.0,theScore Bet,2.35,31.85,0.5,yes,2026-12-15T19:14:26+00:00,,,,,,,,open,bandB
+2026-12-16|401921725|spread|home,2026-12-16,401921725,spread,Miami -43.5,home,2390,2016,Miami,Alcorn State,-43.5,-43.5,-110.0,FanDuel,7.93,51.43,1.42,yes,2026-12-15T20:57:51+00:00,,,,,,,,open,
+2026-12-16|401921725|total|over,2026-12-16,401921725,total,Over 158.5,over,2390,2016,Miami,Alcorn State,158.5,158.5,-110.0,FanDuel,6.91,165.41,1.44,yes,2026-12-15T20:57:51+00:00,,,,,,,,open,
