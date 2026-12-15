@@ -1234,3 +1234,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-14T21:15:03+00:00,2026-12-15,401917574,2026-12-16T03:00Z,2547,2046,Seattle U,Austin Peay,total,under,v1,Under 146.5,146.0,-110.0,Fanatics,2026-12-14T19:50:46+00:00,146.5,-112,DraftKings,0.5,84.3,2.62,3.12,143.38
 2026-12-14T23:29:48+00:00,2026-12-15,401917575,2026-12-16T01:30Z,166,279,New Mexico State,Pacific,spread,home,bandB,New Mexico State +1.5,1.5,-120.0,BetMGM,2026-12-14T23:27:31+00:00,1.5,-110.0,Caesars,0.0,2.3,2.11,2.11,0.61
 2026-12-15T00:37:18+00:00,2026-12-15,401917575,2026-12-16T01:30Z,166,279,New Mexico State,Pacific,total,under,v1,Under 137,134.5,-105.0,DraftKings,2026-12-14T20:49:53+00:00,137.0,-110.0,Caesars,2.5,227.4,0.78,3.28,133.72
+2026-12-15T02:31:30+00:00,2026-12-15,401909570,2026-12-16T00:00Z,150,2097,Duke,Campbell,total,over,v1,Over 150,150.5,-110.0,theScore Bet,2026-12-14T22:07:08+00:00,150.0,-110.0,Caesars,0.5,264.4,2.67,3.17,153.17
