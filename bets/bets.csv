@@ -1811,3 +1811,8 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-16|401906857|spread|home|bandB,2026-12-16,401906857,spread,Tennessee -29.5,home,2633,2413,Tennessee,Morehead State,-29.5,-29.5,-115.0,theScore Bet,2.35,31.85,0.5,yes,2026-12-15T19:14:26+00:00,,,,,,,,open,bandB
 2026-12-16|401921725|spread|home,2026-12-16,401921725,spread,Miami -43.5,home,2390,2016,Miami,Alcorn State,-43.5,-43.5,-110.0,FanDuel,7.93,51.43,1.42,yes,2026-12-15T20:57:51+00:00,,,,,,,,open,
 2026-12-16|401921725|total|over,2026-12-16,401921725,total,Over 158.5,over,2390,2016,Miami,Alcorn State,158.5,158.5,-110.0,FanDuel,6.91,165.41,1.44,yes,2026-12-15T20:57:51+00:00,,,,,,,,open,
+2026-12-16|401922236|total|under,2026-12-16,401922236,total,Under 162.5,under,2511,2427,Queens University,UNC Asheville,162.5,162.5,-105.0,FanDuel,3.44,159.06,0.72,yes,2026-12-15T21:19:53+00:00,,,,,,,,open,
+2026-12-16|401902285|total|over,2026-12-16,401902285,total,Over 151.5,over,2086,2908,Butler,South Carolina Upstate,151.5,151.5,-115.0,FanDuel,3.28,154.78,0.72,yes,2026-12-15T21:19:53+00:00,,,,,,,,open,
+2026-12-16|401920981|spread|away,2026-12-16,401920981,spread,South Carolina State +13.5,away,236,2569,Chattanooga,South Carolina State,13.5,13.5,-110.0,Fanatics,2.74,10.76,0.71,yes,2026-12-15T21:19:53+00:00,,,,,,,,open,
+2026-12-16|401922236|spread|home|bandB,2026-12-16,401922236,spread,Queens University -8.5,home,2511,2427,Queens University,UNC Asheville,-8.5,-8.5,-120.0,FanDuel,2.44,10.94,0.5,yes,2026-12-15T21:20:21+00:00,,,,,,,,open,bandB
+2026-12-16|401911385|spread|home|bandB,2026-12-16,401911385,spread,North Florida -3.5,home,2454,2127,North Florida,Charleston Southern,-3.5,-3.5,-105.0,FanDuel,2.16,5.66,0.5,yes,2026-12-15T21:20:21+00:00,,,,,,,,open,bandB
