@@ -89,8 +89,16 @@ def games(through: str) -> pd.DataFrame:
     for d in sorted(g["date"].unique()):
         f = P("reports", f"cbb_{d}.csv")
         if os.path.exists(f):
-            cards.append(pd.read_csv(f, usecols=lambda c: c in {"game_id", "home_score", "away_score", "model_total"}))
+            cards.append(pd.read_csv(f, usecols=lambda c: c in {"game_id", "model_total"}))
     c = pd.concat(cards).drop_duplicates("game_id", keep="last") if cards else pd.DataFrame(columns=["game_id"])
+    # Plumbing fix, Dec 15 (LOG.md): final scores come from ESPN's completed D-I games (data.season_games), not from
+    # the card files, whose scores are the last card run's snapshot (often pre-game or in progress).
+    fin = data.season_games(SEASON)[0][["game_id", "home_id", "home_pts", "away_pts"]]
+    g = g.merge(fin.rename(columns={"home_id": "_fin_home"}), on="game_id", how="left")
+    same = g["_fin_home"].isna() | (g["_fin_home"] == g["home_id"])
+    g["home_score"] = np.where(same, g["home_pts"], g["away_pts"])
+    g["away_score"] = np.where(same, g["away_pts"], g["home_pts"])
+    g = g.drop(columns=["_fin_home", "home_pts", "away_pts"])
     return g.merge(c, on="game_id", how="left")
 
 

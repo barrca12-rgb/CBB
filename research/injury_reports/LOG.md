@@ -2,7 +2,14 @@
 
 ## 2026-12-15: early look (games through Dec 12), `python -m research.injury_reports.evaluate --read dec15`
 
-Run unchanged (no plumbing fixes needed). J, cutoffs, regressions and thresholds as pre-registered in PLAN.md.
+J, cutoffs, regressions and thresholds as pre-registered in PLAN.md; none changed.
+
+**Plumbing fix (Dec 15, before reading any slope as final):** `games()` took home and away scores from
+`reports/cbb_<date>.csv`, but those files hold the last card run's snapshot, and 1,106 of the 1,706 card rows for
+Nov 3-Dec 12 were still "pre" (493) or "in" progress (613), so most "results" were zero or partial scores. Final scores
+now come from ESPN's completed D-I games (`data.season_games(2027)`, matched on game_id, oriented to the card's home
+team). The first run's Q2/Q3 slopes (built on the wrong scores) are void and not reported; Q1 and Q4 never used those
+scores and are unchanged. The fix also enforces the plan's D-I scope (0 games excluded by it).
 
 ### n at each step
 - v1-priced D-I games Nov 3-Dec 12 (shadow_v2 games_latest): 1,706.
@@ -27,16 +34,18 @@ Run unchanged (no plumbing fixes needed). J, cutoffs, regressions and thresholds
 
 ### Q2, size of the injury term (99.9% intervals, Haybittle-Peto; minimum 300 games with J != 0)
 - Games with J != 0: 27 (RotoWire), below the 300 minimum. Descriptive only.
-- (a) vs model: slope +8.112 (date-clustered SE 14.714), 99.9% [-40.297, +56.522], n 1,145. Includes 0: no proposal.
-- (b) vs close: slope +9.930 (SE 16.490), 99.9% [-44.323, +64.183], n 1,071.
-- T-open vs close (timing, secondary): slope +84.455 (SE 2.297), n 1,071, but only 3 games have J != 0 at T-open;
+- (a) vs model: slope -21.696 (date-clustered SE 11.096), 99.9% [-58.202, +14.811], n 1,145. Includes 0: no proposal.
+- (b) vs close: slope -26.710 (SE 11.196), 99.9% [-63.546, +10.126], n 1,071.
+- T-open vs close (timing, secondary): slope +33.387 (SE 0.929), n 1,071, but only 3 games have J != 0 at T-open;
   not interpretable.
+- Mean residuals, for scale: all games vs model -0.28, vs close -0.23; the 27 games with J != 0 vs model +0.85,
+  vs close +1.47.
 - ESPN and Covers: no games with J != 0, so no slope.
 
 ### Q3, totals (descriptive)
-- RotoWire: slope -390.461 per unit of combined injury minutes (SE 352.361), 99.9% [-1549.730, +768.808], n 1,145;
-  27 games with nonzero injury minutes. Sign matches the historical proxy (games with absences score less), but the
-  sample cannot say anything yet.
+- RotoWire: slope +97.552 per unit of combined injury minutes (SE 56.571), 99.9% [-88.568, +283.671], n 1,145;
+  27 games with nonzero injury minutes. All games' totals residual vs v1: -0.23. The sample cannot say anything
+  yet; the historical proxy (games with absences score less) is the prior evidence.
 
 ### Q4, injury-moved plays (descriptive)
 - 0. The live injury term was zero on every card until Dec 10 (ESPN empty), and on Dec 10-12 the two RotoWire
