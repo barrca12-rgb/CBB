@@ -1797,3 +1797,8 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-15|401922511|total|under,2026-12-15,401922511,total,Under 144.5,under,339,2181,Evansville,Drake,144.5,144.5,-110.0,DraftKings,3.37,141.13,0.71,yes,2026-12-14T20:53:32+00:00,,,,,,,,open,
 2026-12-15|401917574|total|under,2026-12-15,401917574,total,Under 146.5,under,2547,2046,Seattle U,Austin Peay,146.5,146.5,-110.0,theScore Bet,3.12,143.38,0.71,yes,2026-12-14T22:25:29+00:00,,,,,,,,open,
 2026-12-15|401921137|spread|away|bandB,2026-12-15,401921137,spread,Incarnate Word +35.5,away,2641,2916,Texas Tech,Incarnate Word,35.5,35.5,-110.0,DraftKings,2.01,33.49,0.5,yes,2026-12-14T23:30:32+00:00,,,,,,,,open,bandB
+2026-12-16|401906788|total|over,2026-12-16,401906788,total,Over 158.5,over,61,2698,Georgia,West Georgia,158.5,158.5,-115.0,FanDuel,3.51,162.01,0.72,yes,2026-12-15T18:57:40+00:00,,,,,,,,open,
+2026-12-16|401917180|total|under,2026-12-16,401917180,total,Under 146.5,under,213,2630,Penn State,UT Martin,146.5,146.5,-110.0,FanDuel,3.11,143.39,0.72,yes,2026-12-15T18:57:40+00:00,,,,,,,,open,
+2026-12-16|401928816|spread|home,2026-12-16,401928816,spread,Toledo -5.5,home,2649,2473,Toledo,Oakland,-5.5,-5.5,-120.0,FanDuel,4.36,9.86,1.06,yes,2026-12-15T18:57:40+00:00,,,,,,,,open,
+2026-12-16|401906766|spread|home,2026-12-16,401906766,spread,South Florida +8.5,home,58,333,South Florida,Alabama,8.5,8.5,-120.0,FanDuel,4.67,-3.83,1.42,yes,2026-12-15T18:57:40+00:00,,,,,,,,open,
+2026-12-16|401920242|spread|home|bandB,2026-12-16,401920242,spread,Temple -8.5,home,218,159,Temple,Dartmouth,-8.5,-8.5,-115.0,theScore Bet,2.11,10.61,0.5,yes,2026-12-15T18:57:59+00:00,,,,,,,,open,bandB
