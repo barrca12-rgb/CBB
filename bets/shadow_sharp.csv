@@ -1474,3 +1474,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-16|401917576|total|under,2026-12-16,total,Under 151.5,151.5,-110.0,4.5,1.08,,,True,1.0,3.5,True,150.5,1.0,,,150.5,1.0
 2026-12-16|401906766|total|under,2026-12-16,total,Under 176.5,176.5,-110.0,3.34,0.67,,,True,2.0,1.34,False,176.5,0.0,174.5,2.0,176.5,0.0
 2026-12-17|401922513|total|over,2026-12-17,total,Over 148,148.0,-110.0,3.2,0.67,,,True,0.5,2.7,True,,,,,148.5,0.5
+2026-12-17|401928809|spread|away,2026-12-17,spread,Green Bay +2.5,2.5,-102.0,3.34,0.74,,,True,0.0,3.34,True,,,,,-2.5,0.0
