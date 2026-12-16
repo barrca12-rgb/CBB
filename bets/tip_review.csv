@@ -2602,3 +2602,4 @@ checked_at,bet_id,pick,tip_check,cutoff,cutoff_source,espn_start,start_gap_min,f
 2026-12-01T15:36:35+00:00,2026-12-01|401925734|spread|away,Mississippi Valley State +44.5,conflict,2026-12-02T00:00:00+00:00,latest pregame report,2026-12-02T01:00:00+00:00,-60.0,2026-12-02T00:00:00+00:00,0.0,False
 2026-12-01T15:46:58+00:00,2026-12-01|401925734|spread|away,Mississippi Valley State +44.5,conflict,2026-12-02T00:00:00+00:00,latest pregame report,2026-12-02T01:00:00+00:00,-60.0,2026-12-02T00:00:00+00:00,0.0,False
 2026-12-01T16:02:07+00:00,2026-12-01|401925734|spread|away,Mississippi Valley State +44.5,conflict,2026-12-02T00:00:00+00:00,latest pregame report,2026-12-02T01:00:00+00:00,-60.0,2026-12-02T00:00:00+00:00,0.0,False
+2026-12-16T03:36:57+00:00,2026-12-16|401922256|spread|away,Alabama State +2.5,conflict,2026-12-17T00:00:00+00:00,latest pregame report,2026-12-16T23:00:00+00:00,60,2026-12-17T00:00:00+00:00,0,True
