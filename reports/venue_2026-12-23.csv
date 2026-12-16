@@ -1,0 +1,11 @@
+game_id,date,home_id,away_id,neutral,venue_id,venue,city,state,event,home_venue_id,away_venue_id,venue_state,reason,edge
+401920874,2026-12-23,2681,2885,False,2085,Spiro Sports Center,Staten Island,NY,,2085,5420,confirmed,home team's arena,
+401928827,2026-12-23,2523,195,False,5470,UPMC Events Center,Moon Township,PA,,5470,2135,confirmed,home team's arena,
+401920578,2026-12-23,41,46,False,64,PeoplesBank Arena,Hartford,CT,,1956,1823,confirmed,home team's arena,
+401929173,2026-12-23,68,167,True,7553,Pavilion (CA),San Juan Capistrano,CA,,2028,2024,confirmed,"neutral, arena belongs to neither team",
+401920576,2026-12-23,2086,269,False,2032,Hinkle Fieldhouse,Indianapolis,IN,,2032,5777,confirmed,home team's arena,
+401917589,2026-12-23,204,2541,True,7553,Pavilion (CA),San Juan Capistrano,CA,,506,544,confirmed,"neutral, arena belongs to neither team",
+401920863,2026-12-23,276,2706,False,1935,Cam Henderson Center,Huntington,WV,,1935,,confirmed,home team's arena,
+401911194,2026-12-23,2168,2545,False,2039,UD Arena,Dayton,OH,,2039,2040,confirmed,home team's arena,
+401920577,2026-12-23,2550,2599,False,1826,Prudential Center,Newark,NJ,,1826,2019,confirmed,home team's arena,
+401921738,2026-12-23,9,70,False,833,Desert Financial Arena,Tempe,AZ,,833,7264,confirmed,home team's arena,
