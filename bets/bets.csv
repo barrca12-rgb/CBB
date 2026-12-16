@@ -1770,7 +1770,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-14|401926860|spread|home,2026-12-14,401926860,spread,Howard +1,home,47,119,Howard,Towson,1.0,1.0,-115.0,Fanatics,3.56,2.56,1.14,yes,2026-12-14T00:42:03+00:00,1.0,0.0,0.0,49.0,78.0,L,-1.14,settled,
 2026-12-15|401912713|spread|home,2026-12-15,401912713,spread,NC State +1.5,home,152,153,NC State,North Carolina,1.5,1.5,-114.0,FanDuel,2.72,1.22,0.77,yes,2026-12-14T17:37:58+00:00,,,,,,,,open,
 2026-12-15|401918080|spread|away|bandB,2026-12-15,401918080,spread,Clemson +5.5,away,2579,228,South Carolina,Clemson,5.5,5.5,-105.0,Fanatics,2.41,3.09,0.5,yes,2026-12-14T17:56:13+00:00,,,,,,,,open,bandB
-2026-12-15|401924885|spread|home,2026-12-15,401924885,spread,Monmouth +6.5,home,2405,2561,Monmouth,Siena,6.5,6.5,-110.0,FanDuel,3.94,-2.56,1.16,yes,2026-12-14T19:30:17+00:00,,,,,,,,open,
+2026-12-15|401924885|spread|home,2026-12-15,401924885,spread,Monmouth +6.5,home,2405,2561,Monmouth,Siena,6.5,6.5,-110.0,FanDuel,3.94,-2.56,1.16,yes,2026-12-14T19:30:17+00:00,7.5,-1.0,-0.03513455315346398,77.0,78.0,W,1.055,settled,
 2026-12-15|401916322|spread|away,2026-12-15,401916322,spread,Stony Brook +20.5,away,194,2619,Ohio State,Stony Brook,20.5,20.5,-115.0,FanDuel,3.32,17.18,0.77,yes,2026-12-14T19:53:14+00:00,,,,,,,,open,
 2026-12-15|401909570|spread|away,2026-12-15,401909570,spread,Campbell +36.5,away,150,2097,Duke,Campbell,36.5,36.5,-105.0,Fanatics,5.75,30.75,1.54,yes,2026-12-14T19:53:14+00:00,,,,,,,,open,
 2026-12-15|401920689|spread|away,2026-12-15,401920689,spread,Delaware State +41.5,away,41,2169,UConn,Delaware State,41.5,41.5,-110.0,FanDuel,2.62,38.88,0.77,yes,2026-12-14T19:53:14+00:00,,,,,,,,open,
@@ -1823,3 +1823,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-16|401920199|spread|away|bandB,2026-12-16,401920199,spread,Maryland Eastern Shore +28.5,away,2603,2379,Saint Joseph's,Maryland Eastern Shore,28.5,28.5,-115.0,theScore Bet,2.35,26.15,0.5,yes,2026-12-15T21:45:11+00:00,,,,,,,,open,bandB
 2026-12-15|401920418|total|over,2026-12-15,401920418,total,Over 143,over,2272,2428,High Point,North Carolina Central,143.0,143.0,-110.0,Caesars,4.31,147.31,1.08,yes,2026-12-15T23:04:10+00:00,,,,,,,,open,
 2026-12-16|401911385|spread|home,2026-12-16,401911385,spread,North Florida -2.5,home,2454,2127,North Florida,Charleston Southern,-2.5,-2.5,-122.0,BetRivers,3.16,5.66,0.71,yes,2026-12-15T23:43:46+00:00,,,,,,,,open,
+2026-12-15|401920375|total|over,2026-12-15,401920375,total,Over 154.5,over,2900,28,St. Thomas,UC San Diego,154.5,154.5,-105.0,theScore Bet,5.51,160.01,1.44,yes,2026-12-16T00:15:36+00:00,,,,,,,,open,
+2026-12-15|401916300|total|over,2026-12-15,401916300,total,Over 150.5,over,120,2415,Maryland,Morgan State,150.5,150.5,-110.0,FanDuel,3.18,153.68,0.72,yes,2026-12-16T00:15:36+00:00,,,,,,,,open,
