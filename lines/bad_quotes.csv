@@ -1287,3 +1287,4 @@ first_seen,date,game_id,market,side,book,number,price,median_others,books,reason
 2026-12-17T00:40:23+00:00,2026-12-17,401928809,spread,-,BetMGM,1.5,,-1.5,7,off-market
 2026-12-17T05:15:05+00:00,2026-12-17,401928809,spread,-,DraftKings,1.5,,-1.5,7,off-market
 2026-12-17T06:42:53+00:00,2026-12-17,401924782,spread,-,Caesars,1.5,,-1.5,7,off-market
+2026-12-17T07:02:03+00:00,2026-12-17,401924782,spread,-,Caesars,2.0,,-1.5,7,off-market
