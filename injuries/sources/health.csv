@@ -37611,3 +37611,7 @@ pulled_at,source,ok,rows,teams_matched,players_matched,unmatched_teams,error,sec
 2026-12-17T03:00:58+00:00,rotowire,True,5,1.0,1.0,,,0.2,1285.0
 2026-12-17T03:00:58+00:00,covers,True,180,0.967,0.0,Louisiana-Monroe Warhawks; Miami (FL) Hurricanes; North Carolina State Wolfpack; Utah Runnin' Utes,,1.2,2020939.0
 2026-12-17T03:00:58+00:00,cbs,True,0,,,,,0.2,468307.0
+2026-12-17T02:51:51+00:00,espn,True,0,,,,,1.2,149.0
+2026-12-17T02:51:51+00:00,rotowire,True,5,1.0,1.0,,,0.2,1285.0
+2026-12-17T02:51:51+00:00,covers,True,179,0.966,0.0,Louisiana-Monroe Warhawks; Miami (FL) Hurricanes; North Carolina State Wolfpack; Utah Runnin' Utes,,1.5,2019455.0
+2026-12-17T02:51:51+00:00,cbs,True,0,,,,,0.2,468281.0
