@@ -1486,3 +1486,5 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-18|401920419|spread|away,2026-12-18,spread,High Point +9.5,9.5,-110.0,2.82,0.72,,,False,,,False,,,,,,
 2026-12-18|401921828|total|over,2026-12-18,total,Over 142.5,142.5,-115.0,7.81,1.38,,,True,6.0,1.81,False,,,,,148.5,6.0
 2026-12-18|401917577|spread|away,2026-12-18,spread,Iona +23.5,23.5,-110.0,3.3,0.72,,,True,0.5,2.8,True,,,,,-23.0,0.5
+2026-12-18|401926150|total|under,2026-12-18,total,Under 140,140.0,-110.0,3.02,0.69,,,True,0.5,2.52,True,,,,,139.5,0.5
+2026-12-18|401918984|spread|away,2026-12-18,spread,Campbell +1.5,1.5,-115.0,2.66,0.72,,,True,1.5,1.16,False,,,,,0.0,1.5

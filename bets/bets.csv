@@ -1846,3 +1846,6 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-18|401911235|spread|away|bandB,2026-12-18,401911235,spread,Florida Atlantic +2,away,2350,2226,Loyola Chicago,Florida Atlantic,2.0,2.0,-110.0,Fanatics,2.18,-0.18,0.5,yes,2026-12-17T19:20:54+00:00,,,,,,,,open,bandB
 2026-12-18|401921828|total|over,2026-12-18,401921828,total,Over 142.5,over,238,88,Vanderbilt,Southern Indiana,142.5,142.5,-115.0,FanDuel,7.81,150.31,1.38,yes,2026-12-17T19:40:20+00:00,,,,,,,,open,
 2026-12-18|401917577|spread|away,2026-12-18,401917577,spread,Iona +23.5,away,2608,314,Saint Mary's,Iona,23.5,23.5,-110.0,theScore Bet,3.3,20.2,0.72,yes,2026-12-17T19:40:20+00:00,,,,,,,,open,
+2026-12-18|401926150|total|under,2026-12-18,401926150,total,Under 140,under,2674,2565,Valparaiso,SIU Edwardsville,140.0,140.0,-110.0,Fanatics,3.02,136.98,0.69,yes,2026-12-17T20:10:02+00:00,,,,,,,,open,
+2026-12-18|401918984|spread|away,2026-12-18,401918984,spread,Campbell +1.5,away,151,2097,East Carolina,Campbell,1.5,1.5,-115.0,FanDuel,2.66,-1.16,0.72,yes,2026-12-17T20:10:02+00:00,,,,,,,,open,
+2026-12-18|401922515|spread|away|bandB,2026-12-18,401922515,spread,Northern Iowa +7.5,away,79,2460,Southern Illinois,Northern Iowa,7.5,7.5,-105.0,Fanatics,2.39,5.11,0.5,yes,2026-12-17T20:10:24+00:00,,,,,,,,open,bandB
