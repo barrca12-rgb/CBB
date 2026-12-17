@@ -1849,3 +1849,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-18|401926150|total|under,2026-12-18,401926150,total,Under 140,under,2674,2565,Valparaiso,SIU Edwardsville,140.0,140.0,-110.0,Fanatics,3.02,136.98,0.69,yes,2026-12-17T20:10:02+00:00,,,,,,,,open,
 2026-12-18|401918984|spread|away,2026-12-18,401918984,spread,Campbell +1.5,away,151,2097,East Carolina,Campbell,1.5,1.5,-115.0,FanDuel,2.66,-1.16,0.72,yes,2026-12-17T20:10:02+00:00,,,,,,,,open,
 2026-12-18|401922515|spread|away|bandB,2026-12-18,401922515,spread,Northern Iowa +7.5,away,79,2460,Southern Illinois,Northern Iowa,7.5,7.5,-105.0,Fanatics,2.39,5.11,0.5,yes,2026-12-17T20:10:24+00:00,,,,,,,,open,bandB
+2026-12-18|401911235|spread|away,2026-12-18,401911235,spread,Florida Atlantic +2.5,away,2350,2226,Loyola Chicago,Florida Atlantic,2.5,2.5,-110.0,theScore Bet,2.68,-0.18,0.72,yes,2026-12-17T20:28:00+00:00,,,,,,,,open,
+2026-12-18|401909780|spread|home,2026-12-18,401909780,spread,Missouri State +31.5,home,2623,66,Missouri State,Iowa State,31.5,31.5,-110.0,FanDuel,3.47,-28.03,0.72,yes,2026-12-17T20:28:00+00:00,,,,,,,,open,
