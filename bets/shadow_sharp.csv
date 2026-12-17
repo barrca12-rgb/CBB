@@ -1484,3 +1484,5 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-16|401911947|total|over,2026-12-16,total,Over 138.5,138.5,-105.0,4.18,1.01,W,0.962,True,1.0,3.18,True,139.5,1.0,138.5,0.0,139.0,0.5
 2026-12-18|401916294|spread|away,2026-12-18,spread,Missouri +10,10.0,-105.0,2.7,0.72,,,False,,,False,,,,,,
 2026-12-18|401920419|spread|away,2026-12-18,spread,High Point +9.5,9.5,-110.0,2.82,0.72,,,False,,,False,,,,,,
+2026-12-18|401921828|total|over,2026-12-18,total,Over 142.5,142.5,-115.0,7.81,1.38,,,True,6.0,1.81,False,,,,,148.5,6.0
+2026-12-18|401917577|spread|away,2026-12-18,spread,Iona +23.5,23.5,-110.0,3.3,0.72,,,True,0.5,2.8,True,,,,,-23.0,0.5
