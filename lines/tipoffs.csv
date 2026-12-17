@@ -1300,8 +1300,6 @@ game_id,actual_tip,quality,reason,source,fetched_at
 401917576,2026-12-17T02:01:53+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T02:02:21+00:00
 401920437,2026-12-17T02:02:03+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T02:02:21+00:00
 401911950,2026-12-17T02:04:10+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T02:05:45+00:00
-401922213,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T13:43:22+00:00
-401924923,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T13:56:47+00:00
 401906764,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T14:03:01+00:00
 401906848,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T14:03:01+00:00
 401912214,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T14:03:01+00:00
@@ -1322,3 +1320,5 @@ game_id,actual_tip,quality,reason,source,fetched_at
 401902285,,ambiguous,"wall clock runs more than 30 s faster than the game clock (entry times, not play times)","espn play-by-play, earliest period-1 play at 20:00",2026-12-17T14:16:16+00:00
 401917571,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T14:27:46+00:00
 401920313,,ambiguous,game length on the wall clock outside 60-300 min,"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T14:27:46+00:00
+401922213,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T14:44:11+00:00
+401924923,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-17T14:57:23+00:00
