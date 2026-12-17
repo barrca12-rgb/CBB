@@ -1284,3 +1284,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-17T00:53:19+00:00,2026-12-16,401925834,2026-12-17T01:00Z,249,2737,North Texas,Winthrop,spread,away,v1,Winthrop +15.5,14.5,-110.0,FanDuel,2026-12-15T21:16:04+00:00,15.5,-114,BetRivers,1.0,1657.2,1.76,2.76,12.74
 2026-12-17T07:01:47+00:00,2026-12-17,401924782,2026-12-18T00:00Z,2681,2363,Wagner,Manhattan,spread,home,bandB,Wagner -0.5,-2.5,-110.0,theScore Bet,2026-12-16T20:16:00+00:00,-0.5,-118,FanDuel,2.0,645.8,0.3,2.3,2.8
 2026-12-17T13:38:07+00:00,2026-12-17,401924782,2026-12-18T00:00Z,2681,2363,Wagner,Manhattan,spread,home,v1,Wagner +1,-2.5,-110.0,theScore Bet,2026-12-16T20:16:00+00:00,1.0,-110.0,Caesars,3.5,1042.1,0.25,3.75,2.75
+2026-12-17T18:12:18+00:00,2026-12-17,401920927,2026-12-18T00:00Z,158,116,Nebraska,Mount St. Mary's,total,over,v1,Over 143.5,144.5,-115.0,FanDuel,2026-12-16T18:11:44+00:00,143.5,-112,DraftKings,1.0,1440.6,2.28,3.28,146.78

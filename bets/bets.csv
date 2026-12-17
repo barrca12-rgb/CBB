@@ -1840,3 +1840,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-17|401924957|spread|home|bandB,2026-12-17,401924957,spread,Houston Christian -8.5,home,2277,2447,Houston Christian,Nicholls,-8.5,-8.5,-120.0,theScore Bet,2.47,10.97,0.5,yes,2026-12-16T20:19:58+00:00,,,,,,,,open,bandB
 2026-12-17|401909691|spread|home|bandB,2026-12-17,401909691,spread,Duke -34.5,home,150,2755,Duke,Grambling,-34.5,-34.5,-110.0,theScore Bet,2.19,36.69,0.5,yes,2026-12-16T21:07:48+00:00,,,,,,,,open,bandB
 2026-12-16|401911947|total|over,2026-12-16,401911947,total,Over 138.5,over,276,295,Marshall,Old Dominion,138.5,138.5,-105.0,theScore Bet,4.18,142.68,1.01,yes,2026-12-16T23:27:40+00:00,138.5,0.0,0.0,88.0,75.0,W,0.962,settled,
+2026-12-18|401916294|spread|away,2026-12-18,401916294,spread,Missouri +10,away,84,142,Indiana,Missouri,10.0,10.0,-105.0,Fanatics,2.7,7.3,0.72,yes,2026-12-17T18:15:23+00:00,,,,,,,,open,
