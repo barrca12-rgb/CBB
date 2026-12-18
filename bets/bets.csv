@@ -1867,3 +1867,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-19|401920572|spread|home,2026-12-19,401920572,spread,Creighton -3.5,home,156,222,Creighton,Villanova,-3.5,-3.5,-110.0,Caesars,3.33,6.83,0.69,yes,2026-12-18T15:36:23+00:00,,,,,,,,open,
 2026-12-19|401920573|spread|home|bandB,2026-12-19,401920573,spread,Marquette -7.5,home,269,2752,Marquette,Xavier,-7.5,-7.5,-110.0,Caesars,2.02,9.52,0.5,yes,2026-12-18T15:36:46+00:00,,,,,,,,open,bandB
 2026-12-19|401909756|spread|home|bandB,2026-12-19,401909756,spread,Washington +8.5,home,264,239,Washington,Baylor,8.5,8.5,-110.0,Caesars,2.24,-6.26,0.5,yes,2026-12-18T15:36:46+00:00,,,,,,,,open,bandB
+2026-12-19|401911951|spread|home,2026-12-19,401911951,spread,Louisiana Tech +1,home,2348,2026,Louisiana Tech,App State,1.0,1.0,-110.0,Caesars,3.86,2.86,1.03,yes,2026-12-18T17:29:13+00:00,,,,,,,,open,
