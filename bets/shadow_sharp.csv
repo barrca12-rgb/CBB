@@ -1504,3 +1504,6 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-19|401921675|spread|away,2026-12-19,spread,Gonzaga +2.5,2.5,-110.0,3.01,0.69,,,False,,,False,,,,,,
 2026-12-19|401920572|spread|home,2026-12-19,spread,Creighton -3.5,-3.5,-110.0,3.33,0.69,,,False,,,False,,,,,,
 2026-12-19|401911951|spread|home,2026-12-19,spread,Louisiana Tech +1,1.0,-110.0,3.86,1.03,,,False,,,False,,,,,,
+2026-12-19|401911057|spread|away,2026-12-19,spread,Buffalo +6.5,6.5,-110.0,2.8,0.69,,,False,,,False,,,,,,
+2026-12-19|401921102|spread|home,2026-12-19,spread,Denver +0,0.0,-110.0,2.79,0.69,,,False,,,False,,,,,,
+2026-12-19|401925092|spread|away,2026-12-19,spread,Stephen F. Austin +2.5,2.5,-110.0,3.48,0.69,,,False,,,False,,,,,,
