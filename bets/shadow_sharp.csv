@@ -1491,3 +1491,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-18|401911235|spread|away,2026-12-18,spread,Florida Atlantic +2.5,2.5,-110.0,2.68,0.72,,,False,,,False,,,,,,
 2026-12-18|401909780|spread|home,2026-12-18,spread,Missouri State +31.5,31.5,-110.0,3.47,0.72,,,True,0.0,3.47,True,,,,,31.5,0.0
 2026-12-17|401928809|total|over,2026-12-17,total,Over 150.5,150.5,-109.0,3.32,0.69,,,True,1.0,2.32,True,151.5,1.0,151.0,0.5,151.5,1.0
+2026-12-18|401919790|spread|home,2026-12-18,spread,Saint Peter's -3.5,-3.5,-118.0,2.92,0.71,,,True,1.5,1.42,False,-4.5,1.0,,,-5.0,1.5
+2026-12-18|401911342|total|over,2026-12-18,total,Over 154.5,154.5,-110.0,3.52,0.68,,,True,1.0,2.52,True,155.5,1.0,,,155.5,1.0
+2026-12-18|401917578|spread|away,2026-12-18,spread,Southern +15,15.0,-115.0,2.64,0.71,,,True,0.0,2.64,True,,,,,-15.0,0.0
+2026-12-18|401917578|total|under,2026-12-18,total,Under 146.5,146.5,-110.0,4.09,1.02,,,True,0.5,3.59,True,,,,,146.0,0.5

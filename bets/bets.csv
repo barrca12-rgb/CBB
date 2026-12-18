@@ -1853,3 +1853,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-18|401909780|spread|home,2026-12-18,401909780,spread,Missouri State +31.5,home,2623,66,Missouri State,Iowa State,31.5,31.5,-110.0,FanDuel,3.47,-28.03,0.72,yes,2026-12-17T20:28:00+00:00,,,,,,,,open,
 2026-12-18|401922035|spread|home|bandB,2026-12-18,401922035,spread,Montana +4.5,home,149,2492,Montana,Pepperdine,4.5,4.5,-115.0,theScore Bet,2.01,-2.49,0.5,yes,2026-12-17T20:43:47+00:00,,,,,,,,open,bandB
 2026-12-17|401928809|total|over,2026-12-17,401928809,total,Over 150.5,over,155,2739,North Dakota,Green Bay,150.5,150.5,-109.0,BetRivers,3.32,153.82,0.69,yes,2026-12-18T00:06:31+00:00,,,,,,,,open,
+2026-12-18|401919790|spread|home,2026-12-18,401919790,spread,Saint Peter's -3.5,home,2612,2330,Saint Peter's,Le Moyne,-3.5,-3.5,-118.0,BetRivers,2.92,6.42,0.71,yes,2026-12-18T02:45:01+00:00,,,,,,,,open,
+2026-12-18|401911342|total|over,2026-12-18,401911342,total,Over 154.5,over,2005,2011,Air Force,Alabama State,154.5,154.5,-110.0,Fanatics,3.52,158.02,0.68,yes,2026-12-18T02:45:01+00:00,,,,,,,,open,
+2026-12-18|401917578|spread|away,2026-12-18,401917578,spread,Southern +15,away,279,2582,Pacific,Southern,15.0,15.0,-115.0,Fanatics,2.64,12.36,0.71,yes,2026-12-18T02:45:01+00:00,,,,,,,,open,
+2026-12-18|401917578|total|under,2026-12-18,401917578,total,Under 146.5,under,279,2582,Pacific,Southern,146.5,146.5,-110.0,Fanatics,4.09,142.41,1.02,yes,2026-12-18T02:45:01+00:00,,,,,,,,open,
