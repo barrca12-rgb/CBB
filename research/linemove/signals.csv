@@ -1312,3 +1312,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-18T23:02:50+00:00,2026-12-18,401911246,2026-12-19T00:00Z,257,2729,Richmond,William & Mary,total,under,v1,Under 164.5,163.5,-118.0,BetRivers,2026-12-18T00:23:02+00:00,164.5,-110.0,DraftKings,1.0,1359.8,2.03,3.03,161.47
 2026-12-18T23:13:12+00:00,2026-12-18,401919012,2026-12-19T00:30Z,2655,2400,Tulane,Mississippi Valley State,spread,home,v1,Tulane -12,-14.5,-114.0,BetRivers,2026-12-18T03:03:07+00:00,-12.0,-110.0,Caesars,2.5,1210.1,0.27,2.77,14.77
 2026-12-18T23:14:41+00:00,2026-12-19,401911193,2026-12-19T23:00Z,2335,2168,Liberty,Dayton,spread,away,bandB,Dayton +1.5,1.5,-120.0,FanDuel,2026-12-18T21:55:38+00:00,1.5,-110.0,Caesars,0.0,79.0,2.12,2.12,-0.62
+2026-12-18T23:37:50+00:00,2026-12-18,401925777,2026-12-19T00:00Z,2166,2181,Davidson,Drake,spread,home,v1,Davidson -2.5,-4.5,-102.0,BetMGM,2026-12-17T22:44:47+00:00,-2.5,-115.0,theScore Bet,2.0,1493.0,0.53,2.53,5.03
