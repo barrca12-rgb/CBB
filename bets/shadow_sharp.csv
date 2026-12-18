@@ -1507,3 +1507,6 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-19|401911057|spread|away,2026-12-19,spread,Buffalo +6.5,6.5,-110.0,2.8,0.69,,,False,,,False,,,,,,
 2026-12-19|401921102|spread|home,2026-12-19,spread,Denver +0,0.0,-110.0,2.79,0.69,,,False,,,False,,,,,,
 2026-12-19|401925092|spread|away,2026-12-19,spread,Stephen F. Austin +2.5,2.5,-110.0,3.48,0.69,,,False,,,False,,,,,,
+2026-12-19|401911056|spread|home,2026-12-19,spread,Akron -8.5,-8.5,-110.0,2.53,0.69,,,False,,,False,,,,,,
+2026-12-19|401917957|spread|home,2026-12-19,spread,Austin Peay -4.5,-4.5,-110.0,2.68,0.69,,,False,,,False,,,,,,
+2026-12-19|401911955|spread|home,2026-12-19,spread,Louisiana +5.5,5.5,-110.0,2.71,0.69,,,False,,,False,,,,,,

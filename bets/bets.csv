@@ -1872,3 +1872,8 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-19|401921102|spread|home,2026-12-19,401921102,spread,Denver +0,home,2172,242,Denver,Rice,0.0,0.0,-110.0,Caesars,2.79,2.79,0.69,yes,2026-12-18T17:49:08+00:00,,,,,,,,open,
 2026-12-19|401925092|spread|away,2026-12-19,401925092,spread,Stephen F. Austin +2.5,away,292,2617,UT Rio Grande Valley,Stephen F. Austin,2.5,2.5,-110.0,Caesars,3.48,-0.98,0.69,yes,2026-12-18T17:49:08+00:00,,,,,,,,open,
 2026-12-19|401917580|spread|away|bandB,2026-12-19,401917580,spread,Wyoming -8,away,2501,2751,Portland,Wyoming,-8.0,-8.0,-110.0,Caesars,2.24,-10.24,0.5,yes,2026-12-18T18:06:39+00:00,,,,,,,,open,bandB
+2026-12-19|401911056|spread|home,2026-12-19,401911056,spread,Akron -8.5,home,2006,189,Akron,Bowling Green,-8.5,-8.5,-110.0,Caesars,2.53,11.03,0.69,yes,2026-12-18T18:22:24+00:00,,,,,,,,open,
+2026-12-19|401917957|spread|home,2026-12-19,401917957,spread,Austin Peay -4.5,home,2046,91,Austin Peay,Bellarmine,-4.5,-4.5,-110.0,Caesars,2.68,7.18,0.69,yes,2026-12-18T18:22:24+00:00,,,,,,,,open,
+2026-12-19|401911955|spread|home,2026-12-19,401911955,spread,Louisiana +5.5,home,309,276,Louisiana,Marshall,5.5,5.5,-110.0,Caesars,2.71,-2.79,0.69,yes,2026-12-18T18:22:24+00:00,,,,,,,,open,
+2026-12-19|401911954|spread|home|bandB,2026-12-19,401911954,spread,Southern Miss +5,home,2572,256,Southern Miss,James Madison,5.0,5.0,-110.0,Caesars,2.25,-2.75,0.5,yes,2026-12-18T18:22:42+00:00,,,,,,,,open,bandB
+2026-12-19|401922237|spread|home|bandB,2026-12-19,401922237,spread,North Alabama +7,home,2453,2511,North Alabama,Queens University,7.0,7.0,-110.0,Caesars,2.2,-4.8,0.5,yes,2026-12-18T18:22:42+00:00,,,,,,,,open,bandB
