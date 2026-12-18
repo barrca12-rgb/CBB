@@ -1858,3 +1858,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-18|401917578|spread|away,2026-12-18,401917578,spread,Southern +15,away,279,2582,Pacific,Southern,15.0,15.0,-115.0,Fanatics,2.64,12.36,0.71,yes,2026-12-18T02:45:01+00:00,,,,,,,,open,
 2026-12-18|401917578|total|under,2026-12-18,401917578,total,Under 146.5,under,279,2582,Pacific,Southern,146.5,146.5,-110.0,Fanatics,4.09,142.41,1.02,yes,2026-12-18T02:45:01+00:00,,,,,,,,open,
 2026-12-18|401919765|spread|home,2026-12-18,401919765,spread,Loyola Maryland +3.5,home,2352,161,Loyola Maryland,Fairleigh Dickinson,3.5,3.5,-120.0,FanDuel,2.79,-0.71,0.69,yes,2026-12-18T03:24:09+00:00,,,,,,,,open,
+2026-12-18|401911353|total|over,2026-12-18,401911353,total,Over 149.5,over,57,2253,Florida,Grand Canyon,149.5,149.5,-105.0,FanDuel,3.03,152.53,0.71,yes,2026-12-18T05:02:38+00:00,,,,,,,,open,

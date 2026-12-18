@@ -1496,3 +1496,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-18|401917578|spread|away,2026-12-18,spread,Southern +15,15.0,-115.0,2.64,0.71,,,True,0.0,2.64,True,,,,,-15.0,0.0
 2026-12-18|401917578|total|under,2026-12-18,total,Under 146.5,146.5,-110.0,4.09,1.02,,,True,0.5,3.59,True,,,,,146.0,0.5
 2026-12-18|401919765|spread|home,2026-12-18,spread,Loyola Maryland +3.5,3.5,-120.0,2.79,0.69,,,True,1.5,1.29,False,,,,,2.0,1.5
+2026-12-18|401911353|total|over,2026-12-18,total,Over 149.5,149.5,-105.0,3.03,0.71,,,True,0.0,3.03,True,149.5,0.0,149.5,0.0,148.5,-1.0
