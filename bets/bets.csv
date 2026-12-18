@@ -1899,3 +1899,6 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-19|401920803|spread|home|bandB,2026-12-19,401920803,spread,Auburn -5.5,home,2,275,Auburn,Wisconsin,-5.5,-5.5,-120.0,FanDuel,2.41,7.91,0.5,yes,2026-12-18T21:47:17+00:00,,,,,,,,open,bandB
 2026-12-19|401920466|total|over,2026-12-19,401920466,total,Over 144,over,2599,305,St. John's,DePaul,144.0,144.0,-110.0,Fanatics,3.81,147.81,0.71,yes,2026-12-18T21:58:19+00:00,,,,,,,,open,
 2026-12-19|401909756|total|over,2026-12-19,401909756,total,Over 146.5,over,264,239,Washington,Baylor,146.5,146.5,-110.0,FanDuel,3.03,149.53,0.71,yes,2026-12-18T21:58:19+00:00,,,,,,,,open,
+2026-12-19|401924862|total|over,2026-12-19,401924862,total,Over 146.5,over,26,2514,UCLA,Quinnipiac,146.5,146.5,-110.0,FanDuel,3.2,149.7,0.71,yes,2026-12-18T22:11:14+00:00,,,,,,,,open,
+2026-12-19|401920573|spread|home,2026-12-19,401920573,spread,Marquette -6.5,home,269,2752,Marquette,Xavier,-6.5,-6.5,-110.0,Caesars,3.02,9.52,0.67,yes,2026-12-18T22:11:14+00:00,,,,,,,,open,
+2026-12-19|401921677|total|over,2026-12-19,401921677,total,Over 155.5,over,21,252,San Diego State,BYU,155.5,155.5,-110.0,theScore Bet,4.25,159.75,1.06,yes,2026-12-18T22:11:14+00:00,,,,,,,,open,
