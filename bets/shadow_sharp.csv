@@ -1497,3 +1497,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-18|401917578|total|under,2026-12-18,total,Under 146.5,146.5,-110.0,4.09,1.02,,,True,0.5,3.59,True,,,,,146.0,0.5
 2026-12-18|401919765|spread|home,2026-12-18,spread,Loyola Maryland +3.5,3.5,-120.0,2.79,0.69,,,True,1.5,1.29,False,,,,,2.0,1.5
 2026-12-18|401911353|total|over,2026-12-18,total,Over 149.5,149.5,-105.0,3.03,0.71,,,True,0.0,3.03,True,149.5,0.0,149.5,0.0,148.5,-1.0
+2026-12-19|401920207|spread|home,2026-12-19,spread,Mississippi State +3,3.0,-110.0,2.81,0.69,,,False,,,False,,,,,,
+2026-12-19|401909735|spread|away,2026-12-19,spread,West Virginia -3.5,-3.5,-110.0,3.79,1.03,,,False,,,False,,,,,,
+2026-12-19|401920407|spread|away,2026-12-19,spread,Virginia Tech -2,-2.0,-110.0,2.74,0.69,,,False,,,False,,,,,,
+2026-12-19|401921677|spread|away,2026-12-19,spread,BYU -2.5,-2.5,-110.0,3.66,1.03,,,False,,,False,,,,,,

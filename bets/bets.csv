@@ -1859,3 +1859,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-18|401917578|total|under,2026-12-18,401917578,total,Under 146.5,under,279,2582,Pacific,Southern,146.5,146.5,-110.0,Fanatics,4.09,142.41,1.02,yes,2026-12-18T02:45:01+00:00,,,,,,,,open,
 2026-12-18|401919765|spread|home,2026-12-18,401919765,spread,Loyola Maryland +3.5,home,2352,161,Loyola Maryland,Fairleigh Dickinson,3.5,3.5,-120.0,FanDuel,2.79,-0.71,0.69,yes,2026-12-18T03:24:09+00:00,,,,,,,,open,
 2026-12-18|401911353|total|over,2026-12-18,401911353,total,Over 149.5,over,57,2253,Florida,Grand Canyon,149.5,149.5,-105.0,FanDuel,3.03,152.53,0.71,yes,2026-12-18T05:02:38+00:00,,,,,,,,open,
+2026-12-19|401920207|spread|home,2026-12-19,401920207,spread,Mississippi State +3,home,344,2670,Mississippi State,VCU,3.0,3.0,-110.0,Caesars,2.81,-0.19,0.69,yes,2026-12-18T15:21:26+00:00,,,,,,,,open,
+2026-12-19|401909735|spread|away,2026-12-19,401909735,spread,West Virginia -3.5,away,154,277,Wake Forest,West Virginia,-3.5,-3.5,-110.0,Caesars,3.79,-7.29,1.03,yes,2026-12-18T15:21:26+00:00,,,,,,,,open,
+2026-12-19|401920407|spread|away,2026-12-19,401920407,spread,Virginia Tech -2,away,2116,259,UCF,Virginia Tech,-2.0,-2.0,-110.0,Caesars,2.74,-4.74,0.69,yes,2026-12-18T15:21:26+00:00,,,,,,,,open,
+2026-12-19|401921677|spread|away,2026-12-19,401921677,spread,BYU -2.5,away,21,252,San Diego State,BYU,-2.5,-2.5,-110.0,Caesars,3.66,-6.16,1.03,yes,2026-12-18T15:21:26+00:00,,,,,,,,open,
