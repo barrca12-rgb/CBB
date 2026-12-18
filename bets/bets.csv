@@ -1871,3 +1871,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-19|401911057|spread|away,2026-12-19,401911057,spread,Buffalo +6.5,away,195,2084,Ohio,Buffalo,6.5,6.5,-110.0,Caesars,2.8,3.7,0.69,yes,2026-12-18T17:49:08+00:00,,,,,,,,open,
 2026-12-19|401921102|spread|home,2026-12-19,401921102,spread,Denver +0,home,2172,242,Denver,Rice,0.0,0.0,-110.0,Caesars,2.79,2.79,0.69,yes,2026-12-18T17:49:08+00:00,,,,,,,,open,
 2026-12-19|401925092|spread|away,2026-12-19,401925092,spread,Stephen F. Austin +2.5,away,292,2617,UT Rio Grande Valley,Stephen F. Austin,2.5,2.5,-110.0,Caesars,3.48,-0.98,0.69,yes,2026-12-18T17:49:08+00:00,,,,,,,,open,
+2026-12-19|401917580|spread|away|bandB,2026-12-19,401917580,spread,Wyoming -8,away,2501,2751,Portland,Wyoming,-8.0,-8.0,-110.0,Caesars,2.24,-10.24,0.5,yes,2026-12-18T18:06:39+00:00,,,,,,,,open,bandB
