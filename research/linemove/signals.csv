@@ -1307,3 +1307,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-18T21:56:04+00:00,2026-12-18,401921828,2026-12-18T22:00Z,238,88,Vanderbilt,Southern Indiana,spread,home,v1,Vanderbilt -37.5,-38.5,-110.0,FanDuel,2026-12-17T19:49:03+00:00,-37.5,-120.0,theScore Bet,1.0,1567.0,1.85,2.85,40.35
 2026-12-18T21:57:52+00:00,2026-12-19,401922516,2026-12-19T18:00Z,282,93,Indiana State,Murray State,total,under,v1,Under 155.5,154.5,-112.0,DraftKings,2026-12-18T21:30:30+00:00,155.5,-115.0,DraftKings,1.0,27.4,2.39,3.39,152.11
 2026-12-18T22:21:51+00:00,2026-12-19,401920407,2026-12-19T21:30Z,2116,259,UCF,Virginia Tech,total,over,v1,Over 153.5,153.5,-115.0,DraftKings,2026-12-18T22:20:07+00:00,153.5,-110.0,theScore Bet,0.0,1.7,3.05,3.05,156.55
+2026-12-18T22:41:57+00:00,2026-12-18,401925777,2026-12-19T00:00Z,2166,2181,Davidson,Drake,spread,home,bandB,Davidson -3,-4.5,-102.0,BetMGM,2026-12-17T22:44:47+00:00,-3.0,-110.0,Caesars,1.5,1437.2,0.53,2.03,5.03
