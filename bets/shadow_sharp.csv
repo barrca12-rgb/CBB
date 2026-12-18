@@ -1519,3 +1519,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-19|401920200|spread|home,2026-12-19,spread,Saint Joseph's -19.5,-19.5,-110.0,4.83,1.38,,,False,,,False,,,,,,
 2026-12-19|401919053|spread|home,2026-12-19,spread,TCU -34.5,-34.5,-110.0,2.96,0.69,,,False,,,False,,,,,,
 2026-12-18|401909780|total|over,2026-12-18,total,Over 132.5,132.5,-109.0,3.01,0.71,,,True,1.0,2.01,True,132.5,0.0,133.5,1.0,133.0,0.5
+2026-12-19|401909540|spread|away,2026-12-19,spread,Syracuse +3.5,3.5,-120.0,2.81,0.69,,,True,1.0,1.81,False,,,,,-2.5,1.0
