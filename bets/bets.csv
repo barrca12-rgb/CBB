@@ -1863,3 +1863,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-19|401909735|spread|away,2026-12-19,401909735,spread,West Virginia -3.5,away,154,277,Wake Forest,West Virginia,-3.5,-3.5,-110.0,Caesars,3.79,-7.29,1.03,yes,2026-12-18T15:21:26+00:00,,,,,,,,open,
 2026-12-19|401920407|spread|away,2026-12-19,401920407,spread,Virginia Tech -2,away,2116,259,UCF,Virginia Tech,-2.0,-2.0,-110.0,Caesars,2.74,-4.74,0.69,yes,2026-12-18T15:21:26+00:00,,,,,,,,open,
 2026-12-19|401921677|spread|away,2026-12-19,401921677,spread,BYU -2.5,away,21,252,San Diego State,BYU,-2.5,-2.5,-110.0,Caesars,3.66,-6.16,1.03,yes,2026-12-18T15:21:26+00:00,,,,,,,,open,
+2026-12-19|401921675|spread|away,2026-12-19,401921675,spread,Gonzaga +2.5,away,127,2250,Michigan State,Gonzaga,2.5,2.5,-110.0,Fanatics,3.01,-0.51,0.69,yes,2026-12-18T15:36:23+00:00,,,,,,,,open,
+2026-12-19|401920572|spread|home,2026-12-19,401920572,spread,Creighton -3.5,home,156,222,Creighton,Villanova,-3.5,-3.5,-110.0,Caesars,3.33,6.83,0.69,yes,2026-12-18T15:36:23+00:00,,,,,,,,open,
+2026-12-19|401920573|spread|home|bandB,2026-12-19,401920573,spread,Marquette -7.5,home,269,2752,Marquette,Xavier,-7.5,-7.5,-110.0,Caesars,2.02,9.52,0.5,yes,2026-12-18T15:36:46+00:00,,,,,,,,open,bandB
+2026-12-19|401909756|spread|home|bandB,2026-12-19,401909756,spread,Washington +8.5,home,264,239,Washington,Baylor,8.5,8.5,-110.0,Caesars,2.24,-6.26,0.5,yes,2026-12-18T15:36:46+00:00,,,,,,,,open,bandB
