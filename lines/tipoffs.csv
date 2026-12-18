@@ -1331,3 +1331,4 @@ game_id,actual_tip,quality,reason,source,fetched_at
 401928791,,missing,no play-by-play,"espn play-by-play, earliest period-1 play at 20:00",2026-12-18T18:46:08+00:00
 401917571,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-18T18:56:30+00:00
 401920313,,ambiguous,game length on the wall clock outside 60-300 min,"espn play-by-play, earliest period-1 play at 20:00",2026-12-18T18:56:30+00:00
+401911235,2026-12-18T19:05:27+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-18T19:06:06+00:00

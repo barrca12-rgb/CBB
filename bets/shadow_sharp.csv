@@ -1511,3 +1511,5 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-19|401917957|spread|home,2026-12-19,spread,Austin Peay -4.5,-4.5,-110.0,2.68,0.69,,,False,,,False,,,,,,
 2026-12-19|401911955|spread|home,2026-12-19,spread,Louisiana +5.5,5.5,-110.0,2.71,0.69,,,False,,,False,,,,,,
 2026-12-19|401917909|spread|home,2026-12-19,spread,West Georgia -3.5,-3.5,-110.0,3.9,1.03,,,False,,,False,,,,,,
+2026-12-19|401911953|spread|home,2026-12-19,spread,Arkansas State -12.5,-12.5,-110.0,3.26,0.69,,,False,,,False,,,,,,
+2026-12-19|401911826|spread|home,2026-12-19,spread,East Tennessee State -6,-6.0,-110.0,4.43,1.03,,,False,,,False,,,,,,
