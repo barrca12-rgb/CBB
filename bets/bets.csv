@@ -1877,3 +1877,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-19|401911955|spread|home,2026-12-19,401911955,spread,Louisiana +5.5,home,309,276,Louisiana,Marshall,5.5,5.5,-110.0,Caesars,2.71,-2.79,0.69,yes,2026-12-18T18:22:24+00:00,,,,,,,,open,
 2026-12-19|401911954|spread|home|bandB,2026-12-19,401911954,spread,Southern Miss +5,home,2572,256,Southern Miss,James Madison,5.0,5.0,-110.0,Caesars,2.25,-2.75,0.5,yes,2026-12-18T18:22:42+00:00,,,,,,,,open,bandB
 2026-12-19|401922237|spread|home|bandB,2026-12-19,401922237,spread,North Alabama +7,home,2453,2511,North Alabama,Queens University,7.0,7.0,-110.0,Caesars,2.2,-4.8,0.5,yes,2026-12-18T18:22:42+00:00,,,,,,,,open,bandB
+2026-12-19|401917909|spread|home,2026-12-19,401917909,spread,West Georgia -3.5,home,2698,2697,West Georgia,West Florida,-3.5,-3.5,-110.0,Caesars,3.9,7.4,1.03,yes,2026-12-18T18:37:28+00:00,,,,,,,,open,
+2026-12-19|401911825|spread|away|bandB,2026-12-19,401911825,spread,Tennessee Tech -9.5,away,2643,2635,The Citadel,Tennessee Tech,-9.5,-9.5,-110.0,Caesars,2.24,-11.74,0.5,yes,2026-12-18T18:37:58+00:00,,,,,,,,open,bandB
