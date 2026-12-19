@@ -1514,7 +1514,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-19|401911953|spread|home,2026-12-19,spread,Arkansas State -12.5,-12.5,-110.0,3.26,0.69,,,False,,,False,,,,,,
 2026-12-19|401911826|spread|home,2026-12-19,spread,East Tennessee State -6,-6.0,-110.0,4.43,1.03,,,False,,,False,,,,,,
 2026-12-19|401911058|spread|home,2026-12-19,spread,Miami (OH) -11.5,-11.5,-110.0,2.94,0.69,W,0.627,False,,,False,,,,,,
-2026-12-19|401917174|spread|away,2026-12-19,spread,Lafayette +18.5,18.5,-110.0,3.45,0.69,,,False,,,False,,,,,,
+2026-12-19|401917174|spread|away,2026-12-19,spread,Lafayette +18.5,18.5,-110.0,3.45,0.69,L,-0.69,False,,,False,,,,,,
 2026-12-19|401923320|spread|away,2026-12-19,spread,UAlbany +12,12.0,-110.0,2.82,0.69,,,False,,,False,,,,,,
 2026-12-19|401920200|spread|home,2026-12-19,spread,Saint Joseph's -19.5,-19.5,-110.0,4.83,1.38,L,-1.38,False,,,False,,,,,,
 2026-12-19|401919053|spread|home,2026-12-19,spread,TCU -34.5,-34.5,-110.0,2.96,0.69,,,False,,,False,,,,,,
