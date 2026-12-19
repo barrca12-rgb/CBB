@@ -1509,13 +1509,13 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-19|401925092|spread|away,2026-12-19,spread,Stephen F. Austin +2.5,2.5,-110.0,3.48,0.69,,,False,,,False,,,,,,
 2026-12-19|401911056|spread|home,2026-12-19,spread,Akron -8.5,-8.5,-110.0,2.53,0.69,W,0.627,False,,,False,,,,,,
 2026-12-19|401917957|spread|home,2026-12-19,spread,Austin Peay -4.5,-4.5,-110.0,2.68,0.69,L,-0.69,False,,,False,,,,,,
-2026-12-19|401911955|spread|home,2026-12-19,spread,Louisiana +5.5,5.5,-110.0,2.71,0.69,,,False,,,False,,,,,,
+2026-12-19|401911955|spread|home,2026-12-19,spread,Louisiana +5.5,5.5,-110.0,2.71,0.69,W,0.627,False,,,False,,,,,,
 2026-12-19|401917909|spread|home,2026-12-19,spread,West Georgia -3.5,-3.5,-110.0,3.9,1.03,W,0.936,False,,,False,,,,,,
 2026-12-19|401911953|spread|home,2026-12-19,spread,Arkansas State -12.5,-12.5,-110.0,3.26,0.69,W,0.627,False,,,False,,,,,,
-2026-12-19|401911826|spread|home,2026-12-19,spread,East Tennessee State -6,-6.0,-110.0,4.43,1.03,,,False,,,False,,,,,,
+2026-12-19|401911826|spread|home,2026-12-19,spread,East Tennessee State -6,-6.0,-110.0,4.43,1.03,P,0.0,False,,,False,,,,,,
 2026-12-19|401911058|spread|home,2026-12-19,spread,Miami (OH) -11.5,-11.5,-110.0,2.94,0.69,W,0.627,False,,,False,,,,,,
 2026-12-19|401917174|spread|away,2026-12-19,spread,Lafayette +18.5,18.5,-110.0,3.45,0.69,L,-0.69,False,,,False,,,,,,
-2026-12-19|401923320|spread|away,2026-12-19,spread,UAlbany +12,12.0,-110.0,2.82,0.69,,,False,,,False,,,,,,
+2026-12-19|401923320|spread|away,2026-12-19,spread,UAlbany +12,12.0,-110.0,2.82,0.69,W,0.627,False,,,False,,,,,,
 2026-12-19|401920200|spread|home,2026-12-19,spread,Saint Joseph's -19.5,-19.5,-110.0,4.83,1.38,L,-1.38,False,,,False,,,,,,
 2026-12-19|401919053|spread|home,2026-12-19,spread,TCU -34.5,-34.5,-110.0,2.96,0.69,,,False,,,False,,,,,,
 2026-12-18|401909780|total|over,2026-12-18,total,Over 132.5,132.5,-109.0,3.01,0.71,L,-0.71,True,1.0,2.01,True,132.5,0.0,133.5,1.0,133.0,0.5
@@ -1540,7 +1540,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-19|401917957|total|under,2026-12-19,total,Under 144.5,144.5,-105.0,3.62,0.72,W,0.686,True,0.0,3.62,True,144.5,0.0,,,145.0,-0.5
 2026-12-19|401911829|spread|home,2026-12-19,spread,Samford -3.5,-3.5,-118.0,2.95,0.65,,,True,3.0,-0.05,False,-6.5,3.0,,,-4.5,1.0
 2026-12-19|401925017|total|under,2026-12-19,total,Under 159.5,159.5,-110.0,3.57,0.72,,,True,0.5,3.07,True,,,,,159.0,0.5
-2026-12-19|401924958|total|over,2026-12-19,total,Over 151.5,151.5,-110.0,5.09,1.44,,,True,0.0,5.09,True,,,,,151.5,0.0
+2026-12-19|401924958|total|over,2026-12-19,total,Over 151.5,151.5,-110.0,5.09,1.44,W,1.309,True,0.0,5.09,True,,,,,151.5,0.0
 2026-12-19|401924995|total|over,2026-12-19,total,Over 138,138.0,-110.0,3.54,0.72,,,True,0.0,3.54,True,137.5,-0.5,,,138.0,0.0
 2026-12-19|401920714|spread|home,2026-12-19,spread,Lipscomb -5,-5.0,-110.0,3.06,0.65,,,True,0.0,3.06,True,,,,,-5.0,0.0
 2026-12-19|401920714|total|over,2026-12-19,total,Over 155.5,155.5,-110.0,3.47,0.72,,,True,0.0,3.47,True,,,,,155.5,0.0
@@ -1556,3 +1556,9 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-20|401913533|spread|home,2026-12-20,spread,Missouri +21,21.0,-110.0,3.91,1.02,,,True,0.0,3.91,True,,,,,21.0,0.0
 2026-12-20|401912237|spread|away,2026-12-20,spread,Army +26.5,26.5,-110.0,3.23,0.77,,,False,,,False,,,,,,
 2026-12-20|401923266|spread|home,2026-12-20,spread,Florida Atlantic +5.5,5.5,-109.0,2.51,0.77,,,False,,,False,,,,,,
+2026-12-20|401920779|spread|home,2026-12-20,spread,Colgate +4.5,4.5,-115.0,3.77,1.19,,,True,0.5,3.27,True,,,,,4.0,0.5
+2026-12-20|401909560|spread|away,2026-12-20,spread,New Haven +25.5,25.5,-110.0,2.95,0.79,,,True,0.0,2.95,True,,,,,-25.5,0.0
+2026-12-20|401909560|total|over,2026-12-20,total,Over 125.5,125.5,-108.0,3.55,0.7,,,True,-0.5,4.05,True,,,,,125.0,-0.5
+2026-12-20|401920699|total|over,2026-12-20,total,Over 132.5,132.5,-112.0,4.94,1.05,,,True,0.0,4.94,True,,,,,132.5,0.0
+2026-12-20|401916311|spread|away,2026-12-20,spread,Alcorn State +37.5,37.5,-112.0,3.04,0.79,,,True,0.0,3.04,True,,,,,-37.5,0.0
+2026-12-20|401925884|spread|home,2026-12-20,spread,Montana State -9.5,-9.5,-105.0,2.97,0.79,,,True,0.0,2.97,True,,,,,-9.5,0.0
