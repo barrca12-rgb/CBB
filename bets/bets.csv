@@ -1924,3 +1924,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-19|401929203|spread|home,2026-12-19,401929203,spread,Texas State -18.5,home,326,2640,Texas State,Texas Southern,-18.5,-18.5,100.0,BetRivers,4.38,22.88,0.93,yes,2026-12-19T04:51:15+00:00,,,,,,,,open,
 2026-12-19|401922052|total|under,2026-12-19,401922052,total,Under 162.5,under,2344,2415,Longwood,Morgan State,162.5,162.5,-107.0,BetRivers,3.19,159.31,0.7,yes,2026-12-19T06:12:25+00:00,,,,,,,,open,
 2026-12-19|401911193|spread|away|bandB,2026-12-19,401911193,spread,Dayton +1.5,away,2335,2168,Liberty,Dayton,1.5,1.5,-120.0,theScore Bet,2.24,-0.74,0.5,yes,2026-12-19T15:36:58+00:00,,,,,,,,open,bandB
+2026-12-19|401911059|total|over,2026-12-19,401911059,total,Over 142.5,over,113,284,Massachusetts,Stonehill,142.5,142.5,-108.0,DraftKings,4.53,147.03,1.05,yes,2026-12-19T17:05:00+00:00,,,,,,,,open,
