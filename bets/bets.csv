@@ -1906,3 +1906,6 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-19|401917580|total|under,2026-12-19,401917580,total,Under 149.5,under,2501,2751,Portland,Wyoming,149.5,149.5,-108.0,DraftKings,3.49,146.01,0.71,yes,2026-12-18T22:22:17+00:00,,,,,,,,open,
 2026-12-19|401911956|total|over,2026-12-19,401911956,total,Over 127.5,over,6,295,South Alabama,Old Dominion,127.5,127.5,-110.0,FanDuel,3.45,130.95,0.71,yes,2026-12-18T22:32:53+00:00,,,,,,,,open,
 2026-12-19|401919741|total|over,2026-12-19,401919741,total,Over 138.5,over,233,2130,South Dakota,Chicago State,138.5,138.5,-110.0,BetMGM,4.31,142.81,1.06,yes,2026-12-18T23:40:06+00:00,,,,,,,,open,
+2026-12-19|401922215|spread|home,2026-12-19,401922215,spread,Florida Gulf Coast -1.5,home,526,2627,Florida Gulf Coast,Tarleton State,-1.5,-1.5,-110.0,Caesars,2.82,4.32,0.67,yes,2026-12-19T00:21:35+00:00,,,,,,,,open,
+2026-12-19|401922058|total|over,2026-12-19,401922058,total,Over 144.5,over,350,2515,UNC Wilmington,Radford,144.5,144.5,-110.0,BetMGM,3.17,147.67,0.72,yes,2026-12-19T00:21:35+00:00,,,,,,,,open,
+2026-12-19|401917973|spread|home,2026-12-19,401917973,spread,Stetson +3.5,home,56,2000,Stetson,Abilene Christian,3.5,3.5,-110.0,Caesars,2.66,-0.84,0.67,yes,2026-12-19T00:21:35+00:00,,,,,,,,open,
