@@ -7237,3 +7237,7 @@ barttorvik,c795f56528c9977811eca20ab24ee485e9cddce4bc0714472a61e7c67cafd8ad,Bart
 kenpom_ratings,eed03b214f81b7b3bc666b84d778bf8078966a4450f851bb2ec9b953fda34117,KenPom ratings y=2027,"Saturday, December 19",2026-12-19T22:46:52+00:00,50549107352
 barttorvik,a7a85a2781d0810a849e79d1bb1893ffd37d8a0a5fd6e77c9ccbcde44a3983ec,Barttorvik live ratings file 2027,live,2026-12-19T22:54:46+00:00,50550073325
 kenpom_ratings,0f75cf6ded35e31406b0e507e2f198de8698904ff93f3e4dfe1479a14307f7e8,KenPom ratings y=2027,"Saturday, December 19",2026-12-19T22:56:42+00:00,50550073325
+injuries,220bbdcf91b62aaf80667b742db2eb9053e5f3c932edcc36af53bfab3bef6243,ESPN injury report via injuries.adjustment,,2026-12-19T23:06:49+00:00,50551028099
+referees,426645bd12482c258dbc33c5b8db1343fbf2ba56ad5b96d9cc598fcaa58177ad,ESPN officials via context.live_referees,,2026-12-19T23:06:49+00:00,50551028099
+barttorvik,ddbdebda524c4feb3dd771d2b60bd1d1d5be1f66cafab788fea8c82a8f8eeb4f,Barttorvik live ratings file 2027,live,2026-12-19T23:06:49+00:00,50551028099
+kenpom_ratings,ed9e0fd78b5973e2fbdd02edb3d7d5366fff9a46184d6c7bd68ca7996b283bcf,KenPom ratings y=2027,"Saturday, December 19",2026-12-19T23:08:29+00:00,50551028099
