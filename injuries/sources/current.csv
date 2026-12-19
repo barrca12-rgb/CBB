@@ -1,9 +1,9 @@
 source,team,team_id,player,player_key,athlete_id,status,status_raw,comment,source_date,pulled_at
-rotowire,La Salle,2325.0,Jerome Brewer,jeromebrewer,5108930.0,questionable,Game Time Decision,Lower Leg,,2026-12-19T02:30:47+00:00
-rotowire,Kansas State,2306.0,Dez Lindsay,dezlindsay,5239600.0,questionable,Game Time Decision,Undisclosed,,2026-12-19T02:30:47+00:00
-rotowire,Pacific,279.0,Ivan Matlekovic,ivanmatlekovic,5241596.0,questionable,Game Time Decision,Hand,,2026-12-19T02:30:47+00:00
-rotowire,Stanford,24.0,Austin Maurer,austinmaurer,5241338.0,questionable,Game Time Decision,Undisclosed,,2026-12-19T02:30:47+00:00
-rotowire,New Mexico,167.0,Hudson Mayes,hudsonmayes,5313048.0,questionable,Game Time Decision,Knee,,2026-12-19T02:30:47+00:00
+rotowire,La Salle,2325.0,Jerome Brewer,jeromebrewer,5108930.0,questionable,Game Time Decision,Lower Leg,,2026-12-19T02:40:40+00:00
+rotowire,Kansas State,2306.0,Dez Lindsay,dezlindsay,5239600.0,questionable,Game Time Decision,Undisclosed,,2026-12-19T02:40:40+00:00
+rotowire,Pacific,279.0,Ivan Matlekovic,ivanmatlekovic,5241596.0,questionable,Game Time Decision,Hand,,2026-12-19T02:40:40+00:00
+rotowire,Stanford,24.0,Austin Maurer,austinmaurer,5241338.0,questionable,Game Time Decision,Undisclosed,,2026-12-19T02:40:40+00:00
+rotowire,Seton Hall,2550.0,Theo Airhienbuwa,theoairhienbuwa,5459479.0,questionable,Game Time Decision,Back,,2026-12-19T02:40:40+00:00
 covers,Alabama Crimson Tide,333.0,J. Davis-Fleming,jdavisfleming,,questionable,"Questionable - Undisclosed ( Mon, Dec 7)",,,2026-12-19T02:30:47+00:00
 covers,Alabama Crimson Tide,333.0,T. Bouie,tbouie,,out,"Out - Lower Leg ( Mon, Dec 7)",,,2026-12-19T02:30:47+00:00
 covers,Alabama Crimson Tide,333.0,K. Bristow,kbristow,,questionable,"Questionable - Undisclosed ( Tue, Dec 1)",,,2026-12-19T02:30:47+00:00
@@ -186,11 +186,6 @@ covers,Wisconsin Badgers,275.0,J. Ball,jball,,out,"Out - Knee ( Sun, Nov 29)",,,
 covers,Wisconsin Badgers,275.0,J. Janicki,jjanicki,,out,"Out - Foot ( Thu, Nov 19)",,,2026-12-19T02:30:47+00:00
 covers,Wisconsin Badgers,275.0,L. Fenderson,lfenderson,,out,"Out - Undisclosed ( Fri, Oct 9)",,,2026-12-19T02:30:47+00:00
 covers,Wisconsin Badgers,275.0,J. Manchester,jmanchester,,out,"Out - Shoulder ( Mon, Oct 5)",,,2026-12-19T02:30:47+00:00
-rotowire,La Salle,2325.0,Jerome Brewer,jeromebrewer,5108930.0,questionable,Game Time Decision,Lower Leg,,2026-12-19T02:26:17+00:00
-rotowire,Kansas State,2306.0,Dez Lindsay,dezlindsay,5239600.0,questionable,Game Time Decision,Undisclosed,,2026-12-19T02:26:17+00:00
-rotowire,Pacific,279.0,Ivan Matlekovic,ivanmatlekovic,5241596.0,questionable,Game Time Decision,Hand,,2026-12-19T02:26:17+00:00
-rotowire,Stanford,24.0,Austin Maurer,austinmaurer,5241338.0,questionable,Game Time Decision,Undisclosed,,2026-12-19T02:26:17+00:00
-rotowire,New Mexico,167.0,Hudson Mayes,hudsonmayes,5313048.0,questionable,Game Time Decision,Knee,,2026-12-19T02:26:17+00:00
 covers,Alabama Crimson Tide,333.0,J. Davis-Fleming,jdavisfleming,,questionable,"Questionable - Undisclosed ( Mon, Dec 7)",,,2026-12-19T02:26:17+00:00
 covers,Alabama Crimson Tide,333.0,T. Bouie,tbouie,,out,"Out - Lower Leg ( Mon, Dec 7)",,,2026-12-19T02:26:17+00:00
 covers,Alabama Crimson Tide,333.0,K. Bristow,kbristow,,questionable,"Questionable - Undisclosed ( Tue, Dec 1)",,,2026-12-19T02:26:17+00:00
