@@ -1510,7 +1510,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-19|401911056|spread|home,2026-12-19,spread,Akron -8.5,-8.5,-110.0,2.53,0.69,,,False,,,False,,,,,,
 2026-12-19|401917957|spread|home,2026-12-19,spread,Austin Peay -4.5,-4.5,-110.0,2.68,0.69,,,False,,,False,,,,,,
 2026-12-19|401911955|spread|home,2026-12-19,spread,Louisiana +5.5,5.5,-110.0,2.71,0.69,,,False,,,False,,,,,,
-2026-12-19|401917909|spread|home,2026-12-19,spread,West Georgia -3.5,-3.5,-110.0,3.9,1.03,,,False,,,False,,,,,,
+2026-12-19|401917909|spread|home,2026-12-19,spread,West Georgia -3.5,-3.5,-110.0,3.9,1.03,W,0.936,False,,,False,,,,,,
 2026-12-19|401911953|spread|home,2026-12-19,spread,Arkansas State -12.5,-12.5,-110.0,3.26,0.69,,,False,,,False,,,,,,
 2026-12-19|401911826|spread|home,2026-12-19,spread,East Tennessee State -6,-6.0,-110.0,4.43,1.03,,,False,,,False,,,,,,
 2026-12-19|401911058|spread|home,2026-12-19,spread,Miami (OH) -11.5,-11.5,-110.0,2.94,0.69,W,0.627,False,,,False,,,,,,
@@ -1534,7 +1534,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-19|401917580|total|under,2026-12-19,total,Under 149.5,149.5,-108.0,3.49,0.71,,,True,0.0,3.49,True,,,,,149.5,0.0
 2026-12-19|401911956|total|over,2026-12-19,total,Over 127.5,127.5,-110.0,3.45,0.71,,,True,0.0,3.45,True,,,,,127.5,0.0
 2026-12-19|401919741|total|over,2026-12-19,total,Over 138.5,138.5,-110.0,4.31,1.06,L,-1.06,True,0.0,4.31,True,,,,,138.5,0.0
-2026-12-19|401922215|spread|home,2026-12-19,spread,Florida Gulf Coast -1.5,-1.5,-110.0,2.82,0.67,,,True,1.0,1.82,False,-2.5,1.0,,,-1.5,0.0
+2026-12-19|401922215|spread|home,2026-12-19,spread,Florida Gulf Coast -1.5,-1.5,-110.0,2.82,0.67,W,0.609,True,1.0,1.82,False,-2.5,1.0,,,-1.5,0.0
 2026-12-19|401922058|total|over,2026-12-19,total,Over 144.5,144.5,-110.0,3.17,0.72,,,True,3.0,0.17,False,147.5,3.0,,,145.0,0.5
 2026-12-19|401917973|spread|home,2026-12-19,spread,Stetson +3.5,3.5,-110.0,2.66,0.67,,,True,0.0,2.66,True,,,,,3.5,0.0
 2026-12-19|401917957|total|under,2026-12-19,total,Under 144.5,144.5,-105.0,3.62,0.72,,,True,0.0,3.62,True,144.5,0.0,,,145.0,-0.5
