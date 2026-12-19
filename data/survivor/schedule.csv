@@ -2468,46 +2468,46 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401917577,2026-12-19T03:00Z,2608,314,Saint Mary's,Iona,False,post,True,2608.0,False,2026-12-18
 401911477,2026-12-19T03:00Z,24,23,Stanford,San José State,False,post,True,24.0,False,2026-12-18
 401917578,2026-12-19T04:00Z,279,2582,Pacific,Southern,False,post,True,279.0,False,2026-12-18
-401909793,2026-12-19T17:00Z,194,2305,Ohio State,Kansas,True,pre,False,,False,2026-12-19
-401920571,2026-12-19T17:00Z,46,2550,Georgetown,Seton Hall,False,pre,False,,False,2026-12-19
-401919741,2026-12-19T17:00Z,233,2130,South Dakota,Chicago State,False,pre,False,,False,2026-12-19
-401911268,2026-12-19T17:00Z,179,2385,St. Bonaventure,Mercyhurst,False,pre,False,,False,2026-12-19
-401909540,2026-12-19T17:00Z,2507,183,Providence,Syracuse,True,pre,False,,False,2026-12-19
-401927344,2026-12-19T18:00Z,2169,144,Delaware State,Franklin Pierce,False,pre,False,,False,2026-12-19
-401922516,2026-12-19T18:00Z,282,93,Indiana State,Murray State,False,pre,False,,False,2026-12-19
-401921189,2026-12-19T18:00Z,219,2405,Pennsylvania,Monmouth,False,pre,False,,False,2026-12-19
-401920068,2026-12-19T18:00Z,111,227,Northeastern,Rhode Island,False,pre,False,,False,2026-12-19
-401916301,2026-12-19T18:00Z,120,2579,Maryland,South Carolina,True,pre,False,,False,2026-12-19
-401911825,2026-12-19T18:00Z,2643,2635,The Citadel,Tennessee Tech,False,pre,False,,False,2026-12-19
-401911059,2026-12-19T18:00Z,113,284,Massachusetts,Stonehill,False,pre,False,,False,2026-12-19
-401911058,2026-12-19T18:00Z,193,2050,Miami (OH),Ball State,False,pre,False,,False,2026-12-19
-401918954,2026-12-19T18:30Z,97,2199,Louisville,Eastern Michigan,False,pre,False,,False,2026-12-19
-401928820,2026-12-19T19:00Z,2870,131630,Purdue Fort Wayne,Kuyper,False,pre,False,,False,2026-12-19
-401925861,2026-12-19T19:00Z,218,2750,Temple,Wright State,False,pre,False,,False,2026-12-19
-401925843,2026-12-19T19:00Z,2261,2379,Hampton,Maryland Eastern Shore,False,pre,False,,False,2026-12-19
-401922215,2026-12-19T19:00Z,526,2627,Florida Gulf Coast,Tarleton State,False,pre,False,,False,2026-12-19
-401922058,2026-12-19T19:00Z,350,2515,UNC Wilmington,Radford,False,pre,False,,False,2026-12-19
-401921247,2026-12-19T19:00Z,2426,2506,Navy,Presbyterian,False,pre,False,,False,2026-12-19
-401920200,2026-12-19T19:00Z,2603,2154,Saint Joseph's,Coppin State,False,pre,False,,False,2026-12-19
-401918999,2026-12-19T19:00Z,58,338,South Florida,Kennesaw State,False,pre,False,,False,2026-12-19
-401917973,2026-12-19T19:00Z,56,2000,Stetson,Abilene Christian,False,pre,False,,False,2026-12-19
-401917909,2026-12-19T19:00Z,2698,2697,West Georgia,West Florida,False,pre,False,,False,2026-12-19
-401911828,2026-12-19T19:00Z,236,2382,Chattanooga,Mercer,False,pre,False,,False,2026-12-19
-401911057,2026-12-19T19:00Z,195,2084,Ohio,Buffalo,False,pre,False,,False,2026-12-19
-401911056,2026-12-19T19:00Z,2006,189,Akron,Bowling Green,False,pre,False,,False,2026-12-19
-401929203,2026-12-19T19:30Z,326,2640,Texas State,Texas Southern,False,pre,False,,False,2026-12-19
-401917174,2026-12-19T19:30Z,213,322,Penn State,Lafayette,False,pre,False,,False,2026-12-19
-401912714,2026-12-19T19:30Z,96,153,Kentucky,North Carolina,True,pre,False,,False,2026-12-19
-401926738,2026-12-19T20:00Z,2630,3134,UT Martin,Champion Christian,False,pre,False,,False,2026-12-19
-401922052,2026-12-19T20:00Z,2344,2415,Longwood,Morgan State,False,pre,False,,False,2026-12-19
-401921102,2026-12-19T20:00Z,2172,242,Denver,Rice,False,pre,False,,False,2026-12-19
-401921015,2026-12-19T20:00Z,140,2815,Kansas City,Lindenwood,False,pre,False,,False,2026-12-19
-401920919,2026-12-19T20:00Z,2459,2197,Northern Illinois,Eastern Illinois,False,pre,False,,False,2026-12-19
-401920207,2026-12-19T20:00Z,344,2670,Mississippi State,VCU,True,pre,False,,False,2026-12-19
-401917957,2026-12-19T20:00Z,2046,91,Austin Peay,Bellarmine,False,pre,False,,False,2026-12-19
-401911954,2026-12-19T20:00Z,2572,256,Southern Miss,James Madison,False,pre,False,,False,2026-12-19
-401911953,2026-12-19T20:00Z,2032,290,Arkansas State,Georgia Southern,False,pre,False,,False,2026-12-19
-401902286,2026-12-19T20:00Z,59,2086,Georgia Tech,Butler,True,pre,False,,False,2026-12-19
+401909793,2026-12-19T17:00Z,194,2305,Ohio State,Kansas,True,post,True,2305.0,False,2026-12-19
+401920571,2026-12-19T17:00Z,46,2550,Georgetown,Seton Hall,False,post,True,2550.0,False,2026-12-19
+401919741,2026-12-19T17:00Z,233,2130,South Dakota,Chicago State,False,post,True,233.0,False,2026-12-19
+401911268,2026-12-19T17:00Z,179,2385,St. Bonaventure,Mercyhurst,False,post,True,2385.0,False,2026-12-19
+401909540,2026-12-19T17:00Z,183,2507,Syracuse,Providence,True,post,True,183.0,False,2026-12-19
+401922516,2026-12-19T18:00Z,282,93,Indiana State,Murray State,False,post,True,93.0,False,2026-12-19
+401920068,2026-12-19T18:00Z,111,227,Northeastern,Rhode Island,False,post,True,227.0,False,2026-12-19
+401927344,2026-12-19T18:00Z,2169,144,Delaware State,Franklin Pierce,False,post,True,2169.0,False,2026-12-19
+401921189,2026-12-19T18:00Z,219,2405,Pennsylvania,Monmouth,False,post,True,219.0,False,2026-12-19
+401916301,2026-12-19T18:00Z,120,2579,Maryland,South Carolina,True,post,True,2579.0,False,2026-12-19
+401911825,2026-12-19T18:00Z,2643,2635,The Citadel,Tennessee Tech,False,post,True,2635.0,False,2026-12-19
+401911059,2026-12-19T18:00Z,113,284,Massachusetts,Stonehill,False,post,True,113.0,False,2026-12-19
+401911058,2026-12-19T18:00Z,193,2050,Miami (OH),Ball State,False,post,True,193.0,False,2026-12-19
+401918954,2026-12-19T18:30Z,97,2199,Louisville,Eastern Michigan,False,in,False,,False,2026-12-19
+401928820,2026-12-19T19:00Z,2870,131630,Purdue Fort Wayne,Kuyper,False,in,False,,False,2026-12-19
+401925861,2026-12-19T19:00Z,218,2750,Temple,Wright State,False,in,False,,False,2026-12-19
+401925843,2026-12-19T19:00Z,2261,2379,Hampton,Maryland Eastern Shore,False,in,False,,False,2026-12-19
+401922215,2026-12-19T19:00Z,526,2627,Florida Gulf Coast,Tarleton State,False,in,False,,False,2026-12-19
+401922058,2026-12-19T19:00Z,350,2515,UNC Wilmington,Radford,False,in,False,,False,2026-12-19
+401921247,2026-12-19T19:00Z,2426,2506,Navy,Presbyterian,False,in,False,,False,2026-12-19
+401920200,2026-12-19T19:00Z,2603,2154,Saint Joseph's,Coppin State,False,in,False,,False,2026-12-19
+401918999,2026-12-19T19:00Z,58,338,South Florida,Kennesaw State,False,in,False,,False,2026-12-19
+401917973,2026-12-19T19:00Z,56,2000,Stetson,Abilene Christian,False,in,False,,False,2026-12-19
+401917909,2026-12-19T19:00Z,2698,2697,West Georgia,West Florida,False,in,False,,False,2026-12-19
+401911828,2026-12-19T19:00Z,236,2382,Chattanooga,Mercer,False,in,False,,False,2026-12-19
+401911057,2026-12-19T19:00Z,195,2084,Ohio,Buffalo,False,in,False,,False,2026-12-19
+401911056,2026-12-19T19:00Z,2006,189,Akron,Bowling Green,False,in,False,,False,2026-12-19
+401929203,2026-12-19T19:30Z,326,2640,Texas State,Texas Southern,False,in,False,,False,2026-12-19
+401917174,2026-12-19T19:30Z,213,322,Penn State,Lafayette,False,in,False,,False,2026-12-19
+401912714,2026-12-19T19:45Z,153,96,North Carolina,Kentucky,True,in,False,,False,2026-12-19
+401926738,2026-12-19T20:00Z,2630,3134,UT Martin,Champion Christian,False,in,False,,False,2026-12-19
+401922052,2026-12-19T20:00Z,2344,2415,Longwood,Morgan State,False,in,False,,False,2026-12-19
+401921102,2026-12-19T20:00Z,2172,242,Denver,Rice,False,in,False,,False,2026-12-19
+401920919,2026-12-19T20:00Z,2459,2197,Northern Illinois,Eastern Illinois,False,in,False,,False,2026-12-19
+401920207,2026-12-19T20:00Z,344,2670,Mississippi State,VCU,True,in,False,,False,2026-12-19
+401917957,2026-12-19T20:00Z,2046,91,Austin Peay,Bellarmine,False,in,False,,False,2026-12-19
+401911954,2026-12-19T20:00Z,2572,256,Southern Miss,James Madison,False,in,False,,False,2026-12-19
+401911953,2026-12-19T20:00Z,2032,290,Arkansas State,Georgia Southern,False,in,False,,False,2026-12-19
+401902286,2026-12-19T20:00Z,2086,59,Butler,Georgia Tech,True,in,False,,False,2026-12-19
+401921015,2026-12-19T20:00Z,140,2815,Kansas City,Lindenwood,False,in,False,,False,2026-12-19
 401920768,2026-12-19T20:30Z,2634,2010,Tennessee State,Alabama A&M,False,pre,False,,False,2026-12-19
 401920081,2026-12-19T20:30Z,2244,119,George Mason,Towson,True,pre,False,,False,2026-12-19
 401918975,2026-12-19T20:30Z,2439,2567,UNLV,SMU,True,pre,False,,False,2026-12-19
