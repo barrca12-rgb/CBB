@@ -1912,3 +1912,9 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-19|401925843|spread|away|bandB,2026-12-19,401925843,spread,Maryland Eastern Shore +14.5,away,2261,2379,Hampton,Maryland Eastern Shore,14.5,14.5,-110.0,BetMGM,2.21,12.29,0.5,yes,2026-12-19T00:32:59+00:00,,,,,,,,open,bandB
 2026-12-19|401917957|total|under,2026-12-19,401917957,total,Under 144.5,under,2046,91,Austin Peay,Bellarmine,144.5,144.5,-105.0,BetMGM,3.62,140.88,0.72,yes,2026-12-19T01:00:28+00:00,,,,,,,,open,
 2026-12-19|401911829|spread|home,2026-12-19,401911829,spread,Samford -3.5,home,2535,2747,Samford,Wofford,-3.5,-3.5,-118.0,BetRivers,2.95,6.45,0.65,yes,2026-12-19T01:00:28+00:00,,,,,,,,open,
+2026-12-19|401925017|total|under,2026-12-19,401925017,total,Under 159.5,under,357,2320,Texas A&M-Corpus Christi,Lamar,159.5,159.5,-110.0,BetMGM,3.57,155.93,0.72,yes,2026-12-19T01:12:30+00:00,,,,,,,,open,
+2026-12-19|401924958|total|over,2026-12-19,401924958,total,Over 151.5,over,2277,2443,Houston Christian,LSU New Orleans,151.5,151.5,-110.0,BetMGM,5.09,156.59,1.44,yes,2026-12-19T01:12:30+00:00,,,,,,,,open,
+2026-12-19|401924995|total|over,2026-12-19,401924995,total,Over 138,over,2916,2447,Incarnate Word,Nicholls,138.0,138.0,-110.0,Fanatics,3.54,141.54,0.72,yes,2026-12-19T01:12:30+00:00,,,,,,,,open,
+2026-12-19|401920714|spread|home,2026-12-19,401920714,spread,Lipscomb -5,home,288,2546,Lipscomb,Southeast Missouri State,-5.0,-5.0,-110.0,Fanatics,3.06,8.06,0.65,yes,2026-12-19T01:12:30+00:00,,,,,,,,open,
+2026-12-19|401920714|total|over,2026-12-19,401920714,total,Over 155.5,over,288,2546,Lipscomb,Southeast Missouri State,155.5,155.5,-110.0,Fanatics,3.47,158.97,0.72,yes,2026-12-19T01:12:30+00:00,,,,,,,,open,
+2026-12-19|401911215|spread|home|bandB,2026-12-19,401911215,spread,George Washington -5.5,home,45,2539,George Washington,San Francisco,-5.5,-5.5,-120.0,BetRivers,2.47,7.97,0.5,yes,2026-12-19T01:12:51+00:00,,,,,,,,open,bandB
