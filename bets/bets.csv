@@ -1910,3 +1910,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-19|401922058|total|over,2026-12-19,401922058,total,Over 144.5,over,350,2515,UNC Wilmington,Radford,144.5,144.5,-110.0,BetMGM,3.17,147.67,0.72,yes,2026-12-19T00:21:35+00:00,,,,,,,,open,
 2026-12-19|401917973|spread|home,2026-12-19,401917973,spread,Stetson +3.5,home,56,2000,Stetson,Abilene Christian,3.5,3.5,-110.0,Caesars,2.66,-0.84,0.67,yes,2026-12-19T00:21:35+00:00,,,,,,,,open,
 2026-12-19|401925843|spread|away|bandB,2026-12-19,401925843,spread,Maryland Eastern Shore +14.5,away,2261,2379,Hampton,Maryland Eastern Shore,14.5,14.5,-110.0,BetMGM,2.21,12.29,0.5,yes,2026-12-19T00:32:59+00:00,,,,,,,,open,bandB
+2026-12-19|401917957|total|under,2026-12-19,401917957,total,Under 144.5,under,2046,91,Austin Peay,Bellarmine,144.5,144.5,-105.0,BetMGM,3.62,140.88,0.72,yes,2026-12-19T01:00:28+00:00,,,,,,,,open,
+2026-12-19|401911829|spread|home,2026-12-19,401911829,spread,Samford -3.5,home,2535,2747,Samford,Wofford,-3.5,-3.5,-118.0,BetRivers,2.95,6.45,0.65,yes,2026-12-19T01:00:28+00:00,,,,,,,,open,
