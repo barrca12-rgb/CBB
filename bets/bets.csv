@@ -1976,3 +1976,10 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-20|401929397|total|over,2026-12-20,401929397,total,Over 144.5,over,2309,2437,Kent State,Omaha,144.5,144.5,-105.0,Fanatics,3.29,147.79,0.76,yes,2026-12-20T23:09:21+00:00,,,,,,,,open,
 2026-12-21|401924996|total|over,2026-12-21,401924996,total,Over 143.5,over,2916,2443,Incarnate Word,LSU New Orleans,143.5,143.5,-105.0,BetMGM,4.81,148.31,1.14,yes,2026-12-20T23:11:08+00:00,,,,,,,,open,
 2026-12-21|401921726|total|over,2026-12-21,401921726,total,Over 149.5,over,2390,2908,Miami,South Carolina Upstate,149.5,149.5,-105.0,Fanatics,4.04,153.54,1.11,yes,2026-12-20T23:20:33+00:00,,,,,,,,open,
+2026-12-21|401919791|total|over,2026-12-21,401919791,total,Over 146,over,87,2330,Notre Dame,Le Moyne,146.0,146.0,-110.0,Fanatics,3.21,149.21,0.74,yes,2026-12-20T23:30:38+00:00,,,,,,,,open,
+2026-12-21|401919027|total|under,2026-12-21,401919027,total,Under 151.5,under,5,2427,UAB,UNC Asheville,151.5,151.5,-110.0,Fanatics,3.09,148.41,0.74,yes,2026-12-20T23:30:38+00:00,,,,,,,,open,
+2026-12-21|401906777|total|over,2026-12-21,401906777,total,Over 147.5,over,57,50,Florida,Florida A&M,147.5,147.5,-110.0,BetMGM,7.37,154.87,1.48,yes,2026-12-20T23:30:38+00:00,,,,,,,,open,
+2026-12-21|401921771|total|over,2026-12-21,401921771,total,Over 138.5,over,277,2569,West Virginia,South Carolina State,138.5,138.5,-110.0,BetMGM,3.33,141.83,0.74,yes,2026-12-20T23:30:38+00:00,,,,,,,,open,
+2026-12-21|401922257|spread|home,2026-12-21,401922257,spread,North Alabama -4.5,home,2453,2697,North Alabama,West Florida,-4.5,-4.5,-105.0,BetMGM,2.83,7.33,0.67,yes,2026-12-20T23:30:38+00:00,,,,,,,,open,
+2026-12-21|401920420|total|over,2026-12-21,401920420,total,Over 143.5,over,2272,2352,High Point,Loyola Maryland,143.5,143.5,-110.0,Fanatics,5.28,148.78,1.48,yes,2026-12-20T23:30:38+00:00,,,,,,,,open,
+2026-12-21|401906777|spread|home|bandB,2026-12-21,401906777,spread,Florida -47.5,home,57,50,Florida,Florida A&M,-47.5,-47.5,-110.0,Fanatics,2.33,49.83,0.5,yes,2026-12-20T23:30:59+00:00,,,,,,,,open,bandB
