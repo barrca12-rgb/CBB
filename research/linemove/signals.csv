@@ -1357,3 +1357,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-19T21:15:19+00:00,2026-12-19,401911829,2026-12-19T22:00Z,2535,2747,Samford,Wofford,total,over,v1,Over 153.5,155.5,-114.0,DraftKings,2026-12-18T22:30:26+00:00,153.5,-115.0,theScore Bet,2.0,1364.9,1.42,3.42,156.92
 2026-12-19T23:06:48+00:00,2026-12-19,401909747,2026-12-19T23:30Z,12,8,Arizona,Arkansas,total,over,v1,Over 157.5,159.5,-110.0,Caesars,2026-12-18T14:48:22+00:00,157.5,-110.0,DraftKings,2.0,1938.4,1.87,3.87,161.37
 2026-12-20T00:02:29+00:00,2026-12-20,401925884,2026-12-20T23:00Z,147,155,Montana State,North Dakota,total,under,v1,Under 151.5,150.5,-110.0,theScore Bet,2026-12-19T23:30:10+00:00,151.5,-110.0,DraftKings,1.0,32.3,2.08,3.08,148.42
+2026-12-20T00:15:46+00:00,2026-12-20,401919766,2026-12-20T21:00Z,158,161,Nebraska,Fairleigh Dickinson,total,under,v1,Under 151.5,150.5,-110.0,Fanatics,2026-12-19T23:47:41+00:00,151.5,-110.0,theScore Bet,1.0,28.1,2.65,3.65,147.85
