@@ -346,8 +346,9 @@ The proposed 15-unit daily cap and any staking change are not part of this work.
 - Every card run from Dec 20 01:10 UTC (25 in a row, one every 10 minutes) failed in "Build the card with live lines".
   The cards for Dec 20-23 built, then the week-ahead loop reached a day whose listed games had no team the model
   rates, and `projection.rest_days` raised "No objects to concatenate". The step failed, so nothing from those runs
-  was saved to the repo or published. Which day and which games was not confirmed (ESPN's scoreboard cannot be
-  reached from the session); Dec 24 is the first day after the last card that built.
+  was saved to the repo or published. The day was Dec 27: the first run on the fixed code (05:34 UTC, succeeded) printed
+  "Card for 2026-12-27 failed (ValueError: No objects to concatenate); skipped this run." Which games ESPN lists
+  for Dec 27 was not checked (its scoreboard cannot be reached from the session).
 - `run_day.main`: a failure building a coming day's card is now printed and skipped, like an unavailable schedule.
   Today's card is built before the loop and is not covered by this. No change to projections, picks, thresholds or
   stakes. MODEL_FREEZE.md (Dec 20) has the new `cbb/run_day.py` fingerprint.
