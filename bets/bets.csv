@@ -1953,3 +1953,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-20|401919766|total|under,2026-12-20,401919766,total,Under 151.5,under,158,161,Nebraska,Fairleigh Dickinson,151.5,151.5,-110.0,theScore Bet,3.66,147.84,0.75,yes,2026-12-20T00:33:03+00:00,,,,,,,,open,
 2026-12-20|401920699|spread|home,2026-12-20,401920699,spread,Robert Morris +1.5,home,2523,261,Robert Morris,Vermont,1.5,1.5,-108.0,BetRivers,2.51,1.01,0.72,yes,2026-12-20T05:40:11+00:00,,,,,,,,open,
 2026-12-20|401917582|spread|away,2026-12-20,401917582,spread,San Diego +13.5,away,9,301,Arizona State,San Diego,13.5,13.5,-105.0,Fanatics,2.51,10.99,0.72,yes,2026-12-20T05:40:11+00:00,,,,,,,,open,
+2026-12-20|401929008|spread|away,2026-12-20,401929008,spread,UC Irvine +1,away,62,300,Hawai'i,UC Irvine,1.0,1.0,-110.0,Caesars,2.59,-1.59,0.72,yes,2026-12-20T14:26:55+00:00,,,,,,,,open,

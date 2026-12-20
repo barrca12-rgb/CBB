@@ -1573,3 +1573,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-20|401919766|total|under,2026-12-20,total,Under 151.5,151.5,-110.0,3.66,0.75,,,True,1.0,2.66,True,,,,,150.5,1.0
 2026-12-20|401920699|spread|home,2026-12-20,spread,Robert Morris +1.5,1.5,-108.0,2.51,0.72,,,True,0.0,2.51,True,1.5,0.0,,,1.5,0.0
 2026-12-20|401917582|spread|away,2026-12-20,spread,San Diego +13.5,13.5,-105.0,2.51,0.72,,,True,0.0,2.51,True,-13.5,0.0,-13.5,0.0,-13.5,0.0
+2026-12-20|401929008|spread|away,2026-12-20,spread,UC Irvine +1,1.0,-110.0,2.59,0.72,,,True,1.0,1.59,False,-1.5,-0.5,-1.5,-0.5,0.0,1.0
