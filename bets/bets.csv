@@ -1941,7 +1941,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-20|401916311|spread|away,2026-12-20,401916311,spread,Alcorn State +37.5,away,135,2016,Minnesota,Alcorn State,37.5,37.5,-112.0,DraftKings,3.04,34.46,0.79,yes,2026-12-19T23:34:12+00:00,,,,,,,,open,
 2026-12-20|401925884|spread|home,2026-12-20,401925884,spread,Montana State -9.5,home,147,155,Montana State,North Dakota,-9.5,-9.5,-105.0,theScore Bet,2.97,12.47,0.79,yes,2026-12-19T23:34:12+00:00,,,,,,,,open,
 2026-12-20|401920699|spread|home|bandB,2026-12-20,401920699,spread,Robert Morris +1.5,home,2523,261,Robert Morris,Vermont,1.5,1.5,-106.0,DraftKings,2.45,0.95,0.5,yes,2026-12-19T23:34:43+00:00,,,,,,,,open,bandB
-2026-12-20|401923313|spread|home,2026-12-20,401923313,spread,New Hampshire -1,home,160,2363,New Hampshire,Manhattan,-1.0,-1.0,-105.0,Fanatics,2.65,3.65,0.77,yes,2026-12-19T23:50:27+00:00,,,,,,,,open,
+2026-12-20|401923313|spread|home,2026-12-20,401923313,spread,New Hampshire -1,home,160,2363,New Hampshire,Manhattan,-1.0,-1.0,-105.0,Fanatics,2.65,3.65,0.77,yes,2026-12-19T23:50:27+00:00,-1.5,0.5,0.01758434989146518,55.0,64.0,L,-0.77,settled,
 2026-12-20|401911259|spread|away,2026-12-20,401911259,spread,Jackson State +30.5,away,139,2296,Saint Louis,Jackson State,30.5,30.5,-105.0,theScore Bet,2.83,27.67,0.77,yes,2026-12-19T23:50:27+00:00,,,,,,,,open,
 2026-12-20|401911259|total|under,2026-12-20,401911259,total,Under 160.5,under,139,2296,Saint Louis,Jackson State,160.5,160.5,-105.0,DraftKings,3.26,157.24,0.74,yes,2026-12-19T23:50:27+00:00,,,,,,,,open,
 2026-12-20|401906858|spread|away,2026-12-20,401906858,spread,Marist +29.5,away,2633,2368,Tennessee,Marist,29.5,29.5,-113.0,DraftKings,3.79,25.71,1.16,yes,2026-12-19T23:50:27+00:00,,,,,,,,open,
@@ -1956,3 +1956,10 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-20|401929008|spread|away,2026-12-20,401929008,spread,UC Irvine +1,away,62,300,Hawai'i,UC Irvine,1.0,1.0,-110.0,Caesars,2.59,-1.59,0.72,yes,2026-12-20T14:26:55+00:00,,,,,,,,open,
 2026-12-20|401918062|total|over,2026-12-20,401918062,total,Over 155.5,over,25,2582,California,Southern,155.5,155.5,-105.0,DraftKings,3.31,158.81,0.76,yes,2026-12-20T19:05:54+00:00,,,,,,,,open,
 2026-12-21|401906767|spread|home|bandB,2026-12-21,401906767,spread,Iowa +3,home,2294,333,Iowa,Alabama,3.0,3.0,-110.0,Fanatics,2.11,-0.89,0.5,yes,2026-12-20T19:51:12+00:00,,,,,,,,open,bandB
+2026-12-21|401911343|total|under,2026-12-21,401911343,total,Under 167.5,under,2005,2198,Air Force,Eastern Kentucky,167.5,167.5,-105.0,theScore Bet,4.03,163.47,1.14,yes,2026-12-20T20:02:00+00:00,,,,,,,,open,
+2026-12-21|401925735|total|over,2026-12-21,401925735,total,Over 162.5,over,130,2174,Michigan,Detroit Mercy,162.5,162.5,-106.0,DraftKings,5.34,167.84,1.52,yes,2026-12-20T20:02:00+00:00,,,,,,,,open,
+2026-12-21|401921829|spread|home,2026-12-21,401921829,spread,Vanderbilt -32.5,home,238,270,Vanderbilt,Milwaukee,-32.5,-32.5,-113.0,DraftKings,2.54,35.04,0.68,yes,2026-12-20T20:02:00+00:00,,,,,,,,open,
+2026-12-21|401924863|spread|away,2026-12-21,401924863,spread,Quinnipiac +15.5,away,2492,2514,Pepperdine,Quinnipiac,15.5,15.5,-106.0,DraftKings,3.27,12.23,0.68,yes,2026-12-20T20:02:00+00:00,,,,,,,,open,
+2026-12-21|401924863|total|over,2026-12-21,401924863,total,Over 143.5,over,2492,2514,Pepperdine,Quinnipiac,143.5,143.5,-115.0,DraftKings,3.52,147.02,0.76,yes,2026-12-20T20:02:00+00:00,,,,,,,,open,
+2026-12-21|401924725|spread|home,2026-12-21,401924725,spread,Monmouth +1.5,home,2405,172,Monmouth,Cornell,1.5,1.5,-111.0,DraftKings,3.37,1.87,0.68,yes,2026-12-20T20:02:00+00:00,,,,,,,,open,
+2026-12-21|401920347|spread|away|bandB,2026-12-21,401920347,spread,California Baptist +24.5,away,2509,2856,Purdue,California Baptist,24.5,24.5,-115.0,theScore Bet,2.12,22.38,0.5,yes,2026-12-20T20:02:26+00:00,,,,,,,,open,bandB
