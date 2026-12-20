@@ -811,7 +811,10 @@ def main():
                 print(f"Schedule for {d:%Y-%m-%d} unavailable ({e}); skipped this run.")
                 continue
             if len(later):
-                build(d, later, lines, current=False)
+                try:   # a coming day's card must never fail the run: today's card, bets and alerts are already built
+                    build(d, later, lines, current=False)
+                except Exception as e:
+                    print(f"Card for {d:%Y-%m-%d} failed ({type(e).__name__}: {e}); skipped this run.")
     try:   # the public record page (record.html on the site)
         record_page.write()
     except Exception as e:

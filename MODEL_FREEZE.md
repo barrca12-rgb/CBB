@@ -1574,3 +1574,16 @@ f6788be4a6f10c477f9d383688173547c4247c8ca2706d75bf69428ba559da94  data/team_alia
 ```
 41e6ca3855079203d8b7e2f9be7e3183c280b0e41fc3cd01ebcf50c28226b7b5  injuries/sources/choice.json
 ```
+
+## 2026-12-20: a coming day's card failure no longer fails the run (operational, non-picking)
+
+- **Why:** every card run from Dec 20 01:10 UTC failed after building Dec 20-23: a later day in the week-ahead loop had
+  no game between rated teams and `projection.rest_days` raised. Nothing from those runs was saved or published.
+- **Change (`cbb/run_day.py`, `main`):** the week-ahead loop prints and skips a coming day whose card fails to build.
+  Today's card is built before the loop and is unchanged.
+- **Effect:** projections, picks, thresholds and stakes unchanged. Details in audit/OPERATIONS.md (Dec 20).
+- **New fingerprint:**
+
+```
+f7de25dabbdae4a5cdc65c8a25cdbeba0ed379e6a92731a4f368e29d63b0e04f  cbb/run_day.py
+```

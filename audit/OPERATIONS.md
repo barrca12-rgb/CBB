@@ -340,3 +340,15 @@ The proposed 15-unit daily cap and any staking change are not part of this work.
   3-minute evening window (+3,600 a month) if Chad approves it.
 - **Books:** all seven play books came through Nov 20-24 (240-254 game-rows each).
 - **Team names:** four Odds API names added (MODEL_FREEZE.md, Nov 24).
+
+## 2026-12-20: card runs failed for four hours on a coming day's empty slate
+
+- Every card run from Dec 20 01:10 UTC (25 in a row, one every 10 minutes) failed in "Build the card with live lines".
+  The cards for Dec 20-23 built, then the week-ahead loop reached a day whose listed games had no team the model
+  rates, and `projection.rest_days` raised "No objects to concatenate". The step failed, so nothing from those runs
+  was saved to the repo or published. Which day and which games was not confirmed (ESPN's scoreboard cannot be
+  reached from the session); Dec 24 is the first day after the last card that built.
+- `run_day.main`: a failure building a coming day's card is now printed and skipped, like an unavailable schedule.
+  Today's card is built before the loop and is not covered by this. No change to projections, picks, thresholds or
+  stakes. MODEL_FREEZE.md (Dec 20) has the new `cbb/run_day.py` fingerprint.
+
