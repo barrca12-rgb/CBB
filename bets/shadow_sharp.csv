@@ -1600,3 +1600,5 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-21|401921771|total|over,2026-12-21,total,Over 138.5,138.5,-110.0,3.33,0.74,,,True,0.0,3.33,True,,,,,138.5,0.0
 2026-12-21|401922257|spread|home,2026-12-21,spread,North Alabama -4.5,-4.5,-105.0,2.83,0.67,,,True,0.0,2.83,True,,,,,-4.5,0.0
 2026-12-21|401920420|total|over,2026-12-21,total,Over 143.5,143.5,-110.0,5.28,1.48,,,True,0.0,5.28,True,,,,,143.5,0.0
+2026-12-21|401924943|total|under,2026-12-21,total,Under 132.5,132.5,-108.0,3.69,0.74,,,True,0.0,3.69,True,,,,,132.5,0.0
+2026-12-21|401917910|spread|home,2026-12-21,spread,West Georgia +8.5,8.5,-109.0,2.53,0.67,,,True,0.0,2.53,True,,,,,8.5,0.0
