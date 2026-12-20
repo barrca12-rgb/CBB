@@ -1949,3 +1949,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-20|401925835|spread|away,2026-12-20,401925835,spread,Bethune-Cookman +11.5,away,249,2065,North Texas,Bethune-Cookman,11.5,11.5,-115.0,theScore Bet,5.53,5.97,1.54,yes,2026-12-19T23:50:27+00:00,,,,,,,,open,
 2026-12-20|401920163|total|under,2026-12-20,401920163,total,Under 168.5,under,2239,3101,Cal State Fullerton,Utah Tech,168.5,168.5,-107.0,DraftKings,3.92,164.58,0.74,yes,2026-12-19T23:50:27+00:00,,,,,,,,open,
 2026-12-20|401926760|spread|away|bandB,2026-12-20,401926760,spread,Lehigh +11.5,away,2229,2329,Florida International,Lehigh,11.5,11.5,-103.0,DraftKings,2.1,9.4,0.5,yes,2026-12-19T23:50:50+00:00,,,,,,,,open,bandB
+2026-12-20|401926760|spread|away,2026-12-20,401926760,spread,Lehigh +12.5,away,2229,2329,Florida International,Lehigh,12.5,12.5,-115.0,theScore Bet,3.1,9.4,0.77,yes,2026-12-20T00:02:50+00:00,,,,,,,,open,
