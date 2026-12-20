@@ -1955,3 +1955,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-20|401917582|spread|away,2026-12-20,401917582,spread,San Diego +13.5,away,9,301,Arizona State,San Diego,13.5,13.5,-105.0,Fanatics,2.51,10.99,0.72,yes,2026-12-20T05:40:11+00:00,,,,,,,,open,
 2026-12-20|401929008|spread|away,2026-12-20,401929008,spread,UC Irvine +1,away,62,300,Hawai'i,UC Irvine,1.0,1.0,-110.0,Caesars,2.59,-1.59,0.72,yes,2026-12-20T14:26:55+00:00,,,,,,,,open,
 2026-12-20|401918062|total|over,2026-12-20,401918062,total,Over 155.5,over,25,2582,California,Southern,155.5,155.5,-105.0,DraftKings,3.31,158.81,0.76,yes,2026-12-20T19:05:54+00:00,,,,,,,,open,
+2026-12-21|401906767|spread|home|bandB,2026-12-21,401906767,spread,Iowa +3,home,2294,333,Iowa,Alabama,3.0,3.0,-110.0,Fanatics,2.11,-0.89,0.5,yes,2026-12-20T19:51:12+00:00,,,,,,,,open,bandB
