@@ -1987,3 +1987,8 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-21|401917910|spread|home,2026-12-21,401917910,spread,West Georgia +8.5,home,2698,2511,West Georgia,Queens University,8.5,8.5,-109.0,DraftKings,2.53,-5.97,0.67,yes,2026-12-20T23:43:04+00:00,,,,,,,,open,
 2026-12-21|401919027|spread|away,2026-12-21,401919027,spread,UNC Asheville +13.5,away,5,2427,UAB,UNC Asheville,13.5,13.5,-118.0,DraftKings,3.39,10.11,0.67,yes,2026-12-20T23:53:42+00:00,,,,,,,,open,
 2026-12-21|401919791|spread|away|bandB,2026-12-21,401919791,spread,Le Moyne +28.5,away,87,2330,Notre Dame,Le Moyne,28.5,28.5,-121.0,BetRivers,2.31,26.19,0.5,yes,2026-12-20T23:54:00+00:00,,,,,,,,open,bandB
+2026-12-21|401925018|total|under,2026-12-21,401925018,total,Under 157.5,under,292,2320,UT Rio Grande Valley,Lamar,157.5,157.5,-112.0,DraftKings,7.41,150.09,1.46,yes,2026-12-21T00:31:47+00:00,,,,,,,,open,
+2026-12-21|401906874|spread|away,2026-12-21,401906874,spread,Prairie View A&M +39.5,away,251,2504,Texas,Prairie View A&M,39.5,39.5,-107.0,DraftKings,4.52,34.98,1.34,yes,2026-12-21T00:31:47+00:00,,,,,,,,open,
+2026-12-21|401906874|total|over,2026-12-21,401906874,total,Over 149,over,251,2504,Texas,Prairie View A&M,149.0,149.0,-105.0,Fanatics,3.53,152.53,0.73,yes,2026-12-21T00:31:47+00:00,,,,,,,,open,
+2026-12-21|401925093|spread|home,2026-12-21,401925093,spread,Texas A&M-Corpus Christi +1,home,357,2617,Texas A&M-Corpus Christi,Stephen F. Austin,1.0,1.0,-115.0,Fanatics,2.79,1.79,0.67,yes,2026-12-21T00:31:47+00:00,,,,,,,,open,
+2026-12-21|401925093|total|under,2026-12-21,401925093,total,Under 146.5,under,357,2617,Texas A&M-Corpus Christi,Stephen F. Austin,146.5,146.5,-110.0,Fanatics,3.56,142.94,0.73,yes,2026-12-21T00:31:47+00:00,,,,,,,,open,
