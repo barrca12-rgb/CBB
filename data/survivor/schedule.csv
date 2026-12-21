@@ -2561,36 +2561,36 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401920779,2026-12-20T17:00Z,2142,2561,Colgate,Siena,False,post,True,2142.0,False,2026-12-20
 401912237,2026-12-20T17:00Z,164,349,Rutgers,Army,False,post,True,164.0,False,2026-12-20
 401909560,2026-12-20T17:00Z,103,2441,Boston College,New Haven,False,post,True,103.0,False,2026-12-20
-401920910,2026-12-20T18:00Z,2803,48,Bryant,Delaware,False,in,False,,False,2026-12-20
 401909703,2026-12-20T18:00Z,52,248,Florida State,Houston,True,post,True,248.0,False,2026-12-20
 401923404,2026-12-20T18:00Z,2349,104,UMass Lowell,Boston University,False,post,True,104.0,False,2026-12-20
 401923313,2026-12-20T18:00Z,160,2363,New Hampshire,Manhattan,False,post,True,2363.0,False,2026-12-20
+401920910,2026-12-20T18:00Z,2803,48,Bryant,Delaware,False,post,True,2803.0,False,2026-12-20
 401919045,2026-12-20T18:00Z,197,77,Oklahoma State,Northwestern,True,post,True,197.0,False,2026-12-20
-401926760,2026-12-20T19:00Z,2229,2329,Florida International,Lehigh,False,in,False,,False,2026-12-20
-401924848,2026-12-20T19:00Z,2184,315,Duquesne,Niagara,False,in,False,,False,2026-12-20
-401922026,2026-12-20T19:00Z,2449,304,North Dakota State,Idaho State,False,in,False,,False,2026-12-20
-401920756,2026-12-20T19:00Z,2754,2062,Youngstown State,Bethany (WV),False,in,False,,False,2026-12-20
-401920699,2026-12-20T19:00Z,2523,261,Robert Morris,Vermont,False,in,False,,False,2026-12-20
-401920243,2026-12-20T19:00Z,159,2529,Dartmouth,Sacred Heart,False,in,False,,False,2026-12-20
-401916311,2026-12-20T19:00Z,135,2016,Minnesota,Alcorn State,False,in,False,,False,2026-12-20
-401911207,2026-12-20T19:00Z,2230,2115,Fordham,Central Connecticut,False,in,False,,False,2026-12-20
-401906789,2026-12-20T19:00Z,61,2241,Georgia,Gardner-Webb,False,in,False,,False,2026-12-20
-401920433,2026-12-20T20:00Z,258,41,Virginia,UConn,True,in,False,,False,2026-12-20
-401926014,2026-12-20T20:00Z,2393,2370,Middle Tennessee,UT Southern,False,in,False,,False,2026-12-20
-401918062,2026-12-20T20:00Z,25,2582,California,Southern,False,in,False,,False,2026-12-20
-401911259,2026-12-20T20:00Z,139,2296,Saint Louis,Jackson State,False,in,False,,False,2026-12-20
-401919766,2026-12-20T21:00Z,158,161,Nebraska,Fairleigh Dickinson,False,pre,False,,False,2026-12-20
-401906858,2026-12-20T21:00Z,2633,2368,Tennessee,Marist,False,pre,False,,False,2026-12-20
-401925891,2026-12-20T21:00Z,2458,2518,Northern Colorado,Regis University,False,pre,False,,False,2026-12-20
-401925835,2026-12-20T21:00Z,249,2065,North Texas,Bethune-Cookman,False,pre,False,,False,2026-12-20
-401920360,2026-12-20T21:00Z,108,94,Harvard,Northern Kentucky,False,pre,False,,False,2026-12-20
-401925920,2026-12-20T21:30Z,2483,2502,Oregon,Portland State,False,pre,False,,False,2026-12-20
-401920163,2026-12-20T22:00Z,2239,3101,Cal State Fullerton,Utah Tech,False,pre,False,,False,2026-12-20
-401925884,2026-12-20T23:00Z,147,155,Montana State,North Dakota,False,pre,False,,False,2026-12-20
-401923266,2026-12-20T23:00Z,2226,36,Florida Atlantic,Colorado State,True,pre,False,,False,2026-12-20
-401929397,2026-12-21T00:00Z,2309,2437,Kent State,Omaha,True,pre,False,,False,2026-12-20
-401917582,2026-12-21T00:00Z,9,301,Arizona State,San Diego,False,pre,False,,False,2026-12-20
-401913533,2026-12-21T00:30Z,142,356,Missouri,Illinois,True,pre,False,,False,2026-12-20
+401926760,2026-12-20T19:00Z,2229,2329,Florida International,Lehigh,False,post,True,2229.0,False,2026-12-20
+401924848,2026-12-20T19:00Z,2184,315,Duquesne,Niagara,False,post,True,315.0,False,2026-12-20
+401922026,2026-12-20T19:00Z,2449,304,North Dakota State,Idaho State,False,post,True,2449.0,False,2026-12-20
+401920756,2026-12-20T19:00Z,2754,2062,Youngstown State,Bethany (WV),False,post,True,2754.0,False,2026-12-20
+401920699,2026-12-20T19:00Z,2523,261,Robert Morris,Vermont,False,post,True,261.0,False,2026-12-20
+401920243,2026-12-20T19:00Z,159,2529,Dartmouth,Sacred Heart,False,post,True,159.0,False,2026-12-20
+401916311,2026-12-20T19:00Z,135,2016,Minnesota,Alcorn State,False,post,True,135.0,False,2026-12-20
+401911207,2026-12-20T19:00Z,2230,2115,Fordham,Central Connecticut,False,post,True,2230.0,False,2026-12-20
+401906789,2026-12-20T19:00Z,61,2241,Georgia,Gardner-Webb,False,post,True,61.0,False,2026-12-20
+401920433,2026-12-20T20:00Z,258,41,Virginia,UConn,True,post,True,258.0,False,2026-12-20
+401926014,2026-12-20T20:00Z,2393,2370,Middle Tennessee,UT Southern,False,post,True,2393.0,False,2026-12-20
+401918062,2026-12-20T20:00Z,25,2582,California,Southern,False,post,True,25.0,False,2026-12-20
+401911259,2026-12-20T20:00Z,139,2296,Saint Louis,Jackson State,False,post,True,139.0,False,2026-12-20
+401919766,2026-12-20T21:00Z,158,161,Nebraska,Fairleigh Dickinson,False,post,True,158.0,False,2026-12-20
+401906858,2026-12-20T21:00Z,2633,2368,Tennessee,Marist,False,post,True,2633.0,False,2026-12-20
+401925891,2026-12-20T21:00Z,2458,2518,Northern Colorado,Regis University,False,post,True,2458.0,False,2026-12-20
+401925835,2026-12-20T21:00Z,249,2065,North Texas,Bethune-Cookman,False,post,True,2065.0,False,2026-12-20
+401920360,2026-12-20T21:00Z,108,94,Harvard,Northern Kentucky,False,post,True,94.0,False,2026-12-20
+401925920,2026-12-20T21:30Z,2483,2502,Oregon,Portland State,False,post,True,2483.0,False,2026-12-20
+401920163,2026-12-20T22:00Z,2239,3101,Cal State Fullerton,Utah Tech,False,post,True,2239.0,False,2026-12-20
+401925884,2026-12-20T23:00Z,147,155,Montana State,North Dakota,False,post,True,147.0,False,2026-12-20
+401923266,2026-12-20T23:00Z,36,2226,Colorado State,Florida Atlantic,True,post,True,36.0,False,2026-12-20
+401929397,2026-12-21T00:00Z,2437,2309,Omaha,Kent State,True,in,False,,False,2026-12-20
+401917582,2026-12-21T00:00Z,9,301,Arizona State,San Diego,False,in,False,,False,2026-12-20
+401913533,2026-12-21T00:30Z,142,356,Missouri,Illinois,True,in,False,,False,2026-12-20
 401911236,2026-12-21T01:30Z,2350,2440,Loyola Chicago,Nevada,True,pre,False,,False,2026-12-20
 401930158,2026-12-21T02:00Z,2638,47,UTEP,Howard,False,pre,False,,False,2026-12-20
 401929008,2026-12-21T03:00Z,62,300,Hawai'i,UC Irvine,False,pre,False,,False,2026-12-20
