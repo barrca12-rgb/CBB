@@ -2025,3 +2025,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401920725|total|under,2026-12-22,401920725,total,Under 152.5,under,331,265,Eastern Washington,Washington State,152.5,152.5,-106.0,DraftKings,4.11,148.39,1.08,yes,2026-12-21T23:03:43+00:00,,,,,,,,open,
 2026-12-22|401919000|spread|away|bandB,2026-12-22,401919000,spread,South Florida -1.5,away,232,58,Charleston,South Florida,-1.5,-1.5,-115.0,theScore Bet,2.09,-3.59,0.5,yes,2026-12-21T23:04:01+00:00,,,,,,,,open,bandB
 2026-12-22|401911063|spread|away|bandB,2026-12-22,401911063,spread,Central Michigan +29.5,away,8,2117,Arkansas,Central Michigan,29.5,29.5,-115.0,theScore Bet,2.17,27.33,0.5,yes,2026-12-21T23:04:01+00:00,,,,,,,,open,bandB
+2026-12-21|401922244|total|over,2026-12-21,401922244,total,Over 147.5,over,56,2627,Stetson,Tarleton State,147.5,147.5,-105.0,DraftKings,3.2,150.7,0.73,yes,2026-12-21T23:23:04+00:00,,,,,,,,open,
