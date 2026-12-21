@@ -1985,3 +1985,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-21|401906777|spread|home|bandB,2026-12-21,401906777,spread,Florida -47.5,home,57,50,Florida,Florida A&M,-47.5,-47.5,-110.0,Fanatics,2.33,49.83,0.5,yes,2026-12-20T23:30:59+00:00,,,,,,,,open,bandB
 2026-12-21|401924943|total|under,2026-12-21,401924943,total,Under 132.5,under,2275,2083,Hofstra,Bucknell,132.5,132.5,-108.0,DraftKings,3.69,128.81,0.74,yes,2026-12-20T23:43:04+00:00,,,,,,,,open,
 2026-12-21|401917910|spread|home,2026-12-21,401917910,spread,West Georgia +8.5,home,2698,2511,West Georgia,Queens University,8.5,8.5,-109.0,DraftKings,2.53,-5.97,0.67,yes,2026-12-20T23:43:04+00:00,,,,,,,,open,
+2026-12-21|401919027|spread|away,2026-12-21,401919027,spread,UNC Asheville +13.5,away,5,2427,UAB,UNC Asheville,13.5,13.5,-118.0,DraftKings,3.39,10.11,0.67,yes,2026-12-20T23:53:42+00:00,,,,,,,,open,
+2026-12-21|401919791|spread|away|bandB,2026-12-21,401919791,spread,Le Moyne +28.5,away,87,2330,Notre Dame,Le Moyne,28.5,28.5,-121.0,BetRivers,2.31,26.19,0.5,yes,2026-12-20T23:54:00+00:00,,,,,,,,open,bandB
