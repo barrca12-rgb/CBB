@@ -1555,7 +1555,7 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-19|401920919|total|over,2026-12-19,total,Over 135,135.0,-110.0,6.45,1.4,L,-1.4,True,0.5,5.95,True,135.5,0.5,134.5,-0.5,135.0,0.0
 2026-12-20|401913533|spread|home,2026-12-20,spread,Missouri +21,21.0,-110.0,3.91,1.02,,,True,0.0,3.91,True,,,,,21.0,0.0
 2026-12-20|401912237|spread|away,2026-12-20,spread,Army +26.5,26.5,-110.0,3.23,0.77,L,-0.77,False,,,False,,,,,,
-2026-12-20|401923266|spread|home,2026-12-20,spread,Florida Atlantic +5.5,5.5,-109.0,2.51,0.77,,,False,,,False,,,,,,
+2026-12-20|401923266|spread|home,2026-12-20,spread,Florida Atlantic +5.5,5.5,-109.0,2.51,0.77,L,-0.77,False,,,False,,,,,,
 2026-12-20|401920779|spread|home,2026-12-20,spread,Colgate +4.5,4.5,-115.0,3.77,1.19,W,1.035,True,0.5,3.27,True,,,,,4.0,0.5
 2026-12-20|401909560|spread|away,2026-12-20,spread,New Haven +25.5,25.5,-110.0,2.95,0.79,L,-0.79,True,0.0,2.95,True,,,,,-25.5,0.0
 2026-12-20|401909560|total|over,2026-12-20,total,Over 125.5,125.5,-108.0,3.55,0.7,W,0.648,True,-0.5,4.05,True,,,,,125.0,-0.5
