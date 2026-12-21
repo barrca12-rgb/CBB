@@ -2003,3 +2003,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401925778|total|under,2026-12-22,401925778,total,Under 138.5,under,2166,2630,Davidson,UT Martin,138.5,138.5,-115.0,theScore Bet,5.87,132.63,1.42,yes,2026-12-21T20:12:25+00:00,,,,,,,,open,
 2026-12-22|401925759|spread|home,2026-12-22,401925759,spread,Michigan State -26.5,home,127,2473,Michigan State,Oakland,-26.5,-26.5,-110.0,Caesars,2.61,29.11,0.68,yes,2026-12-21T20:12:25+00:00,,,,,,,,open,
 2026-12-22|401921745|spread|home|bandB,2026-12-22,401921745,spread,BYU -27.5,home,252,2325,BYU,La Salle,-27.5,-27.5,-115.0,FanDuel,2.18,29.68,0.5,yes,2026-12-21T20:12:44+00:00,,,,,,,,open,bandB
+2026-12-22|401921164|spread|away,2026-12-22,401921164,spread,North Carolina A&T +16.5,away,2429,2448,Charlotte,North Carolina A&T,16.5,16.5,-110.0,theScore Bet,3.09,13.41,0.68,yes,2026-12-21T20:22:50+00:00,,,,,,,,open,
