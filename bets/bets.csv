@@ -1963,7 +1963,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-21|401924863|total|over,2026-12-21,401924863,total,Over 143.5,over,2492,2514,Pepperdine,Quinnipiac,143.5,143.5,-115.0,DraftKings,3.52,147.02,0.76,yes,2026-12-20T20:02:00+00:00,,,,,,,,open,
 2026-12-21|401924725|spread|home,2026-12-21,401924725,spread,Monmouth +1.5,home,2405,172,Monmouth,Cornell,1.5,1.5,-111.0,DraftKings,3.37,1.87,0.68,yes,2026-12-20T20:02:00+00:00,,,,,,,,open,
 2026-12-21|401920347|spread|away|bandB,2026-12-21,401920347,spread,California Baptist +24.5,away,2509,2856,Purdue,California Baptist,24.5,24.5,-115.0,theScore Bet,2.12,22.38,0.5,yes,2026-12-20T20:02:26+00:00,,,,,,,,open,bandB
-2026-12-21|401928628|spread|home,2026-12-21,401928628,spread,Missouri State +9.5,home,2623,82,Missouri State,UIC,9.5,9.5,-115.0,theScore Bet,4.14,-5.36,1.02,yes,2026-12-20T20:28:32+00:00,,,,,,,,open,
+2026-12-21|401928628|spread|home,2026-12-21,401928628,spread,Missouri State +9.5,home,2623,82,Missouri State,UIC,9.5,9.5,-115.0,theScore Bet,4.14,-5.36,1.02,yes,2026-12-20T20:28:32+00:00,9.5,0.0,0.0,49.0,71.0,L,-1.02,settled,
 2026-12-21|401922518|spread|home,2026-12-21,401922518,spread,Northern Iowa -5.5,home,2460,71,Northern Iowa,Bradley,-5.5,-5.5,-105.0,theScore Bet,2.57,8.07,0.68,yes,2026-12-20T20:28:32+00:00,,,,,,,,open,
 2026-12-21|401919038|spread|home,2026-12-21,401919038,spread,Wichita State -15.5,home,2724,55,Wichita State,Jacksonville State,-15.5,-15.5,-110.0,theScore Bet,3.79,19.29,1.02,yes,2026-12-20T20:28:32+00:00,,,,,,,,open,
 2026-12-21|401929194|total|under,2026-12-21,401929194,total,Under 168.5,under,204,167,Oregon State,New Mexico,168.5,168.5,-110.0,theScore Bet,5.02,163.48,1.52,yes,2026-12-20T20:28:32+00:00,,,,,,,,open,
@@ -1977,7 +1977,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-21|401924996|total|over,2026-12-21,401924996,total,Over 143.5,over,2916,2443,Incarnate Word,LSU New Orleans,143.5,143.5,-105.0,BetMGM,4.81,148.31,1.14,yes,2026-12-20T23:11:08+00:00,144.5,1.0,0.024163526633169896,68.0,62.0,L,-1.14,settled,
 2026-12-21|401921726|total|over,2026-12-21,401921726,total,Over 149.5,over,2390,2908,Miami,South Carolina Upstate,149.5,149.5,-105.0,Fanatics,4.04,153.54,1.11,yes,2026-12-20T23:20:33+00:00,151.5,2.0,0.048238488214981334,97.0,69.0,W,1.057,settled,
 2026-12-21|401919791|total|over,2026-12-21,401919791,total,Over 146,over,87,2330,Notre Dame,Le Moyne,146.0,146.0,-110.0,Fanatics,3.21,149.21,0.74,yes,2026-12-20T23:30:38+00:00,149.5,3.5,0.08399376431967964,81.0,66.0,W,0.673,settled,
-2026-12-21|401919027|total|under,2026-12-21,401919027,total,Under 151.5,under,5,2427,UAB,UNC Asheville,151.5,151.5,-110.0,Fanatics,3.09,148.41,0.74,yes,2026-12-20T23:30:38+00:00,,,,,,,,open,
+2026-12-21|401919027|total|under,2026-12-21,401919027,total,Under 151.5,under,5,2427,UAB,UNC Asheville,151.5,151.5,-110.0,Fanatics,3.09,148.41,0.74,yes,2026-12-20T23:30:38+00:00,149.5,2.0,0.048238488214981334,65.0,55.0,W,0.673,settled,
 2026-12-21|401906777|total|over,2026-12-21,401906777,total,Over 147.5,over,57,50,Florida,Florida A&M,147.5,147.5,-110.0,BetMGM,7.37,154.87,1.48,yes,2026-12-20T23:30:38+00:00,,,,,,,,open,
 2026-12-21|401921771|total|over,2026-12-21,401921771,total,Over 138.5,over,277,2569,West Virginia,South Carolina State,138.5,138.5,-110.0,BetMGM,3.33,141.83,0.74,yes,2026-12-20T23:30:38+00:00,,,,,,,,open,
 2026-12-21|401922257|spread|home,2026-12-21,401922257,spread,North Alabama -4.5,home,2453,2697,North Alabama,West Florida,-4.5,-4.5,-105.0,BetMGM,2.83,7.33,0.67,yes,2026-12-20T23:30:38+00:00,,,,,,,,open,
@@ -1985,7 +1985,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-21|401906777|spread|home|bandB,2026-12-21,401906777,spread,Florida -47.5,home,57,50,Florida,Florida A&M,-47.5,-47.5,-110.0,Fanatics,2.33,49.83,0.5,yes,2026-12-20T23:30:59+00:00,,,,,,,,open,bandB
 2026-12-21|401924943|total|under,2026-12-21,401924943,total,Under 132.5,under,2275,2083,Hofstra,Bucknell,132.5,132.5,-108.0,DraftKings,3.69,128.81,0.74,yes,2026-12-20T23:43:04+00:00,,,,,,,,open,
 2026-12-21|401917910|spread|home,2026-12-21,401917910,spread,West Georgia +8.5,home,2698,2511,West Georgia,Queens University,8.5,8.5,-109.0,DraftKings,2.53,-5.97,0.67,yes,2026-12-20T23:43:04+00:00,,,,,,,,open,
-2026-12-21|401919027|spread|away,2026-12-21,401919027,spread,UNC Asheville +13.5,away,5,2427,UAB,UNC Asheville,13.5,13.5,-118.0,DraftKings,3.39,10.11,0.67,yes,2026-12-20T23:53:42+00:00,,,,,,,,open,
+2026-12-21|401919027|spread|away,2026-12-21,401919027,spread,UNC Asheville +13.5,away,5,2427,UAB,UNC Asheville,13.5,13.5,-118.0,DraftKings,3.39,10.11,0.67,yes,2026-12-20T23:53:42+00:00,10.5,3.0,0.10432203080282465,65.0,55.0,W,0.568,settled,
 2026-12-21|401919791|spread|away|bandB,2026-12-21,401919791,spread,Le Moyne +28.5,away,87,2330,Notre Dame,Le Moyne,28.5,28.5,-121.0,BetRivers,2.31,26.19,0.5,yes,2026-12-20T23:54:00+00:00,26.5,2.0,0.06999712412436032,81.0,66.0,W,0.413,settled,bandB
 2026-12-21|401925018|total|under,2026-12-21,401925018,total,Under 157.5,under,292,2320,UT Rio Grande Valley,Lamar,157.5,157.5,-112.0,DraftKings,7.41,150.09,1.46,yes,2026-12-21T00:31:47+00:00,,,,,,,,open,
 2026-12-21|401906874|spread|away,2026-12-21,401906874,spread,Prairie View A&M +39.5,away,251,2504,Texas,Prairie View A&M,39.5,39.5,-107.0,DraftKings,4.52,34.98,1.34,yes,2026-12-21T00:31:47+00:00,,,,,,,,open,
@@ -2018,3 +2018,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401918990|total|over,2026-12-22,401918990,total,Over 159.5,over,235,2031,Memphis,Little Rock,159.5,159.5,-115.0,theScore Bet,4.39,163.89,1.06,yes,2026-12-21T21:11:51+00:00,,,,,,,,open,
 2026-12-22|401909511|total|over,2026-12-22,401909511,total,Over 137.5,over,305,2099,DePaul,Canisius,137.5,137.5,-110.0,theScore Bet,7.02,144.52,1.42,yes,2026-12-21T21:11:51+00:00,,,,,,,,open,
 2026-12-22|401929376|spread|away|bandB,2026-12-22,401929376,spread,Southern Miss +29.5,away,145,2572,Ole Miss,Southern Miss,29.5,29.5,-110.0,FanDuel,2.28,27.22,0.5,yes,2026-12-21T21:12:23+00:00,,,,,,,,open,bandB
+2026-12-21|401909781|total|over,2026-12-21,401909781,total,Over 137.5,over,66,2464,Iowa State,Northern Arizona,137.5,137.5,-105.0,theScore Bet,3.2,140.7,0.74,yes,2026-12-21T22:07:50+00:00,,,,,,,,open,
