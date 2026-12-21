@@ -1,18 +1,18 @@
 Referee crews, 2026-27 (audit/crew_check.py)
-  live: crew on the card before tip: 1419 games; crew shift -4.0 to +5.1 (mean +0.24)
-    points: actual minus model-without-crew on the crew shift, slope 0.81 (se 0.32); 1 = right size, 0 = noise
-    low-scoring crews (shift <= -1): 281 games, predicted -1.81, actual vs model-without-crew -2.50
-    high-scoring crews (shift >= +1): 412 games, predicted +1.87, actual vs model-without-crew +0.53
-    accuracy: totals average miss 13.33 with the crew shift, 13.40 without
-    fouls: actual fouls vs average on the crew's foul tendency, slope 2.61 (se 0.21); the tendency is shrunk, so above 1 is expected if it is real
-  season backtest: actual crews, pre-season crew table, pre-tip model: 850 games; crew shift -3.8 to +5.1 (mean +0.31)
-    points: actual minus model-without-crew on the crew shift, slope 0.87 (se 0.42); 1 = right size, 0 = noise
-    low-scoring crews (shift <= -1): 146 games, predicted -1.80, actual vs model-without-crew -2.73
-    high-scoring crews (shift >= +1): 260 games, predicted +1.87, actual vs model-without-crew +0.12
-    accuracy: totals average miss 13.36 with the crew shift, 13.42 without
+  live: crew on the card before tip: 1629 games; crew shift -4.0 to +5.1 (mean +0.24)
+    points: actual minus model-without-crew on the crew shift, slope 0.76 (se 0.30); 1 = right size, 0 = noise
+    low-scoring crews (shift <= -1): 323 games, predicted -1.80, actual vs model-without-crew -1.93
+    high-scoring crews (shift >= +1): 474 games, predicted +1.85, actual vs model-without-crew +0.67
+    accuracy: totals average miss 13.34 with the crew shift, 13.40 without
+    fouls: actual fouls vs average on the crew's foul tendency, slope 2.55 (se 0.20); the tendency is shrunk, so above 1 is expected if it is real
+  season backtest: actual crews, pre-season crew table, pre-tip model: 1102 games; crew shift -3.8 to +5.1 (mean +0.31)
+    points: actual minus model-without-crew on the crew shift, slope 0.78 (se 0.37); 1 = right size, 0 = noise
+    low-scoring crews (shift <= -1): 193 games, predicted -1.77, actual vs model-without-crew -1.51
+    high-scoring crews (shift >= +1): 336 games, predicted +1.85, actual vs model-without-crew +0.46
+    accuracy: totals average miss 13.46 with the crew shift, 13.52 without
     fouls: actual fouls vs average on the crew's foul tendency, slope nan (se nan); the tendency is shrunk, so above 1 is expected if it is real
-    officials with history in the table: 2495 of 2548
-  main total plays logged with a crew posted: 103; made by the crew: 102, graded 102: 59-43, +16.77u
+    officials with history in the table: 3239 of 3302
+  main total plays logged with a crew posted: 114; made by the crew: 113, graded 113: 63-50, +12.60u
       date        pick                   home                     away  edge  edge_without_crew  opener_rule_before  crew_made_it  status result  profit
 2026-11-04 Under 156.5                 Butler      Fairleigh Dickinson  8.63               6.46                True          True settled      L  -1.000
 2026-11-06  Over 150.5                 Oregon       Eastern Washington  5.45               3.51                True          True settled      W   0.952
@@ -117,4 +117,15 @@ Referee crews, 2026-27 (audit/crew_check.py)
 2026-12-12 Under 167.5                 Xavier    Florida International  3.88               1.39               False          True settled      W   0.682
 2026-12-12  Over 146.5            Saint Louis                   DePaul  3.89               2.89               False          True settled      W   0.652
 2026-12-12  Over 149.5           Presbyterian                  Samford  4.74               0.41               False          True settled      L  -1.090
+2026-12-15    Over 143             High Point   North Carolina Central  4.31               2.94               False          True settled      W   0.982
+2026-12-15  Over 154.5             St. Thomas             UC San Diego  5.51               2.33               False          True settled      L  -1.440
+2026-12-15  Over 150.5               Maryland             Morgan State  3.18               2.19               False          True settled      L  -0.720
+2026-12-16  Over 138.5               Marshall             Old Dominion  4.18               2.09               False          True settled      W   0.962
+2026-12-17  Over 150.5           North Dakota                Green Bay  3.32              -0.45               False          True settled      W   0.633
+2026-12-19  Over 142.5          Massachusetts                Stonehill  4.53               1.30               False          True settled      L  -1.050
+2026-12-19  Over 137.5         Saint Joseph's             Coppin State  3.60               1.48               False          True settled      L  -0.700
+2026-12-19  Over 150.5          Southern Miss            James Madison  5.05               2.71                True          True settled      L  -1.400
+2026-12-19    Over 135      Northern Illinois         Eastern Illinois  6.45               5.31                True          True settled      L  -1.400
+2026-12-20  Over 155.5             California                 Southern  3.31               0.75               False          True settled      W   0.724
+2026-12-20  Over 144.5             Kent State                    Omaha  3.29               1.29               False          True settled      L  -0.760
   Read: description only until there are a few hundred crew games; the shift is a model input, decided only at a pre-registered review.
