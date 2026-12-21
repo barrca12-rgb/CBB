@@ -2,6 +2,35 @@
 
 Dated findings from each review, newest first. "Nothing new" is a valid entry.
 
+## 2026-12-21: weekly review (Dec 14-20)
+
+- **Main 82-70-1, +3.75u staked (+4.58u flat), line move +1.35** (backtest +0.95; last week +1.28). Spreads 42-38-1
+  (+1.12u staked, -0.01u flat), totals 40-32 (55.6%, +2.62u staked). Band B 24-18 (+1.85u, move +0.79). Season per the
+  bet log: 860-709-8, +71.48u flat, +81.19u staked.
+- **Most notable: spread stakes have been smallest when spreads were winning.** Bet log, season main spreads 688
+  graded: +17.69u flat but +4.04u staked. By period: to Nov 8 72-72 (-6.97u flat, -4.92u staked, average stake
+  0.69u); Nov 9-29 167-141 (+8.59u flat, -4.35u staked, average 0.46u); Nov 30-Dec 20 131-102 (+16.07u flat,
+  +13.31u staked, average 0.88u). By stake: plays at 0.5u or less went 55.4% on 276 (+16.44u flat, +2.58u staked);
+  0.5-1u 52.9% on 346 (+1.34u flat); over 1u 52 plays at 50.0% (-1.37u flat). Pinnacle CLV rises with stake (+3.58%,
+  +4.01%, +7.11%), so the sizing tracks the closing line but results have not. This is the stake shutoff lead (#10) in
+  units; evidence added there. No change proposed.
+- **All games vs the close (241):** totals miss 13.56 vs close 13.59 (gap -0.03; backtest +0.68, last week +0.14);
+  margins 10.21 vs 10.20 (gap +0.01; backtest +0.18). Third week of four at or near zero. Games finished +1.59 points
+  over the closing total.
+- **Outside the backtest range** (spread segment rows in the review include band B's 42 plays):
+  - Spreads under 7 points 48.2% (56 plays, -2.99u); season 50.4%, -13.56u on 399 (lead #8). Underdogs 50.7% (73).
+  - Totals edge 4+ 9-10 (47.4%, -1.88u, move +1.53), a second weak week; season 59.6%, +75.42u on 349. Edge 3-4 went
+    31-22 (+4.51u); season 52.2%, -3.26u on 517. Lead #13 updated.
+  - Plays posted under 6 hours before tip 4-6 (-3.41u, move +0.15). Small sample.
+  - DraftKings 8-12 (-3.72u, move +1.20; season 53.8%, +10.47u on 359). BetMGM 7-2 (+3.03u; season still 44.1%,
+    -20.28u on 127, lead #12).
+- **Inside range:** spread favorites 59.2% (49); Overs 56.0%, Unders 54.5%; plays posted 18+ hours before tip 56.9%
+  on 167 (+10.45u). Plays posted 6-18 hours went 7-5 (+1.80u; season 48.1%, -15.49u on 243, lead #9).
+- **Ops:** the morning shadow fell back on all 504 decisions (no Barttorvik daily file; Dec 15 box scores a day late).
+  Reconciliation: the review's season line (841-697, +75.91u) comes from tracker.load("v1"), which leaves out 31 main
+  plays from Nov 1-2 (19-12, +5.28u); the week matches the bet log exactly. The bet log is the official record.
+- **New leads:** none; #10 and #13 updated.
+
 ## 2026-12-14: weekly review (Dec 7-13)
 
 - **Main 71-82, -25.88u staked, line move +1.28** (backtest +0.95; last week +1.73), the worst week of the season.
