@@ -1992,3 +1992,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-21|401906874|total|over,2026-12-21,401906874,total,Over 149,over,251,2504,Texas,Prairie View A&M,149.0,149.0,-105.0,Fanatics,3.53,152.53,0.73,yes,2026-12-21T00:31:47+00:00,,,,,,,,open,
 2026-12-21|401925093|spread|home,2026-12-21,401925093,spread,Texas A&M-Corpus Christi +1,home,357,2617,Texas A&M-Corpus Christi,Stephen F. Austin,1.0,1.0,-115.0,Fanatics,2.79,1.79,0.67,yes,2026-12-21T00:31:47+00:00,,,,,,,,open,
 2026-12-21|401925093|total|under,2026-12-21,401925093,total,Under 146.5,under,357,2617,Texas A&M-Corpus Christi,Stephen F. Austin,146.5,146.5,-110.0,Fanatics,3.56,142.94,0.73,yes,2026-12-21T00:31:47+00:00,,,,,,,,open,
+2026-12-21|401917958|total|under,2026-12-21,401917958,total,Under 160.5,under,2046,288,Austin Peay,Lipscomb,160.5,160.5,-110.0,DraftKings,3.28,157.22,0.73,yes,2026-12-21T01:47:01+00:00,,,,,,,,open,

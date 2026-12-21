@@ -1608,3 +1608,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-21|401906874|total|over,2026-12-21,total,Over 149,149.0,-105.0,3.53,0.73,,,True,-0.5,4.03,True,,,,,148.5,-0.5
 2026-12-21|401925093|spread|home,2026-12-21,spread,Texas A&M-Corpus Christi +1,1.0,-115.0,2.79,0.67,,,True,0.0,2.79,True,,,,,1.0,0.0
 2026-12-21|401925093|total|under,2026-12-21,total,Under 146.5,146.5,-110.0,3.56,0.73,,,True,0.0,3.56,True,,,,,146.5,0.0
+2026-12-21|401917958|total|under,2026-12-21,total,Under 160.5,160.5,-110.0,3.28,0.73,,,True,0.5,2.78,True,160.5,0.0,,,160.0,0.5
