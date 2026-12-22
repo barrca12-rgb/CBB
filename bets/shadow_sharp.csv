@@ -1668,3 +1668,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-22|401925635|spread|home,2026-12-22,spread,James Madison -17.5,-17.5,-107.0,2.82,0.62,,,True,1.5,1.32,False,-18.5,1.0,,,-19.0,1.5
 2026-12-22|401916295|total|under,2026-12-22,total,Under 154.5,154.5,-105.0,3.87,0.78,,,True,2.0,1.87,False,152.5,2.0,,,154.0,0.5
 2026-12-22|401925666|spread|away,2026-12-22,spread,Alabama State +20.5,20.5,-114.0,4.74,1.24,,,True,1.0,3.74,True,,,,,-19.5,1.0
+2026-12-22|401925666|total|over,2026-12-22,total,Over 136.5,136.5,-109.0,4.49,1.17,,,True,0.0,4.49,True,,,,,136.5,0.0
