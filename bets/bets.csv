@@ -2026,3 +2026,6 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401919000|spread|away|bandB,2026-12-22,401919000,spread,South Florida -1.5,away,232,58,Charleston,South Florida,-1.5,-1.5,-115.0,theScore Bet,2.09,-3.59,0.5,yes,2026-12-21T23:04:01+00:00,,,,,,,,open,bandB
 2026-12-22|401911063|spread|away|bandB,2026-12-22,401911063,spread,Central Michigan +29.5,away,8,2117,Arkansas,Central Michigan,29.5,29.5,-115.0,theScore Bet,2.17,27.33,0.5,yes,2026-12-21T23:04:01+00:00,,,,,,,,open,bandB
 2026-12-21|401922244|total|over,2026-12-21,401922244,total,Over 147.5,over,56,2627,Stetson,Tarleton State,147.5,147.5,-105.0,DraftKings,3.2,150.7,0.73,yes,2026-12-21T23:23:04+00:00,,,,,,,,open,
+2026-12-21|401919038|total|over,2026-12-21,401919038,total,Over 144.5,over,2724,55,Wichita State,Jacksonville State,144.5,144.5,-109.0,DraftKings,3.96,148.46,0.73,yes,2026-12-21T23:51:14+00:00,,,,,,,,open,
+2026-12-22|401909769|spread|home,2026-12-22,401909769,spread,Colorado -17.5,home,38,155,Colorado,North Dakota,-17.5,-17.5,100.0,BetRivers,2.76,20.26,0.65,yes,2026-12-21T23:53:26+00:00,,,,,,,,open,
+2026-12-22|401929376|total|over,2026-12-22,401929376,total,Over 147.5,over,145,2572,Ole Miss,Southern Miss,147.5,147.5,-113.0,BetRivers,3.8,151.3,0.73,yes,2026-12-21T23:53:26+00:00,,,,,,,,open,
