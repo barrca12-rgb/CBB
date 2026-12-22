@@ -2030,3 +2030,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401909769|spread|home,2026-12-22,401909769,spread,Colorado -17.5,home,38,155,Colorado,North Dakota,-17.5,-17.5,100.0,BetRivers,2.76,20.26,0.65,yes,2026-12-21T23:53:26+00:00,,,,,,,,open,
 2026-12-22|401929376|total|over,2026-12-22,401929376,total,Over 147.5,over,145,2572,Ole Miss,Southern Miss,147.5,147.5,-113.0,BetRivers,3.8,151.3,0.73,yes,2026-12-21T23:53:26+00:00,,,,,,,,open,
 2026-12-22|401921762|total|under,2026-12-22,401921762,total,Under 148.5,under,254,253,Utah,Southern Utah,148.5,148.5,-105.0,theScore Bet,3.07,145.43,0.73,yes,2026-12-22T00:04:32+00:00,,,,,,,,open,
+2026-12-21|401920823|total|over,2026-12-21,401920823,total,Over 133.5,over,2466,2545,Northwestern State,SE Louisiana,133.5,133.5,-105.0,BetMGM,3.04,136.54,0.73,yes,2026-12-22T00:22:03+00:00,,,,,,,,open,
+2026-12-22|401911478|total|over,2026-12-22,401911478,total,Over 150.5,over,23,28,San José State,UC San Diego,150.5,150.5,-110.0,theScore Bet,3.05,153.55,0.73,yes,2026-12-22T00:24:12+00:00,,,,,,,,open,
