@@ -2030,7 +2030,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401909769|spread|home,2026-12-22,401909769,spread,Colorado -17.5,home,38,155,Colorado,North Dakota,-17.5,-17.5,100.0,BetRivers,2.76,20.26,0.65,yes,2026-12-21T23:53:26+00:00,,,,,,,,open,
 2026-12-22|401929376|total|over,2026-12-22,401929376,total,Over 147.5,over,145,2572,Ole Miss,Southern Miss,147.5,147.5,-113.0,BetRivers,3.8,151.3,0.73,yes,2026-12-21T23:53:26+00:00,,,,,,,,open,
 2026-12-22|401921762|total|under,2026-12-22,401921762,total,Under 148.5,under,254,253,Utah,Southern Utah,148.5,148.5,-105.0,theScore Bet,3.07,145.43,0.73,yes,2026-12-22T00:04:32+00:00,,,,,,,,open,
-2026-12-21|401920823|total|over,2026-12-21,401920823,total,Over 133.5,over,2466,2545,Northwestern State,SE Louisiana,133.5,133.5,-105.0,BetMGM,3.04,136.54,0.73,yes,2026-12-22T00:22:03+00:00,,,,,,,,open,
+2026-12-21|401920823|total|over,2026-12-21,401920823,total,Over 133.5,over,2466,2545,Northwestern State,SE Louisiana,133.5,133.5,-105.0,BetMGM,3.04,136.54,0.73,yes,2026-12-22T00:22:03+00:00,133.5,0.0,0.0,81.0,55.0,W,0.695,settled,
 2026-12-22|401911478|total|over,2026-12-22,401911478,total,Over 150.5,over,23,28,San José State,UC San Diego,150.5,150.5,-110.0,theScore Bet,3.05,153.55,0.73,yes,2026-12-22T00:24:12+00:00,,,,,,,,open,
 2026-12-22|401922520|spread|home,2026-12-22,401922520,spread,Valparaiso -8.5,home,2674,339,Valparaiso,Evansville,-8.5,-8.5,-120.0,FanDuel,2.92,11.42,0.62,yes,2026-12-22T01:20:01+00:00,,,,,,,,open,
 2026-12-22|401917586|spread|home,2026-12-22,401917586,spread,Sacramento State +2.5,home,16,279,Sacramento State,Pacific,2.5,2.5,-110.0,theScore Bet,3.13,0.63,0.62,yes,2026-12-22T01:20:01+00:00,,,,,,,,open,
@@ -2050,3 +2050,6 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401911354|total|over,2026-12-22,401911354,total,Over 149.5,over,2253,2378,Grand Canyon,UMBC,149.5,149.5,-110.0,Fanatics,5.84,155.34,1.48,yes,2026-12-22T02:28:48+00:00,,,,,,,,open,
 2026-12-22|401911387|spread|home|bandB,2026-12-22,401911387,spread,IU Indianapolis -2.5,home,85,2127,IU Indianapolis,Charleston Southern,-2.5,-2.5,-118.0,BetMGM,2.4,4.9,0.5,yes,2026-12-22T02:29:27+00:00,,,,,,,,open,bandB
 2026-12-22|401916323|spread|home|bandB,2026-12-22,401916323,spread,Ohio State -33,home,194,2400,Ohio State,Mississippi Valley State,-33.0,-33.0,-110.0,Fanatics,2.08,35.08,0.5,yes,2026-12-22T02:29:27+00:00,,,,,,,,open,bandB
+2026-12-22|401918990|spread|home,2026-12-22,401918990,spread,Memphis -15.5,home,235,2031,Memphis,Little Rock,-15.5,-15.5,100.0,BetRivers,2.85,18.35,0.61,yes,2026-12-22T02:42:43+00:00,,,,,,,,open,
+2026-12-22|401920804|spread|away,2026-12-22,401920804,spread,Lehigh +31.5,away,2,2329,Auburn,Lehigh,31.5,31.5,-110.0,Caesars,2.51,28.99,0.61,yes,2026-12-22T02:42:43+00:00,,,,,,,,open,
+2026-12-22|401920804|total|over,2026-12-22,401920804,total,Over 145.5,over,2,2329,Auburn,Lehigh,145.5,145.5,-115.0,Caesars,3.27,148.77,0.76,yes,2026-12-22T02:42:43+00:00,,,,,,,,open,
