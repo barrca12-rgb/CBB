@@ -2059,7 +2059,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401925903|spread|home,2026-12-22,401925903,spread,Drexel -8,home,2182,2450,Drexel,Norfolk State,-8.0,-8.0,-110.0,Caesars,3.36,11.36,0.62,yes,2026-12-22T03:27:24+00:00,,,,,,,,open,
 2026-12-22|401919054|spread|away,2026-12-22,401919054,spread,Houston Christian +24.5,away,2628,2277,TCU,Houston Christian,24.5,24.5,-108.0,DraftKings,3.99,20.51,0.93,yes,2026-12-22T03:27:24+00:00,,,,,,,,open,
 2026-12-22|401919054|total|over,2026-12-22,401919054,total,Over 147.5,over,2628,2277,TCU,Houston Christian,147.5,147.5,-110.0,Fanatics,3.22,150.72,0.77,yes,2026-12-22T03:27:24+00:00,,,,,,,,open,
-2026-12-22|401909736|spread|home,2026-12-22,401909736,spread,Wake Forest -15.5,home,154,2506,Wake Forest,Presbyterian,-15.5,-15.5,100.0,BetRivers,2.88,18.38,0.62,yes,2026-12-22T04:01:43+00:00,,,,,,,,open,
+2026-12-22|401909736|spread|home,2026-12-22,401909736,spread,Wake Forest -15.5,home,154,2506,Wake Forest,Presbyterian,-15.5,-15.5,100.0,BetRivers,2.88,18.38,0.62,yes,2026-12-22T04:01:43+00:00,-17.5,2.0,0.06999712412436032,94.0,76.0,W,0.62,settled,
 2026-12-22|401925635|spread|home,2026-12-22,401925635,spread,James Madison -17.5,home,256,2154,James Madison,Coppin State,-17.5,-17.5,-107.0,BetRivers,2.82,20.32,0.62,yes,2026-12-22T04:27:51+00:00,-19.5,2.0,0.06999712412436032,70.0,57.0,L,-0.62,settled,
 2026-12-22|401916295|total|under,2026-12-22,401916295,total,Under 154.5,under,84,161,Indiana,Fairleigh Dickinson,154.5,154.5,-105.0,BetMGM,3.87,150.63,0.78,yes,2026-12-22T04:27:51+00:00,,,,,,,,open,
 2026-12-22|401925666|spread|away,2026-12-22,401925666,spread,Alabama State +20.5,away,62,2011,Hawai'i,Alabama State,20.5,20.5,-114.0,DraftKings,4.74,15.76,1.24,yes,2026-12-22T04:27:51+00:00,,,,,,,,open,
@@ -2073,7 +2073,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-23|401929173|total|under,2026-12-23,401929173,total,Under 164.5,under,68,167,Boise State,New Mexico,164.5,164.5,-110.0,FanDuel,5.0,159.5,1.58,yes,2026-12-22T17:26:47+00:00,,,,,,,,open,
 2026-12-23|401920576|total|over,2026-12-23,401920576,total,Over 143.5,over,2086,269,Butler,Marquette,143.5,143.5,-115.0,FanDuel,4.01,147.51,1.19,yes,2026-12-22T17:26:47+00:00,,,,,,,,open,
 2026-12-23|401920576|spread|away|bandB,2026-12-23,401920576,spread,Marquette -6.5,away,2086,269,Butler,Marquette,-6.5,-6.5,-110.0,FanDuel,2.21,-8.71,0.5,yes,2026-12-22T17:27:09+00:00,,,,,,,,open,bandB
-2026-12-22|401909736|total|under,2026-12-22,401909736,total,Under 148.5,under,154,2506,Wake Forest,Presbyterian,148.5,148.5,-109.0,BetRivers,3.49,145.01,0.83,yes,2026-12-22T20:03:56+00:00,,,,,,,,open,
+2026-12-22|401909736|total|under,2026-12-22,401909736,total,Under 148.5,under,154,2506,Wake Forest,Presbyterian,148.5,148.5,-109.0,BetRivers,3.49,145.01,0.83,yes,2026-12-22T20:03:56+00:00,146.5,2.0,0.048238488214981334,94.0,76.0,L,-0.83,settled,
 2026-12-23|401920577|spread|home,2026-12-23,401920577,spread,Seton Hall +8.5,home,2550,2599,Seton Hall,St. John's,8.5,8.5,-115.0,theScore Bet,2.69,-5.81,0.61,yes,2026-12-22T20:18:14+00:00,,,,,,,,open,
 2026-12-23|401928827|spread|home,2026-12-23,401928827,spread,Robert Morris +7.5,home,2523,195,Robert Morris,Ohio,7.5,7.5,-120.0,FanDuel,3.31,-4.19,0.61,yes,2026-12-22T20:49:10+00:00,,,,,,,,open,
 2026-12-23|401921738|total|under,2026-12-23,401921738,total,Under 149.5,under,9,70,Arizona State,Idaho,149.5,149.5,-110.0,FanDuel,4.51,144.99,1.22,yes,2026-12-22T20:49:10+00:00,,,,,,,,open,
