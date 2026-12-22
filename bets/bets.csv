@@ -2054,8 +2054,8 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401920804|spread|away,2026-12-22,401920804,spread,Lehigh +31.5,away,2,2329,Auburn,Lehigh,31.5,31.5,-110.0,Caesars,2.51,28.99,0.61,yes,2026-12-22T02:42:43+00:00,,,,,,,,open,
 2026-12-22|401920804|total|over,2026-12-22,401920804,total,Over 145.5,over,2,2329,Auburn,Lehigh,145.5,145.5,-115.0,Caesars,3.27,148.77,0.76,yes,2026-12-22T02:42:43+00:00,,,,,,,,open,
 2026-12-22|401925903|total|over,2026-12-22,401925903,total,Over 136.5,over,2182,2450,Drexel,Norfolk State,136.5,136.5,-110.0,Caesars,3.5,140.0,0.79,yes,2026-12-22T03:05:17+00:00,,,,,,,,open,
-2026-12-22|401918965|spread|away,2026-12-22,401918965,spread,Alabama A&M +29.5,away,152,2010,NC State,Alabama A&M,29.5,29.5,-115.0,Caesars,2.57,26.93,0.62,yes,2026-12-22T03:27:24+00:00,,,,,,,,open,
-2026-12-22|401918965|total|over,2026-12-22,401918965,total,Over 142.5,over,152,2010,NC State,Alabama A&M,142.5,142.5,-110.0,Caesars,5.39,147.89,1.54,yes,2026-12-22T03:27:24+00:00,,,,,,,,open,
+2026-12-22|401918965|spread|away,2026-12-22,401918965,spread,Alabama A&M +29.5,away,152,2010,NC State,Alabama A&M,29.5,29.5,-115.0,Caesars,2.57,26.93,0.62,yes,2026-12-22T03:27:24+00:00,29.0,0.5,0.01758434989146518,88.0,42.0,L,-0.62,settled,
+2026-12-22|401918965|total|over,2026-12-22,401918965,total,Over 142.5,over,152,2010,NC State,Alabama A&M,142.5,142.5,-110.0,Caesars,5.39,147.89,1.54,yes,2026-12-22T03:27:24+00:00,143.0,0.5,0.012087310074144986,88.0,42.0,L,-1.54,settled,
 2026-12-22|401925903|spread|home,2026-12-22,401925903,spread,Drexel -8,home,2182,2450,Drexel,Norfolk State,-8.0,-8.0,-110.0,Caesars,3.36,11.36,0.62,yes,2026-12-22T03:27:24+00:00,,,,,,,,open,
 2026-12-22|401919054|spread|away,2026-12-22,401919054,spread,Houston Christian +24.5,away,2628,2277,TCU,Houston Christian,24.5,24.5,-108.0,DraftKings,3.99,20.51,0.93,yes,2026-12-22T03:27:24+00:00,,,,,,,,open,
 2026-12-22|401919054|total|over,2026-12-22,401919054,total,Over 147.5,over,2628,2277,TCU,Houston Christian,147.5,147.5,-110.0,Fanatics,3.22,150.72,0.77,yes,2026-12-22T03:27:24+00:00,,,,,,,,open,
@@ -2074,3 +2074,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-23|401920576|total|over,2026-12-23,401920576,total,Over 143.5,over,2086,269,Butler,Marquette,143.5,143.5,-115.0,FanDuel,4.01,147.51,1.19,yes,2026-12-22T17:26:47+00:00,,,,,,,,open,
 2026-12-23|401920576|spread|away|bandB,2026-12-23,401920576,spread,Marquette -6.5,away,2086,269,Butler,Marquette,-6.5,-6.5,-110.0,FanDuel,2.21,-8.71,0.5,yes,2026-12-22T17:27:09+00:00,,,,,,,,open,bandB
 2026-12-22|401909736|total|under,2026-12-22,401909736,total,Under 148.5,under,154,2506,Wake Forest,Presbyterian,148.5,148.5,-109.0,BetRivers,3.49,145.01,0.83,yes,2026-12-22T20:03:56+00:00,,,,,,,,open,
+2026-12-23|401920577|spread|home,2026-12-23,401920577,spread,Seton Hall +8.5,home,2550,2599,Seton Hall,St. John's,8.5,8.5,-115.0,theScore Bet,2.69,-5.81,0.61,yes,2026-12-22T20:18:14+00:00,,,,,,,,open,
