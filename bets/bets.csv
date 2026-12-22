@@ -1998,7 +1998,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-21|401932059|total|under,2026-12-21,401932059,total,Under 142.5,under,2638,2309,UTEP,Kent State,142.5,142.5,-110.0,FanDuel,3.72,138.78,0.72,yes,2026-12-21T13:22:12+00:00,141.5,1.0,0.024163526633169896,61.0,65.0,W,0.655,settled,
 2026-12-21|401932058|total|over,2026-12-21,401932058,total,Over 140.5,over,47,2437,Howard,Omaha,140.5,140.5,-110.0,theScore Bet,3.02,143.52,0.72,yes,2026-12-21T14:26:57+00:00,143.5,3.0,0.07213729233996413,68.0,63.0,L,-0.72,settled,
 2026-12-22|401919013|total|over,2026-12-22,401919013,total,Over 151,over,2655,98,Tulane,Western Kentucky,151.0,151.0,-110.0,Fanatics,3.84,154.84,0.71,yes,2026-12-21T20:12:25+00:00,154.5,3.5,0.08399376431967964,88.0,93.0,W,0.645,settled,
-2026-12-22|401921807|total|over,2026-12-22,401921807,total,Over 155.5,over,96,2529,Kentucky,Sacred Heart,155.5,155.5,-115.0,theScore Bet,3.68,159.18,0.71,yes,2026-12-21T20:12:25+00:00,,,,,,,,open,
+2026-12-22|401921807|total|over,2026-12-22,401921807,total,Over 155.5,over,96,2529,Kentucky,Sacred Heart,155.5,155.5,-115.0,theScore Bet,3.68,159.18,0.71,yes,2026-12-21T20:12:25+00:00,166.5,11.0,0.2475074624530771,91.0,66.0,W,0.617,settled,
 2026-12-22|401925778|spread|home,2026-12-22,401925778,spread,Davidson -7.5,home,2166,2630,Davidson,UT Martin,-7.5,-7.5,-115.0,theScore Bet,3.16,10.66,0.68,yes,2026-12-21T20:12:25+00:00,,,,,,,,open,
 2026-12-22|401925778|total|under,2026-12-22,401925778,total,Under 138.5,under,2166,2630,Davidson,UT Martin,138.5,138.5,-115.0,theScore Bet,5.87,132.63,1.42,yes,2026-12-21T20:12:25+00:00,,,,,,,,open,
 2026-12-22|401925759|spread|home,2026-12-22,401925759,spread,Michigan State -26.5,home,127,2473,Michigan State,Oakland,-26.5,-26.5,-110.0,Caesars,2.61,29.11,0.68,yes,2026-12-21T20:12:25+00:00,,,,,,,,open,
@@ -2073,3 +2073,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-23|401929173|total|under,2026-12-23,401929173,total,Under 164.5,under,68,167,Boise State,New Mexico,164.5,164.5,-110.0,FanDuel,5.0,159.5,1.58,yes,2026-12-22T17:26:47+00:00,,,,,,,,open,
 2026-12-23|401920576|total|over,2026-12-23,401920576,total,Over 143.5,over,2086,269,Butler,Marquette,143.5,143.5,-115.0,FanDuel,4.01,147.51,1.19,yes,2026-12-22T17:26:47+00:00,,,,,,,,open,
 2026-12-23|401920576|spread|away|bandB,2026-12-23,401920576,spread,Marquette -6.5,away,2086,269,Butler,Marquette,-6.5,-6.5,-110.0,FanDuel,2.21,-8.71,0.5,yes,2026-12-22T17:27:09+00:00,,,,,,,,open,bandB
+2026-12-22|401909736|total|under,2026-12-22,401909736,total,Under 148.5,under,154,2506,Wake Forest,Presbyterian,148.5,148.5,-109.0,BetRivers,3.49,145.01,0.83,yes,2026-12-22T20:03:56+00:00,,,,,,,,open,
