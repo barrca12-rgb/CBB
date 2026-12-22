@@ -2065,3 +2065,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401925666|spread|away,2026-12-22,401925666,spread,Alabama State +20.5,away,62,2011,Hawai'i,Alabama State,20.5,20.5,-114.0,DraftKings,4.74,15.76,1.24,yes,2026-12-22T04:27:51+00:00,,,,,,,,open,
 2026-12-22|401925666|total|over,2026-12-22,401925666,total,Over 136.5,over,62,2011,Hawai'i,Alabama State,136.5,136.5,-109.0,DraftKings,4.49,140.99,1.17,yes,2026-12-22T04:39:17+00:00,,,,,,,,open,
 2026-12-22|401920314|total|under,2026-12-22,401920314,total,Under 166.5,under,59,2344,Georgia Tech,Longwood,166.5,166.5,-110.0,Fanatics,3.18,163.32,0.79,yes,2026-12-22T05:22:04+00:00,,,,,,,,open,
+2026-12-22|401919000|total|under,2026-12-22,401919000,total,Under 173,under,232,58,Charleston,South Florida,173.0,173.0,-110.0,Fanatics,3.0,170.0,0.79,yes,2026-12-22T05:32:37+00:00,,,,,,,,open,
