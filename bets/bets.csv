@@ -2084,3 +2084,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-23|401921738|spread|away,2026-12-23,401921738,spread,Idaho +22.5,away,9,70,Arizona State,Idaho,22.5,22.5,-109.0,DraftKings,3.49,19.01,0.63,yes,2026-12-22T21:19:03+00:00,,,,,,,,open,
 2026-12-22|401925759|total|over,2026-12-22,401925759,total,Over 144.5,over,127,2473,Michigan State,Oakland,144.5,144.5,-105.0,theScore Bet,7.39,151.89,1.6,yes,2026-12-22T22:05:00+00:00,,,,,,,,open,
 2026-12-22|401921164|total|over,2026-12-22,401921164,total,Over 143.5,over,2429,2448,Charlotte,North Carolina A&T,143.5,143.5,-110.0,theScore Bet,3.11,146.61,0.8,yes,2026-12-22T22:05:00+00:00,,,,,,,,open,
+2026-12-22|401920575|total|under,2026-12-22,401920575,total,Under 144.5,under,222,2507,Villanova,Providence,144.5,144.5,-105.0,FanDuel,3.07,141.43,0.8,yes,2026-12-22T22:40:11+00:00,,,,,,,,open,
