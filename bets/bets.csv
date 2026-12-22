@@ -2075,3 +2075,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-23|401920576|spread|away|bandB,2026-12-23,401920576,spread,Marquette -6.5,away,2086,269,Butler,Marquette,-6.5,-6.5,-110.0,FanDuel,2.21,-8.71,0.5,yes,2026-12-22T17:27:09+00:00,,,,,,,,open,bandB
 2026-12-22|401909736|total|under,2026-12-22,401909736,total,Under 148.5,under,154,2506,Wake Forest,Presbyterian,148.5,148.5,-109.0,BetRivers,3.49,145.01,0.83,yes,2026-12-22T20:03:56+00:00,,,,,,,,open,
 2026-12-23|401920577|spread|home,2026-12-23,401920577,spread,Seton Hall +8.5,home,2550,2599,Seton Hall,St. John's,8.5,8.5,-115.0,theScore Bet,2.69,-5.81,0.61,yes,2026-12-22T20:18:14+00:00,,,,,,,,open,
+2026-12-23|401928827|spread|home,2026-12-23,401928827,spread,Robert Morris +7.5,home,2523,195,Robert Morris,Ohio,7.5,7.5,-120.0,FanDuel,3.31,-4.19,0.61,yes,2026-12-22T20:49:10+00:00,,,,,,,,open,
+2026-12-23|401921738|total|under,2026-12-23,401921738,total,Under 149.5,under,9,70,Arizona State,Idaho,149.5,149.5,-110.0,FanDuel,4.51,144.99,1.22,yes,2026-12-22T20:49:10+00:00,,,,,,,,open,
+2026-12-23|401911194|spread|away|bandB,2026-12-23,401911194,spread,SE Louisiana +17,away,2168,2545,Dayton,SE Louisiana,17.0,17.0,-110.0,Fanatics,2.44,14.56,0.5,yes,2026-12-22T20:49:34+00:00,,,,,,,,open,bandB
+2026-12-23|401921738|spread|away|bandB,2026-12-23,401921738,spread,Idaho +21.5,away,9,70,Arizona State,Idaho,21.5,21.5,-110.0,Fanatics,2.49,19.01,0.5,yes,2026-12-22T20:49:34+00:00,,,,,,,,open,bandB
