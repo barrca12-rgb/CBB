@@ -2069,3 +2069,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401920314|spread|away|bandB,2026-12-22,401920314,spread,Longwood +10.5,away,59,2344,Georgia Tech,Longwood,10.5,10.5,-109.0,BetRivers,2.11,8.39,0.5,yes,2026-12-22T05:53:47+00:00,,,,,,,,open,bandB
 2026-12-22|401911833|total|over,2026-12-22,401911833,total,Over 149.5,over,2747,2717,Wofford,Western Carolina,149.5,149.5,-110.0,BetRivers,3.03,152.53,0.79,yes,2026-12-22T11:59:41+00:00,,,,,,,,open,
 2026-12-22|401911064|total|under,2026-12-22,401911064,total,Under 158.5,under,193,2750,Miami (OH),Wright State,158.5,158.5,-110.0,Fanatics,3.0,155.5,0.79,yes,2026-12-22T11:59:41+00:00,,,,,,,,open,
+2026-12-23|401920578|spread|home,2026-12-23,401920578,spread,UConn -13.5,home,41,46,UConn,Georgetown,-13.5,-13.5,-105.0,FanDuel,3.32,16.82,0.62,yes,2026-12-22T17:26:47+00:00,,,,,,,,open,
+2026-12-23|401929173|total|under,2026-12-23,401929173,total,Under 164.5,under,68,167,Boise State,New Mexico,164.5,164.5,-110.0,FanDuel,5.0,159.5,1.58,yes,2026-12-22T17:26:47+00:00,,,,,,,,open,
+2026-12-23|401920576|total|over,2026-12-23,401920576,total,Over 143.5,over,2086,269,Butler,Marquette,143.5,143.5,-115.0,FanDuel,4.01,147.51,1.19,yes,2026-12-22T17:26:47+00:00,,,,,,,,open,
+2026-12-23|401920576|spread|away|bandB,2026-12-23,401920576,spread,Marquette -6.5,away,2086,269,Butler,Marquette,-6.5,-6.5,-110.0,FanDuel,2.21,-8.71,0.5,yes,2026-12-22T17:27:09+00:00,,,,,,,,open,bandB
