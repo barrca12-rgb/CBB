@@ -1394,3 +1394,5 @@ first_seen,date,game_id,market,side,book,number,price,median_others,books,reason
 2026-12-22T04:38:44+00:00,2026-12-22,401921147,spread,-,BetMGM,-1.5,,1.5,4,off-market
 2026-12-22T04:54:12+00:00,2026-12-22,401921147,spread,-,DraftKings,1.5,,-1.5,5,off-market
 2026-12-22T05:21:44+00:00,2026-12-22,401925666,total,-,BetMGM,165.5,,135.5,4,off-market
+2026-12-22T05:43:26+00:00,2026-12-22,401924740,spread,-,DraftKings,1.5,,-1.5,7,off-market
+2026-12-22T05:43:26+00:00,2026-12-22,401921147,spread,-,theScore Bet,-1.5,,1.5,7,off-market
