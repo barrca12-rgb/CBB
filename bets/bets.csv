@@ -2048,7 +2048,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401921147|spread|home,2026-12-22,401921147,spread,Radford +1,home,2515,2210,Radford,Elon,1.0,1.0,-110.0,Fanatics,2.74,1.74,0.61,yes,2026-12-22T02:28:48+00:00,,,,,,,,open,
 2026-12-22|401911354|spread|home,2026-12-22,401911354,spread,Grand Canyon -25.5,home,2253,2378,Grand Canyon,UMBC,-25.5,-25.5,-110.0,Caesars,2.9,28.4,0.61,yes,2026-12-22T02:28:48+00:00,,,,,,,,open,
 2026-12-22|401911354|total|over,2026-12-22,401911354,total,Over 149.5,over,2253,2378,Grand Canyon,UMBC,149.5,149.5,-110.0,Fanatics,5.84,155.34,1.48,yes,2026-12-22T02:28:48+00:00,,,,,,,,open,
-2026-12-22|401911387|spread|home|bandB,2026-12-22,401911387,spread,IU Indianapolis -2.5,home,85,2127,IU Indianapolis,Charleston Southern,-2.5,-2.5,-118.0,BetMGM,2.4,4.9,0.5,yes,2026-12-22T02:29:27+00:00,,,,,,,,open,bandB
+2026-12-22|401911387|spread|home|bandB,2026-12-22,401911387,spread,IU Indianapolis -2.5,home,85,2127,IU Indianapolis,Charleston Southern,-2.5,-2.5,-118.0,BetMGM,2.4,4.9,0.5,yes,2026-12-22T02:29:27+00:00,-4.5,2.0,0.06999712412436032,98.0,78.0,W,0.424,settled,bandB
 2026-12-22|401916323|spread|home|bandB,2026-12-22,401916323,spread,Ohio State -33,home,194,2400,Ohio State,Mississippi Valley State,-33.0,-33.0,-110.0,Fanatics,2.08,35.08,0.5,yes,2026-12-22T02:29:27+00:00,,,,,,,,open,bandB
 2026-12-22|401918990|spread|home,2026-12-22,401918990,spread,Memphis -15.5,home,235,2031,Memphis,Little Rock,-15.5,-15.5,100.0,BetRivers,2.85,18.35,0.61,yes,2026-12-22T02:42:43+00:00,,,,,,,,open,
 2026-12-22|401920804|spread|away,2026-12-22,401920804,spread,Lehigh +31.5,away,2,2329,Auburn,Lehigh,31.5,31.5,-110.0,Caesars,2.51,28.99,0.61,yes,2026-12-22T02:42:43+00:00,,,,,,,,open,
