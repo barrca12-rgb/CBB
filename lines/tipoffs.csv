@@ -1462,3 +1462,9 @@ game_id,actual_tip,quality,reason,source,fetched_at
 401926073,,missing,no play-by-play,"espn play-by-play, earliest period-1 play at 20:00",2026-12-22T20:46:42+00:00
 401926133,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-22T20:46:42+00:00
 401929182,,missing,no play-by-play,"espn play-by-play, earliest period-1 play at 20:00",2026-12-22T20:46:42+00:00
+401909724,2026-12-22T21:02:02+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-22T21:03:42+00:00
+401909736,2026-12-22T21:01:28+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-22T21:03:42+00:00
+401916323,2026-12-22T21:01:52+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-22T21:03:42+00:00
+401921823,2026-12-22T21:01:13+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-22T21:03:42+00:00
+401925844,2026-12-22T21:03:14+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-22T21:03:42+00:00
+401929376,2026-12-22T21:02:05+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-22T21:03:42+00:00
