@@ -1385,3 +1385,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-21T22:39:32+00:00,2026-12-22,401919000,2026-12-23T00:00Z,232,58,Charleston,South Florida,spread,away,bandB,South Florida -1.5,-2.0,-110.0,Fanatics,2026-12-21T22:19:16+00:00,-1.5,-115.0,theScore Bet,0.5,20.3,1.59,2.09,-3.59
 2026-12-21T23:25:35+00:00,2026-12-22,401920575,2026-12-22T23:30Z,222,2507,Villanova,Providence,total,under,v1,Under 145.5,143.5,-107.0,DraftKings,2026-12-21T22:51:09+00:00,145.5,-105.0,Caesars,2.0,34.4,1.07,3.07,142.43
 2026-12-21T23:25:35+00:00,2026-12-22,401918990,2026-12-23T01:00Z,235,2031,Memphis,Little Rock,spread,home,v1,Memphis -15.5,-16.0,-115.0,Fanatics,2026-12-21T23:21:50+00:00,-15.5,-118.0,DraftKings,0.5,3.8,2.38,2.88,18.38
+2026-12-22T00:04:07+00:00,2026-12-22,401911478,2026-12-23T00:30Z,23,28,San José State,UC San Diego,total,over,v1,Over 150.5,151.5,-110.0,Fanatics,2026-12-21T23:21:50+00:00,150.5,-110.0,theScore Bet,1.0,42.3,2.05,3.05,153.55
