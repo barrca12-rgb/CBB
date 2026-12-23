@@ -2079,7 +2079,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-23|401921738|total|under,2026-12-23,401921738,total,Under 149.5,under,9,70,Arizona State,Idaho,149.5,149.5,-110.0,FanDuel,4.51,144.99,1.22,yes,2026-12-22T20:49:10+00:00,,,,,,,,open,
 2026-12-23|401911194|spread|away|bandB,2026-12-23,401911194,spread,SE Louisiana +17,away,2168,2545,Dayton,SE Louisiana,17.0,17.0,-110.0,Fanatics,2.44,14.56,0.5,yes,2026-12-22T20:49:34+00:00,,,,,,,,open,bandB
 2026-12-23|401921738|spread|away|bandB,2026-12-23,401921738,spread,Idaho +21.5,away,9,70,Arizona State,Idaho,21.5,21.5,-110.0,Fanatics,2.49,19.01,0.5,yes,2026-12-22T20:49:34+00:00,,,,,,,,open,bandB
-2026-12-23|401920874|spread|home,2026-12-23,401920874,spread,Wagner -1.5,home,2681,2885,Wagner,NJIT,-1.5,-1.5,-115.0,theScore Bet,2.92,4.42,0.61,yes,2026-12-22T21:03:42+00:00,,,,,,,,open,
+2026-12-23|401920874|spread|home,2026-12-23,401920874,spread,Wagner -1.5,home,2681,2885,Wagner,NJIT,-1.5,-1.5,-115.0,theScore Bet,2.92,4.42,0.61,yes,2026-12-22T21:03:42+00:00,-4.5,3.0,0.10432203080282465,71.0,69.0,W,0.53,settled,
 2026-12-23|401911194|spread|away,2026-12-23,401911194,spread,SE Louisiana +17.5,away,2168,2545,Dayton,SE Louisiana,17.5,17.5,-115.0,theScore Bet,2.94,14.56,0.61,yes,2026-12-22T21:03:42+00:00,,,,,,,,open,
 2026-12-23|401921738|spread|away,2026-12-23,401921738,spread,Idaho +22.5,away,9,70,Arizona State,Idaho,22.5,22.5,-109.0,DraftKings,3.49,19.01,0.63,yes,2026-12-22T21:19:03+00:00,,,,,,,,open,
 2026-12-22|401925759|total|over,2026-12-22,401925759,total,Over 144.5,over,127,2473,Michigan State,Oakland,144.5,144.5,-105.0,theScore Bet,7.39,151.89,1.6,yes,2026-12-22T22:05:00+00:00,145.5,1.0,0.024163526633169896,100.0,57.0,W,1.524,settled,
