@@ -1,1 +1,1 @@
-2026-12-23 03:11 UTC  events 0  book-game rows 70 (0 SGO, 70 The Odds API)  unmatched teams: none  The Odds API credits left: 84375
+2026-12-23 03:20 UTC  events 0  book-game rows 70 (0 SGO, 70 The Odds API)  unmatched teams: none  The Odds API credits left: 84372
