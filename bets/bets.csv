@@ -2086,3 +2086,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-22|401921164|total|over,2026-12-22,401921164,total,Over 143.5,over,2429,2448,Charlotte,North Carolina A&T,143.5,143.5,-110.0,theScore Bet,3.11,146.61,0.8,yes,2026-12-22T22:05:00+00:00,,,,,,,,open,
 2026-12-22|401920575|total|under,2026-12-22,401920575,total,Under 144.5,under,222,2507,Villanova,Providence,144.5,144.5,-105.0,FanDuel,3.07,141.43,0.8,yes,2026-12-22T22:40:11+00:00,,,,,,,,open,
 2026-12-22|401921147|total|over,2026-12-22,401921147,total,Over 143.5,over,2515,2210,Radford,Elon,143.5,143.5,-105.0,Fanatics,3.7,147.2,0.78,yes,2026-12-22T23:02:38+00:00,,,,,,,,open,
+2026-12-23|401929173|spread|home|bandB,2026-12-23,401929173,spread,Boise State +3.5,home,68,167,Boise State,New Mexico,3.5,3.5,-115.0,theScore Bet,2.4,-1.1,0.5,yes,2026-12-23T00:12:30+00:00,,,,,,,,open,bandB
