@@ -167,6 +167,15 @@ def slate(day: pd.Timestamp) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def has_rated_game(games: pd.DataFrame) -> bool:
+    """True when the slate has at least one game between two teams in the D-I team list. A day with only D-I vs
+    non-D-I games (Dec 27, 2026) leaves project() with no rows, and projection.rest_days fails on an empty table."""
+    if not len(games):
+        return False
+    ids = set(teams.load()["espn_id"])
+    return bool((games["home_id"].isin(ids) & games["away_id"].isin(ids)).any())
+
+
 def load_box_scores(season: int, day, schedule: pd.DataFrame | None, refresh: bool = False):
     """(games, team games) for the stage-1 ratings, or (None, None). Before the season's first game no box scores is
     expected. After it: a failed download falls back to the last downloaded copy (valid input, printed); with no valid
@@ -768,12 +777,12 @@ def main():
     games = slate(day)
     if a.auto and not a.date:   # off day (or preseason): show the next day with games, up to two weeks out
         for _ in range(14):
-            if len(games):
+            if has_rated_game(games):
                 break
             day += pd.Timedelta(days=1)
             games = slate(day)
-    if not len(games):
-        print(f"No games on {day:%Y-%m-%d}.")
+    if not has_rated_game(games):   # e.g. only D-I vs non-D-I games (Dec 27): nothing the model can rate
+        print(f"No games between rated teams on {day:%Y-%m-%d}.")
         return
     if a.replay:
         build(day, games, None, replay=True)
@@ -810,7 +819,7 @@ def main():
             except Exception as e:
                 print(f"Schedule for {d:%Y-%m-%d} unavailable ({e}); skipped this run.")
                 continue
-            if len(later):
+            if has_rated_game(later):
                 try:   # a coming day's card must never fail the run: today's card, bets and alerts are already built
                     build(d, later, lines, current=False)
                 except Exception as e:

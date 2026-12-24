@@ -1587,3 +1587,19 @@ f6788be4a6f10c477f9d383688173547c4247c8ca2706d75bf69428ba559da94  data/team_alia
 ```
 f7de25dabbdae4a5cdc65c8a25cdbeba0ed379e6a92731a4f368e29d63b0e04f  cbb/run_day.py
 ```
+
+## 2026-12-24: skip days with no game between rated teams (operational, non-picking; Chad asked to fix the runs)
+
+- **Why:** every card run from Dec 24 03:20 UTC (22:20 ET Dec 23) failed. After 8 pm ET the auto mode skipped the
+  empty Dec 24-26 and stopped at Dec 27, whose four games are all D-I vs non-D-I (Duquesne-Cleary, Saint Louis-Missouri
+  Baptist, Sam Houston-Our Lady of the Lake, George Mason-McDaniel). project() filters those out, and
+  projection.rest_days raised on the empty table. The Dec 20 fix only covered the week-ahead loop.
+- **Change (`cbb/run_day.py`):** new `has_rated_game`: a day counts only if at least one game is between two teams in
+  the D-I team list. Used when picking the card day in auto mode and in the week-ahead loop. Tonight the card opens on
+  Dec 28 (11 rated games).
+- **Effect:** projections, picks, thresholds and stakes unchanged; games with a non-D-I team were never rated or bet.
+- **New fingerprint:**
+
+```
+c9606ca5cf9b96f54e7296b29235d2d81d81cf0f9d035d93717f8ac65b371713  cbb/run_day.py
+```

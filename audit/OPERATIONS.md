@@ -353,3 +353,15 @@ The proposed 15-unit daily cap and any staking change are not part of this work.
   Today's card is built before the loop and is not covered by this. No change to projections, picks, thresholds or
   stakes. MODEL_FREEZE.md (Dec 20) has the new `cbb/run_day.py` fingerprint.
 
+## 2026-12-24: card runs failed overnight on the same Dec 27 slate, this time as the card day
+
+- Every card run from Dec 24 03:20 UTC (22:20 ET Dec 23) failed in "Build the card with live lines" with the same
+  "No objects to concatenate". After 8 pm ET, auto mode moves to tomorrow and skips days with no games: Dec 24-26
+  have none, so it stopped at Dec 27 and built it as today's card, outside the Dec 20 guard. ESPN lists four Dec 27
+  games, all D-I vs non-D-I (Duquesne-Cleary, Saint Louis-Missouri Baptist, Sam Houston-Our Lady of the Lake, George
+  Mason-McDaniel), so project() keeps none. The "Live results refresh" runs after each failed card run show as
+  cancelled.
+- `run_day.has_rated_game`: a day counts as a game day only with at least one game between two teams in the D-I team
+  list; used for the card day and the week-ahead loop. Checked here: Dec 24 and Dec 27 False, Dec 28 True; project()
+  on Dec 28 returns 11 games. No change to projections, picks, thresholds or stakes. MODEL_FREEZE.md (Dec 24).
+
