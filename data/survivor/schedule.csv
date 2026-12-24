@@ -2754,8 +2754,8 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401917589,2026-12-23T23:00Z,204,2541,Oregon State,Santa Clara,True,post,True,2541.0,False,2026-12-23
 401920863,2026-12-24T00:00Z,276,2706,Marshall,WVU Tech,False,post,True,276.0,False,2026-12-23
 401911194,2026-12-24T00:00Z,2168,2545,Dayton,SE Louisiana,False,post,True,2168.0,False,2026-12-23
-401920577,2026-12-24T01:00Z,2550,2599,Seton Hall,St. John's,False,in,False,,False,2026-12-23
-401921738,2026-12-24T01:00Z,9,70,Arizona State,Idaho,False,in,False,,False,2026-12-23
+401920577,2026-12-24T01:00Z,2550,2599,Seton Hall,St. John's,False,post,True,2599.0,False,2026-12-23
+401921738,2026-12-24T01:00Z,9,70,Arizona State,Idaho,False,post,True,9.0,False,2026-12-23
 401925784,2026-12-27T19:00Z,2184,128438,Duquesne,Cleary University,False,pre,False,,False,2026-12-27
 401911260,2026-12-27T20:00Z,139,2880,Saint Louis,Missouri Baptist,False,pre,False,,False,2026-12-27
 401928799,2026-12-27T20:30Z,2534,3158,Sam Houston,Our Lady of the Lake,False,pre,False,,False,2026-12-27
@@ -2815,8 +2815,8 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401921092,2026-12-29T23:00Z,2378,2154,UMBC,Coppin State,False,pre,False,,False,2026-12-29
 401918093,2026-12-29T23:00Z,52,183,Florida State,Syracuse,False,pre,False,,False,2026-12-29
 401911318,2026-12-29T23:00Z,225,311,Brown,Maine,False,pre,False,,False,2026-12-29
+401911285,2026-12-29T23:00Z,2066,2374,Binghamton,Marywood,False,pre,False,,False,2026-12-29
 401911065,2026-12-29T23:00Z,189,486,Bowling Green,Aquinas,False,pre,False,,False,2026-12-29
-401911285,2026-12-29T23:07Z,2066,2374,Binghamton,Marywood,False,pre,False,,False,2026-12-29
 401925070,2026-12-29T23:30Z,2447,128256,Nicholls,College of Biblical Studies,False,pre,False,,False,2026-12-29
 401923321,2026-12-29T23:30Z,399,171,UAlbany,Columbia,False,pre,False,,False,2026-12-29
 401916302,2026-12-29T23:30Z,120,2515,Maryland,Radford,False,pre,False,,False,2026-12-29
@@ -3330,10 +3330,10 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401911320,2027-01-09T00:00Z,225,219,Brown,Pennsylvania,False,pre,False,,False,2027-01-08
 401911085,2027-01-09T00:00Z,2649,2084,Toledo,Buffalo,False,pre,False,,False,2027-01-08
 401911081,2027-01-09T00:00Z,2006,193,Akron,Miami (OH),False,pre,False,,False,2027-01-08
-401922537,2027-01-09T01:00Z,2674,82,Valparaiso,UIC,False,pre,False,,False,2027-01-08
 401922536,2027-01-09T01:00Z,2057,2287,Belmont,Illinois State,False,pre,False,,False,2027-01-08
 401921907,2027-01-09T01:00Z,130,2509,Michigan,Purdue,False,pre,False,,False,2027-01-08
 401927649,2027-01-09T02:00Z,2724,5,Wichita State,UAB,False,pre,False,,False,2027-01-08
+401922537,2027-01-09T02:00Z,2674,82,Valparaiso,UIC,False,pre,False,,False,2027-01-08
 401911424,2027-01-09T02:00Z,2440,62,Nevada,Hawai'i,False,pre,False,,False,2027-01-08
 401928402,2027-01-09T05:00Z,2029,2640,Arkansas-Pine Bluff,Texas Southern,False,pre,False,,False,2027-01-09
 401928365,2027-01-09T05:00Z,2582,50,Southern,Florida A&M,False,pre,False,,False,2027-01-09
