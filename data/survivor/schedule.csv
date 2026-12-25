@@ -3238,9 +3238,9 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401919226,2027-01-07T00:00Z,2750,85,Wright State,IU Indianapolis,False,pre,False,,False,2027-01-06
 401918116,2027-01-07T00:00Z,87,259,Notre Dame,Virginia Tech,False,pre,False,,False,2027-01-06
 401918115,2027-01-07T00:00Z,152,221,NC State,Pittsburgh,False,pre,False,,False,2027-01-06
+401911971,2027-01-07T00:00Z,2653,2247,Troy,Georgia State,False,pre,False,,False,2027-01-06
 401911844,2027-01-07T00:00Z,2643,2747,The Citadel,Wofford,False,pre,False,,False,2027-01-06
 401905813,2027-01-07T00:00Z,2698,2453,West Georgia,North Alabama,False,pre,False,,False,2027-01-06
-401911971,2027-01-07T00:00Z,2653,2247,Troy,Georgia State,False,post,False,,True,2027-01-06
 401922781,2027-01-07T01:00Z,2641,239,Texas Tech,Baylor,False,pre,False,,False,2027-01-06
 401927756,2027-01-07T01:00Z,36,326,Colorado State,Texas State,False,pre,False,,False,2027-01-06
 401927645,2027-01-07T01:00Z,235,242,Memphis,Rice,False,pre,False,,False,2027-01-06
