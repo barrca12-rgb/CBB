@@ -1,0 +1,3 @@
+observed_at,pulled_at,date,start,home_id,away_id,book,home_ml,away_ml,status
+2026-12-26T22:08:19+00:00,2026-12-26T22:07:50+00:00,2026-12-28,2026-12-29T01:00:00Z,99,265,DraftKings,,,missing
+2026-12-26T22:08:19+00:00,2026-12-26T22:07:50+00:00,2026-12-28,2026-12-29T03:00:00Z,264,172,DraftKings,,,missing
