@@ -3410,6 +3410,7 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401905618,2027-01-09T20:00Z,2623,2335,Missouri State,Liberty,False,pre,False,,False,2027-01-09
 401902326,2027-01-09T20:30Z,2579,245,South Carolina,Texas A&M,False,pre,False,,False,2027-01-09
 401925670,2027-01-09T20:30Z,2296,2011,Jackson State,Alabama State,False,pre,False,,False,2027-01-09
+401911690,2027-01-09T20:30Z,2634,2565,Tennessee State,SIU Edwardsville,False,pre,False,,False,2027-01-09
 401911566,2027-01-09T20:30Z,2413,2815,Morehead State,Lindenwood,False,pre,False,,False,2027-01-09
 401911084,2027-01-09T20:30Z,2199,189,Eastern Michigan,Bowling Green,False,pre,False,,False,2027-01-09
 401921909,2027-01-09T21:00Z,356,194,Illinois,Ohio State,False,pre,False,,False,2027-01-09
@@ -3436,7 +3437,6 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401911980,2027-01-09T21:30Z,2653,290,Troy,Georgia Southern,False,pre,False,,False,2027-01-09
 401911716,2027-01-09T21:30Z,2630,88,UT Martin,Southern Indiana,False,pre,False,,False,2027-01-09
 401911701,2027-01-09T21:30Z,2546,2710,Southeast Missouri State,Western Illinois,False,pre,False,,False,2027-01-09
-401911690,2027-01-09T21:30Z,2634,2565,Tennessee State,SIU Edwardsville,False,pre,False,,False,2027-01-09
 401911358,2027-01-09T21:30Z,2253,2751,Grand Canyon,Wyoming,False,pre,False,,False,2027-01-09
 401925637,2027-01-09T22:00Z,2428,2154,North Carolina Central,Coppin State,False,pre,False,,False,2027-01-09
 401924998,2027-01-09T22:00Z,2916,2320,Incarnate Word,Lamar,False,pre,False,,False,2027-01-09
