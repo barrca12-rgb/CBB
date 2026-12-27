@@ -2089,3 +2089,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-23|401929173|spread|home|bandB,2026-12-23,401929173,spread,Boise State +3.5,home,68,167,Boise State,New Mexico,3.5,3.5,-115.0,theScore Bet,2.4,-1.1,0.5,yes,2026-12-23T00:12:30+00:00,3.5,0.0,0.0,61.0,73.0,L,-0.5,settled,bandB
 2026-12-28|401911388|spread|away,2026-12-28,401911388,spread,Charleston Southern +16.5,away,295,2127,Old Dominion,Charleston Southern,16.5,16.5,-110.0,DraftKings,4.4,12.1,1.16,yes,2026-12-27T00:30:32+00:00,,,,,,,,open,
 2027-01-02|401902310|spread|home,2027-01-02,401902310,spread,Texas +2,home,251,57,Texas,Florida,2.0,2.0,-110.0,Caesars,5.13,3.13,1.54,yes,2026-12-27T00:38:36+00:00,,,,,,,,open,
+2026-12-28|401909749|total|over,2026-12-28,401909749,total,Over 148.5,over,12,2916,Arizona,Incarnate Word,148.5,148.5,-108.0,DraftKings,7.31,155.81,1.7,yes,2026-12-27T00:46:25+00:00,,,,,,,,open,
