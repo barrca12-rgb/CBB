@@ -2756,10 +2756,10 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401911194,2026-12-24T00:00Z,2168,2545,Dayton,SE Louisiana,False,post,True,2168.0,False,2026-12-23
 401920577,2026-12-24T01:00Z,2550,2599,Seton Hall,St. John's,False,post,True,2599.0,False,2026-12-23
 401921738,2026-12-24T01:00Z,9,70,Arizona State,Idaho,False,post,True,9.0,False,2026-12-23
-401925784,2026-12-27T19:00Z,2184,128438,Duquesne,Cleary University,False,pre,False,,False,2026-12-27
-401911260,2026-12-27T20:00Z,139,2880,Saint Louis,Missouri Baptist,False,pre,False,,False,2026-12-27
-401928799,2026-12-27T20:30Z,2534,3158,Sam Houston,Our Lady of the Lake,False,pre,False,,False,2026-12-27
-401920083,2026-12-27T21:00Z,2244,14632,George Mason,McDaniel,False,pre,False,,False,2026-12-27
+401925784,2026-12-27T19:00Z,2184,128438,Duquesne,Cleary University,False,post,True,2184.0,False,2026-12-27
+401911260,2026-12-27T20:00Z,139,2880,Saint Louis,Missouri Baptist,False,post,True,139.0,False,2026-12-27
+401928799,2026-12-27T20:30Z,2534,3158,Sam Houston,Our Lady of the Lake,False,post,True,2534.0,False,2026-12-27
+401920083,2026-12-27T21:00Z,2244,14632,George Mason,McDaniel,False,post,True,2244.0,False,2026-12-27
 401926823,2026-12-28T17:00Z,2182,429,Drexel,Cairn,False,pre,False,,False,2026-12-28
 401919767,2026-12-28T17:00Z,161,2879,Fairleigh Dickinson,Manhattanville,False,pre,False,,False,2026-12-28
 401923267,2026-12-28T18:00Z,2226,606,Florida Atlantic,St. Thomas (FL),False,pre,False,,False,2026-12-28
