@@ -2108,3 +2108,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-29|401909806|spread|away|bandB,2026-12-29,401909806,spread,Omaha +18.5,away,2306,2437,Kansas State,Omaha,18.5,18.5,-110.0,theScore Bet,2.37,16.13,0.5,yes,2026-12-28T20:25:38+00:00,,,,,,,,open,bandB
 2026-12-29|401909770|spread|away|bandB,2026-12-29,401909770,spread,Denver +17,away,38,2172,Colorado,Denver,17.0,17.0,-110.0,Fanatics,2.11,14.89,0.5,yes,2026-12-28T20:25:38+00:00,,,,,,,,open,bandB
 2026-12-29|401920361|spread|home|bandB,2026-12-29,401920361,spread,Bryant +2.5,home,2803,108,Bryant,Harvard,2.5,2.5,-106.0,DraftKings,2.18,-0.32,0.5,yes,2026-12-28T20:45:45+00:00,,,,,,,,open,bandB
+2026-12-29|401919855|total|over,2026-12-29,401919855,total,Over 138.5,over,159,284,Dartmouth,Stonehill,138.5,138.5,-110.0,FanDuel,4.38,142.88,1.27,yes,2026-12-28T21:40:27+00:00,,,,,,,,open,
