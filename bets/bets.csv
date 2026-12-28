@@ -2092,3 +2092,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-28|401909749|total|over,2026-12-28,401909749,total,Over 148.5,over,12,2916,Arizona,Incarnate Word,148.5,148.5,-108.0,DraftKings,7.31,155.81,1.7,yes,2026-12-27T00:46:25+00:00,,,,,,,,open,
 2026-12-28|401917946|total|under,2026-12-28,401917946,total,Under 157.5,under,2110,56,Central Arkansas,Stetson,157.5,157.5,-110.0,theScore Bet,3.36,154.14,0.85,yes,2026-12-27T15:45:02+00:00,,,,,,,,open,
 2026-12-28|401922258|spread|home,2026-12-28,401922258,spread,Tarleton State -7.5,home,2627,2697,Tarleton State,West Florida,-7.5,-7.5,-102.0,DraftKings,2.73,10.23,0.77,yes,2026-12-27T15:45:02+00:00,,,,,,,,open,
+2026-12-28|401909749|spread|home|bandB,2026-12-28,401909749,spread,Arizona -36.5,home,12,2916,Arizona,Incarnate Word,-36.5,-36.5,-106.0,DraftKings,2.07,38.57,0.5,yes,2026-12-28T02:27:32+00:00,,,,,,,,open,bandB
