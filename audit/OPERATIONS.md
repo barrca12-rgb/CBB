@@ -365,3 +365,15 @@ The proposed 15-unit daily cap and any staking change are not part of this work.
   list; used for the card day and the week-ahead loop. Checked here: Dec 24 and Dec 27 False, Dec 28 True; project()
   on Dec 28 returns 11 games. No change to projections, picks, thresholds or stakes. MODEL_FREEZE.md (Dec 24).
 
+
+## 2026-12-28: early-plays read undercounted morning cards on shallow clones (correction)
+
+- `audit.ratings_shift` finds each day's morning card in git history (`git log --before=<day>T12:05Z`). Session
+  containers clone the branch shallow (this one only back to Dec 24), so days older than the clone had no morning card
+  and their early plays fell into "early, no morning card". The Dec 21 line (through Dec 20) showed 716 such plays; with
+  the cards fetched from the GitHub API at the same cutoff, every early play has one.
+- Corrected read through Dec 27: early plays NOT qualifying next morning 248 (127-117, +3.61u, CLV +1.49, 70% beat
+  the close); still qualifying 1,199 (665-530, +65.95u, +1.69, 72%); logged on game day 210 (119-91, +23.64u, +0.40,
+  42%). The earlier "not qualifying 92" figure was a subset. Description only; no rule changes (rule stays OFF).
+- No code change. A full-history fetch was tried and stopped at 1.5 GB (mostly old data files); the weekly run used a
+  scratch wrapper that reads the same commits through the API.
