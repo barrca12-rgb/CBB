@@ -377,3 +377,9 @@ The proposed 15-unit daily cap and any staking change are not part of this work.
   42%). The earlier "not qualifying 92" figure was a subset. Description only; no rule changes (rule stays OFF).
 - No code change. A full-history fetch was tried and stopped at 1.5 GB (mostly old data files); the weekly run used a
   scratch wrapper that reads the same commits through the API.
+- The same shallow history cut the crew check's season backtest (`audit.crew_check`, pre-tip feature files from git):
+  the Dec 21 read covered 1,102 games; with history it covers 2,203 through Dec 23 (points slope 0.87, se 0.26; totals
+  miss 13.33 with the crew shift vs 13.39 without). On a shallow clone the backtest silently returns no rows.
+- Working fix for session containers: `git fetch --filter=blob:none --shallow-since=2026-10-28 origin <branch>` brings
+  commit history without file contents (about 245 MB; files load on demand). With it, `audit.ratings_shift` through Dec
+  27 gives exactly the API-based numbers above.
