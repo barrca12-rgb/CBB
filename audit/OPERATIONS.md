@@ -389,5 +389,5 @@ The proposed 15-unit daily cap and any staking change are not part of this work.
   batches of 500 (`git fetch --filter=blob:none --stdin` with the blob ids) and used a scratch wrapper that drops
   duplicate (pulled_at, book, home_id, away_id, start) rows as it reads, keeping the first occurrence in the same order
   as the module. Statistic, close rule, conditions and boundaries unchanged. With the full history, games without a
-  close fell from 31 to 14 (v2) and 42 to 37 (E2) against the Dec 20 read. The "pulls" count in the header counts only
-  versions that added new rows (7526), so it is not comparable with earlier weeks.
+  close fell from 31 to 14 (v2) and 42 to 37 (E2) against the Dec 20 read. The header's 7,526 pulls are the Oct 25-29 cache
+  plus every later version that added rows (nearly all of them); the Dec 20 read had 3,135.
