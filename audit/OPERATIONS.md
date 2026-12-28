@@ -383,3 +383,11 @@ The proposed 15-unit daily cap and any staking change are not part of this work.
 - Working fix for session containers: `git fetch --filter=blob:none --shallow-since=2026-10-28 origin <branch>` brings
   commit history without file contents (about 245 MB; files load on demand). With it, `audit.ratings_shift` through Dec
   27 gives exactly the API-based numbers above.
+- Sequential CLV read, Dec 28 (through Dec 27): `research.power.closing_history.load` rebuilds closes from every
+  version of lines/closing.csv (7,115 versions since Oct 28, about 15,000 rows each). Read in full it would hold about
+  100 million rows, and on a blobless clone each `git show` fetches lazily. The run fetched the missing versions in
+  batches of 500 (`git fetch --filter=blob:none --stdin` with the blob ids) and used a scratch wrapper that drops
+  duplicate (pulled_at, book, home_id, away_id, start) rows as it reads, keeping the first occurrence in the same order
+  as the module. Statistic, close rule, conditions and boundaries unchanged. With the full history, games without a
+  close fell from 31 to 14 (v2) and 42 to 37 (E2) against the Dec 20 read. The "pulls" count in the header counts only
+  versions that added new rows (7526), so it is not comparable with earlier weeks.
