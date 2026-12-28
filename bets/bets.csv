@@ -2094,3 +2094,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-28|401922258|spread|home,2026-12-28,401922258,spread,Tarleton State -7.5,home,2627,2697,Tarleton State,West Florida,-7.5,-7.5,-102.0,DraftKings,2.73,10.23,0.77,yes,2026-12-27T15:45:02+00:00,,,,,,,,open,
 2026-12-28|401909749|spread|home|bandB,2026-12-28,401909749,spread,Arizona -36.5,home,12,2916,Arizona,Incarnate Word,-36.5,-36.5,-106.0,DraftKings,2.07,38.57,0.5,yes,2026-12-28T02:27:32+00:00,,,,,,,,open,bandB
 2026-12-29|401922521|spread|home,2026-12-29,401922521,spread,Indiana State +5.5,home,282,2181,Indiana State,Drake,5.5,5.5,-110.0,FanDuel,2.96,-2.54,0.77,yes,2026-12-28T19:36:42+00:00,,,,,,,,open,
+2026-12-29|401924864|total|over,2026-12-29,401924864,total,Over 142.5,over,2520,2514,Rider,Quinnipiac,142.5,142.5,-110.0,Fanatics,4.89,147.39,1.27,yes,2026-12-28T19:56:56+00:00,,,,,,,,open,
+2026-12-29|401924767|spread|home,2026-12-29,401924767,spread,Fairfield +4,home,2217,2561,Fairfield,Siena,4.0,4.0,-115.0,Fanatics,3.03,-0.97,0.77,yes,2026-12-28T19:56:56+00:00,,,,,,,,open,
