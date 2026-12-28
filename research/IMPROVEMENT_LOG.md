@@ -2,6 +2,35 @@
 
 Dated findings from each review, newest first. "Nothing new" is a valid entry.
 
+## 2026-12-28: weekly review (Dec 21-27; games Dec 21-23 only)
+
+- **Main 70-41, +17.29u staked (+23.14u flat), line move +1.31** (backtest +0.95; last week +1.35). Spreads 29-18
+  (+4.09u staked, +8.58u flat), totals 41-23 (64.1%, +13.20u staked, +14.55u flat). Band B 11-8 (+0.92u, move +0.89).
+  No D-I games Dec 24-27 (Dec 27's four games were all D-I vs non-D-I). Season per the bet log: 930-750-8, +94.62u
+  flat, +98.48u staked.
+- **Most notable: totals at edge 3-4 are now in profit for the season.** They went 26-13 this week (+8.47u, move
+  +1.44); season 53.2%, +5.21u on 556 (last week 52.2%, -3.26u on 517). Edge 4+ went 15-10 (+4.74u, move +1.88);
+  season 59.6%, +80.16u on 374. The gap that lead #13 is about still holds (4+ carries the profit and the bigger line
+  move), but 3-4 is no longer a losing band. Lead #13 updated; no change proposed.
+- **All games vs the close (128):** totals miss 12.58 vs close 12.66 (gap -0.08; backtest +0.68, last week -0.03);
+  margins 8.11 vs 8.05 (gap +0.06; backtest +0.18). Fourth week of five at or near zero. Games finished 0.36 points
+  under the closing total.
+- **Outside the backtest range** (spread segment rows include band B's 19 plays):
+  - Spread favorites 51.9% (27 plays, -1.23u); underdogs 66.7% (39, +6.24u). Season favorites 53.4% on 436, underdogs
+    54.3% on 667. One week.
+  - Spread edge 4+ 1-3 (-2.63u). Season 50.8%, -4.93u on 118 with line move +2.17, the largest move of any spread
+    band: the band with the best closing-line read has the worst record. Same pattern as lead #10; no new lead.
+  - theScore Bet 18-21 (-4.30u, move +1.31), the most-used book this week; season 52.8%, +8.07u on 426.
+  - Spreads under 7 points 10-7 (+1.54u); season 50.7%, -12.02u on 416 (lead #8).
+- **Inside range:** Overs 65.9% on 41, Unders 60.9% on 23; plays posted 18+ hours before tip 61.5% on 104 (+12.39u).
+  Plays posted 6-18 hours 8-5 (+0.35u; season 48.8%, -15.14u on 256, lead #9). BetMGM 9-4 (+2.65u; season 46.4%,
+  -17.63u on 140, lead #12). Plays posted under 6 hours 7-2 (+4.25u).
+- **Ops:** the morning shadow fell back on all 264 decisions again (no Barttorvik daily file). The season reads that
+  depend on git history (early-plays read, crew backtest) were understated last week on a shallow clone; corrected
+  Dec 28 (audit/OPERATIONS.md). The review's season line (911-738, +93.20u) again leaves out the 31 Nov 1-2 plays;
+  the week matches the bet log exactly.
+- **New leads:** none; #12 and #13 updated.
+
 ## 2026-12-21: weekly review (Dec 14-20)
 
 - **Main 82-70-1, +3.75u staked (+4.58u flat), line move +1.35** (backtest +0.95; last week +1.28). Spreads 42-38-1
