@@ -1458,3 +1458,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-29T03:43:33+00:00,2026-12-29,401918093,2026-12-29T23:00Z,52,183,Florida State,Syracuse,total,over,v1,Over 154.5,160.0,-110.0,Fanatics,2026-12-27T14:16:24+00:00,154.5,-110.0,Caesars,5.5,2247.2,-2.32,3.18,157.68
 2026-12-29T04:35:28+00:00,2026-12-29,401918093,2026-12-29T23:00Z,52,183,Florida State,Syracuse,spread,home,v1,Florida State +2.5,1.5,-110.0,Caesars,2026-12-27T14:16:24+00:00,2.5,-122.0,FanDuel,1.0,2299.1,1.7,2.7,0.2
 2026-12-29T04:54:46+00:00,2026-12-29,401924864,2026-12-30T00:00Z,2520,2514,Rider,Quinnipiac,spread,home,bandB,Rider +6.5,5.5,-105.0,theScore Bet,2026-12-28T20:22:20+00:00,6.5,-120.0,theScore Bet,1.0,512.4,1.41,2.41,-4.09
+2026-12-29T07:11:06+00:00,2026-12-29,401916302,2026-12-29T23:30Z,120,2515,Maryland,Radford,spread,away,bandB,Radford +22.5,20.5,-109.0,DraftKings,2026-12-29T02:10:25+00:00,22.5,-110.0,theScore Bet,2.0,300.7,0.36,2.36,20.14
