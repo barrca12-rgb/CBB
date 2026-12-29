@@ -2795,8 +2795,8 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401909749,2026-12-29T02:00Z,12,2916,Arizona,Incarnate Word,False,post,True,12.0,False,2026-12-28
 401922027,2026-12-29T02:00Z,304,3218,Idaho State,Northwest Indian,False,post,True,304.0,False,2026-12-28
 401911530,2026-12-29T02:00Z,302,594,UC Davis,Pacific Union,False,post,True,302.0,False,2026-12-28
-401924726,2026-12-29T03:00Z,264,172,Washington,Cornell,False,in,False,,False,2026-12-28
-401918095,2026-12-29T17:00Z,228,258,Clemson,Virginia,False,pre,False,,False,2026-12-29
+401924726,2026-12-29T03:00Z,264,172,Washington,Cornell,False,post,True,264.0,False,2026-12-28
+401918095,2026-12-29T17:00Z,228,258,Clemson,Virginia,False,in,False,,False,2026-12-29
 401925102,2026-12-29T19:00Z,248,357,Houston,Texas A&M-Corpus Christi,False,pre,False,,False,2026-12-29
 401923451,2026-12-29T19:00Z,2349,108842,UMass Lowell,Emerson,False,pre,False,,False,2026-12-29
 401922295,2026-12-29T19:00Z,2427,130241,UNC Asheville,Spartanburg Methodist,False,pre,False,,False,2026-12-29
@@ -3153,24 +3153,24 @@ game_id,start,home_id,away_id,home,away,neutral,state,completed,winner_id,cancel
 401920587,2027-01-03T22:00Z,2086,2599,Butler,St. John's,False,pre,False,,False,2027-01-03
 401927642,2027-01-03T22:00Z,2655,242,Tulane,Rice,False,pre,False,,False,2027-01-03
 401921899,2027-01-04T00:30Z,77,135,Northwestern,Minnesota,False,pre,False,,False,2027-01-03
-401928394,2027-01-04T05:00Z,2640,2755,Texas Southern,Grambling,False,pre,False,,False,2027-01-04
-401919815,2027-01-04T18:00Z,2441,112358,New Haven,Long Island University,False,pre,False,,False,2027-01-04
 401911410,2027-01-04T23:00Z,163,219,Princeton,Pennsylvania,False,pre,False,,False,2027-01-04
 401920244,2027-01-04T23:30Z,159,108,Dartmouth,Harvard,False,pre,False,,False,2027-01-04
 401925669,2027-01-05T00:00Z,2011,2029,Alabama State,Arkansas-Pine Bluff,False,pre,False,,False,2027-01-04
 401924997,2027-01-05T00:00Z,2916,292,Incarnate Word,UT Rio Grande Valley,False,pre,False,,False,2027-01-04
 401920825,2027-01-05T00:00Z,2320,2545,Lamar,SE Louisiana,False,pre,False,,False,2027-01-04
+401919815,2027-01-05T00:00Z,2441,112358,New Haven,Long Island University,False,pre,False,,False,2027-01-04
 401919794,2027-01-05T00:00Z,2330,2385,Le Moyne,Mercyhurst,False,pre,False,,False,2027-01-04
 401919768,2027-01-05T00:00Z,284,161,Stonehill,Fairleigh Dickinson,False,pre,False,,False,2027-01-04
 401919597,2027-01-05T00:00Z,2115,2681,Central Connecticut,Wagner,False,pre,False,,False,2027-01-04
 401911319,2027-01-05T00:00Z,43,225,Yale,Brown,False,pre,False,,False,2027-01-04
 401925071,2027-01-05T00:30Z,2447,2466,Nicholls,Northwestern State,False,pre,False,,False,2027-01-04
-401925036,2027-01-05T00:30Z,2377,2617,McNeese,Stephen F. Austin,False,pre,False,,False,2027-01-04
 401922531,2027-01-05T00:30Z,71,93,Bradley,Murray State,False,pre,False,,False,2027-01-04
 401920989,2027-01-05T00:30Z,2837,2443,East Texas A&M,LSU New Orleans,False,pre,False,,False,2027-01-04
 401926123,2027-01-05T01:00Z,2504,2582,Prairie View A&M,Southern,False,pre,False,,False,2027-01-04
 401924960,2027-01-05T01:00Z,357,2277,Texas A&M-Corpus Christi,Houston Christian,False,pre,False,,False,2027-01-04
+401928394,2027-01-05T01:30Z,2640,2755,Texas Southern,Grambling,False,pre,False,,False,2027-01-04
 401925646,2027-01-05T01:30Z,2010,2400,Alabama A&M,Mississippi Valley State,False,pre,False,,False,2027-01-04
+401925036,2027-01-05T02:30Z,2377,2617,McNeese,Stephen F. Austin,False,pre,False,,False,2027-01-04
 401925930,2027-01-05T05:00Z,2569,2077,South Carolina State,Brewton Parker,False,pre,False,,False,2027-01-05
 401921904,2027-01-05T23:00Z,164,26,Rutgers,UCLA,False,pre,False,,False,2027-01-05
 401922780,2027-01-05T23:00Z,277,197,West Virginia,Oklahoma State,False,pre,False,,False,2027-01-05
