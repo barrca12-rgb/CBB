@@ -1723,3 +1723,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-29|401925019|total|under,2026-12-29,total,Under 171.5,171.5,-105.0,7.06,1.66,,,True,0.0,7.06,True,,,,,171.5,0.0
 2026-12-29|401925082|spread|home,2026-12-29,spread,Stephen F. Austin -5.5,-5.5,-105.0,2.75,0.78,,,True,1.0,1.75,False,-6.5,1.0,,,-5.0,-0.5
 2026-12-29|401921830|spread|home,2026-12-29,spread,Vanderbilt -50,-50.0,-115.0,2.89,0.78,,,True,0.0,2.89,True,-48.5,-1.5,,,-50.0,0.0
+2026-12-29|401909782|total|over,2026-12-29,total,Over 133.5,133.5,-115.0,3.81,0.85,,,True,0.5,3.31,True,133.5,0.0,,,134.0,0.5
