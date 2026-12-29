@@ -1726,3 +1726,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2026-12-29|401909782|total|over,2026-12-29,total,Over 133.5,133.5,-115.0,3.81,0.85,,,True,0.5,3.31,True,133.5,0.0,,,134.0,0.5
 2026-12-29|401921092|spread|home,2026-12-29,spread,UMBC -4.5,-4.5,-122.0,3.17,0.76,,,True,2.0,1.17,False,-6.5,2.0,,,-5.0,0.5
 2026-12-30|401920581|total|under,2026-12-30,total,Under 155.5,155.5,-110.0,3.12,0.86,,,False,,,False,,,,,,
+2026-12-30|401918098|spread|away,2026-12-30,spread,Duke -20,-20.0,-110.0,2.63,0.76,,,True,-0.5,3.13,True,19.5,-0.5,,,,
