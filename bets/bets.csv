@@ -2134,3 +2134,6 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-29|401928839|spread|home|bandB,2026-12-29,401928839,spread,Villanova -24.5,home,222,161,Villanova,Fairleigh Dickinson,-24.5,-24.5,-120.0,theScore Bet,2.28,26.78,0.5,yes,2026-12-29T02:36:34+00:00,,,,,,,,open,bandB
 2026-12-29|401909782|total|over,2026-12-29,401909782,total,Over 133.5,over,66,160,Iowa State,New Hampshire,133.5,133.5,-115.0,theScore Bet,3.81,137.31,0.85,yes,2026-12-29T03:44:06+00:00,,,,,,,,open,
 2026-12-29|401921092|spread|home,2026-12-29,401921092,spread,UMBC -4.5,home,2378,2154,UMBC,Coppin State,-4.5,-4.5,-122.0,BetRivers,3.17,7.67,0.76,yes,2026-12-29T04:35:56+00:00,,,,,,,,open,
+2026-12-30|401920581|total|under,2026-12-30,401920581,total,Under 155.5,under,2507,2599,Providence,St. John's,155.5,155.5,-110.0,FanDuel,3.12,152.38,0.86,yes,2026-12-29T19:08:08+00:00,,,,,,,,open,
+2026-12-30|401918098|spread|away|bandB,2026-12-30,401918098,spread,Duke -20.5,away,59,150,Georgia Tech,Duke,-20.5,-20.5,-102.0,FanDuel,2.13,-22.63,0.5,yes,2026-12-29T19:08:32+00:00,,,,,,,,open,bandB
+2026-12-30|401918099|spread|home|bandB,2026-12-30,401918099,spread,Virginia Tech +1.5,home,259,97,Virginia Tech,Louisville,1.5,1.5,-112.0,FanDuel,2.01,0.51,0.5,yes,2026-12-29T19:08:32+00:00,,,,,,,,open,bandB
