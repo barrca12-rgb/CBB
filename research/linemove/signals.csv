@@ -1460,3 +1460,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-29T04:54:46+00:00,2026-12-29,401924864,2026-12-30T00:00Z,2520,2514,Rider,Quinnipiac,spread,home,bandB,Rider +6.5,5.5,-105.0,theScore Bet,2026-12-28T20:22:20+00:00,6.5,-120.0,theScore Bet,1.0,512.4,1.41,2.41,-4.09
 2026-12-29T07:11:06+00:00,2026-12-29,401916302,2026-12-29T23:30Z,120,2515,Maryland,Radford,spread,away,bandB,Radford +22.5,20.5,-109.0,DraftKings,2026-12-29T02:10:25+00:00,22.5,-110.0,theScore Bet,2.0,300.7,0.36,2.36,20.14
 2026-12-29T09:10:22+00:00,2026-12-29,401923321,2026-12-29T23:30Z,399,171,UAlbany,Columbia,total,over,v1,Over 147.5,149.5,-110.0,FanDuel,2026-12-29T02:10:25+00:00,147.5,-106.0,FanDuel,2.0,419.9,1.17,3.17,150.67
+2026-12-29T11:19:02+00:00,2026-12-29,401906859,2026-12-30T00:00Z,2633,2450,Tennessee,Norfolk State,total,over,v1,Over 140.5,142.5,-114.0,DraftKings,2026-12-29T02:10:25+00:00,140.5,-109.0,DraftKings,2.0,548.6,1.95,3.95,144.45
