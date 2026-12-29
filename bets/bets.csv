@@ -2133,3 +2133,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-29|401921830|spread|home,2026-12-29,401921830,spread,Vanderbilt -50,home,238,2016,Vanderbilt,Alcorn State,-50.0,-50.0,-115.0,Fanatics,2.89,52.89,0.78,yes,2026-12-29T02:36:03+00:00,,,,,,,,open,
 2026-12-29|401928839|spread|home|bandB,2026-12-29,401928839,spread,Villanova -24.5,home,222,161,Villanova,Fairleigh Dickinson,-24.5,-24.5,-120.0,theScore Bet,2.28,26.78,0.5,yes,2026-12-29T02:36:34+00:00,,,,,,,,open,bandB
 2026-12-29|401909782|total|over,2026-12-29,401909782,total,Over 133.5,over,66,160,Iowa State,New Hampshire,133.5,133.5,-115.0,theScore Bet,3.81,137.31,0.85,yes,2026-12-29T03:44:06+00:00,,,,,,,,open,
+2026-12-29|401921092|spread|home,2026-12-29,401921092,spread,UMBC -4.5,home,2378,2154,UMBC,Coppin State,-4.5,-4.5,-122.0,BetRivers,3.17,7.67,0.76,yes,2026-12-29T04:35:56+00:00,,,,,,,,open,
