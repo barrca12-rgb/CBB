@@ -2158,3 +2158,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-30|401924926|spread|home|bandB,2026-12-30,401924926,spread,Lehigh +3.5,home,2329,44,Lehigh,American University,3.5,3.5,-110.0,DraftKings,2.08,-1.42,0.5,yes,2026-12-29T21:34:09+00:00,,,,,,,,open,bandB
 2026-12-30|401919218|spread|away|bandB,2026-12-30,401919218,spread,Wright State -10.5,away,325,2750,Cleveland State,Wright State,-10.5,-10.5,-105.0,DraftKings,2.37,-12.87,0.5,yes,2026-12-29T21:34:09+00:00,,,,,,,,open,bandB
 2026-12-30|401920899|spread|home|bandB,2026-12-30,401920899,spread,Wisconsin -9.5,home,275,36,Wisconsin,Colorado State,-9.5,-9.5,-110.0,FanDuel,2.05,11.55,0.5,yes,2026-12-29T21:34:09+00:00,,,,,,,,open,bandB
+2026-12-29|401916302|total|over,2026-12-29,401916302,total,Over 143.5,over,120,2515,Maryland,Radford,143.5,143.5,-110.0,DraftKings,4.3,147.8,1.26,yes,2026-12-29T22:43:28+00:00,,,,,,,,open,
