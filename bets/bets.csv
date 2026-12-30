@@ -2182,3 +2182,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-31|401905603|spread|away|bandB,2026-12-31,401905603,spread,Florida International +4,away,166,2229,New Mexico State,Florida International,4.0,4.0,-110.0,Caesars,2.11,1.89,0.5,yes,2026-12-30T20:59:37+00:00,,,,,,,,open,bandB
 2026-12-31|401920582|spread|away|bandB,2026-12-31,401920582,spread,Marquette +1.5,away,156,269,Creighton,Marquette,1.5,1.5,-110.0,FanDuel,2.17,-0.67,0.5,yes,2026-12-30T20:59:37+00:00,,,,,,,,open,bandB
 2026-12-31|401905605|spread|home|bandB,2026-12-31,401905605,spread,Kennesaw State +2.5,home,338,98,Kennesaw State,Western Kentucky,2.5,2.5,-120.0,FanDuel,2.34,-0.16,0.5,yes,2026-12-30T20:59:37+00:00,,,,,,,,open,bandB
+2026-12-30|401919214|total|over,2026-12-30,401919214,total,Over 149.5,over,2473,2739,Oakland,Green Bay,149.5,149.5,-109.0,BetRivers,3.54,153.04,0.79,yes,2026-12-30T23:04:15+00:00,,,,,,,,open,
