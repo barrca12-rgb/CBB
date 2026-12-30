@@ -1436,3 +1436,5 @@ first_seen,date,game_id,market,side,book,number,price,median_others,books,reason
 2026-12-30T23:03:45+00:00,2026-12-30,401927340,spread,-,Fanatics,10.5,,6.5,7,off-market
 2026-12-30T23:03:45+00:00,2026-12-30,401927340,total,-,Fanatics,118.5,,145.5,7,off-market
 2026-12-30T23:06:05+00:00,2026-12-31,401911960,spread,-,BetRivers,-4.5,,-7.5,6,off-market
+2026-12-30T23:23:19+00:00,2026-12-30,401927340,spread,-,Fanatics,13.5,,6.5,7,off-market
+2026-12-30T23:23:19+00:00,2026-12-30,401927340,total,-,Fanatics,119.5,,145.5,7,off-market
