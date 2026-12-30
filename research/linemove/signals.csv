@@ -1494,3 +1494,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-30T16:55:35+00:00,2026-12-30,401927749,2026-12-31T02:30Z,235,151,Memphis,East Carolina,spread,home,bandB,Memphis -16.5,-18.5,-115.0,theScore Bet,2026-12-29T23:11:24+00:00,-16.5,-113,BetRivers,2.0,1064.2,0.37,2.37,18.87
 2026-12-30T18:13:12+00:00,2026-12-30,401921271,2026-12-30T19:00Z,2352,104,Loyola Maryland,Boston University,total,over,v1,Over 139.5,140.5,-110.0,theScore Bet,2026-12-29T22:26:46+00:00,139.5,-106,FanDuel,1.0,1186.4,2.22,3.22,142.72
 2026-12-30T18:13:12+00:00,2026-12-30,401918098,2026-12-31T00:30Z,59,150,Georgia Tech,Duke,total,over,v1,Over 153,154.5,-115.0,BetRivers,2026-12-30T00:45:11+00:00,153.0,-110,Fanatics,1.5,1048.0,1.53,3.03,156.03
+2026-12-30T19:59:11+00:00,2026-12-30,401921892,2026-12-30T23:00Z,2509,30,Purdue,USC,spread,away,bandB,USC +3.5,2.5,-110.0,theScore Bet,2026-12-29T23:11:24+00:00,3.5,-110.0,theScore Bet,1.0,1247.8,1.38,2.38,1.12
