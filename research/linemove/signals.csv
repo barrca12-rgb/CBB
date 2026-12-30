@@ -1487,3 +1487,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-30T04:03:31+00:00,2026-12-30,401927337,2026-12-31T00:00Z,2603,227,Saint Joseph's,Rhode Island,spread,away,v1,Rhode Island +7.5,6.5,-105.0,theScore Bet,2026-12-29T23:11:24+00:00,7.5,-115,theScore Bet,1.0,292.1,1.92,2.92,4.58
 2026-12-30T05:07:53+00:00,2026-12-30,401927340,2026-12-31T01:00Z,179,2670,St. Bonaventure,VCU,total,under,v1,Under 146.5,145.5,-109.0,DraftKings,2026-12-29T21:58:16+00:00,146.5,-115,theScore Bet,1.0,429.6,2.62,3.62,142.88
 2026-12-30T07:45:56+00:00,2026-12-30,401925736,2026-12-30T17:00Z,130,2649,Michigan,Toledo,spread,away,bandB,Toledo +24.5,23.5,-105.0,DraftKings,2026-12-29T21:28:45+00:00,24.5,-113,DraftKings,1.0,617.2,1.45,2.45,22.05
+2026-12-30T12:10:20+00:00,2026-12-30,401925736,2026-12-30T17:00Z,130,2649,Michigan,Toledo,spread,away,v1,Toledo +24.5,23.5,-105.0,DraftKings,2026-12-29T21:28:45+00:00,24.5,-113,DraftKings,1.0,881.6,1.5,2.5,22.0
