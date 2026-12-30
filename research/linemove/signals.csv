@@ -1483,3 +1483,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-30T00:00:32+00:00,2026-12-30,401927336,2026-12-31T00:00Z,2168,2325,Dayton,La Salle,spread,away,bandB,La Salle +11.5,11.0,-110.0,Fanatics,2026-12-29T20:15:15+00:00,11.5,-115.0,theScore Bet,0.5,225.3,1.57,2.07,9.43
 2026-12-30T00:25:47+00:00,2026-12-29,401921070,2026-12-30T03:00Z,2539,43,San Francisco,Yale,total,under,v1,Under 136.5,134.5,-110.0,theScore Bet,2026-12-28T20:22:20+00:00,136.5,-105.0,theScore Bet,2.0,1683.5,1.05,3.05,133.45
 2026-12-30T00:49:12+00:00,2026-12-30,401927751,2026-12-31T01:00Z,202,58,Tulsa,South Florida,total,under,v1,Under 157.5,157.5,-115.0,DraftKings,2026-12-29T21:58:16+00:00,157.5,-110,theScore Bet,0.0,170.9,3.05,3.05,154.45
+2026-12-30T02:43:40+00:00,2026-12-30,401920579,2026-12-31T01:00Z,46,2752,Georgetown,Xavier,spread,home,bandB,Georgetown +3,2.5,-105.0,BetMGM,2026-12-29T23:56:29+00:00,3.0,-110,Caesars,0.5,167.2,1.93,2.43,-0.57
