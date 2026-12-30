@@ -2138,7 +2138,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-30|401918098|spread|away|bandB,2026-12-30,401918098,spread,Duke -20.5,away,59,150,Georgia Tech,Duke,-20.5,-20.5,-102.0,FanDuel,2.13,-22.63,0.5,yes,2026-12-29T19:08:32+00:00,,,,,,,,open,bandB
 2026-12-30|401918099|spread|home|bandB,2026-12-30,401918099,spread,Virginia Tech +1.5,home,259,97,Virginia Tech,Louisville,1.5,1.5,-112.0,FanDuel,2.01,0.51,0.5,yes,2026-12-29T19:08:32+00:00,,,,,,,,open,bandB
 2026-12-30|401918098|spread|away,2026-12-30,401918098,spread,Duke -20,away,59,150,Georgia Tech,Duke,-20.0,-20.0,-110.0,Fanatics,2.63,-22.63,0.76,yes,2026-12-29T19:31:28+00:00,,,,,,,,open,
-2026-12-30|401926066|total|over,2026-12-30,401926066,total,Over 139.5,over,158,2441,Nebraska,New Haven,139.5,139.5,-110.0,FanDuel,3.34,142.84,0.86,yes,2026-12-29T20:18:16+00:00,,,,,,,,open,
+2026-12-30|401926066|total|over,2026-12-30,401926066,total,Over 139.5,over,158,2441,Nebraska,New Haven,139.5,139.5,-110.0,FanDuel,3.34,142.84,0.86,yes,2026-12-29T20:18:16+00:00,139.5,0.0,0.0,93.0,53.0,W,0.782,settled,
 2026-12-30|401927750|spread|home,2026-12-30,401927750,spread,Rice +1.5,home,242,218,Rice,Temple,1.5,1.5,-110.0,FanDuel,3.82,2.32,1.14,yes,2026-12-29T20:18:16+00:00,,,,,,,,open,
 2026-12-30|401927750|total|over,2026-12-30,401927750,total,Over 150.5,over,242,218,Rice,Temple,150.5,150.5,-110.0,FanDuel,3.32,153.82,0.86,yes,2026-12-29T20:18:16+00:00,,,,,,,,open,
 2026-12-30|401921248|total|over,2026-12-30,401921248,total,Over 132.5,over,2426,322,Navy,Lafayette,132.5,132.5,-115.0,FanDuel,3.45,135.95,0.86,yes,2026-12-29T20:18:16+00:00,,,,,,,,open,
@@ -2175,3 +2175,10 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-31|401905214|spread|away|bandB,2026-12-31,401905214,spread,North Carolina A&T +8,away,2210,2448,Elon,North Carolina A&T,8.0,8.0,-115.0,Fanatics,2.22,5.78,0.5,yes,2026-12-30T20:41:00+00:00,,,,,,,,open,bandB
 2026-12-31|401911959|spread|away|bandB,2026-12-31,401911959,spread,Louisiana +1.5,away,290,309,Georgia Southern,Louisiana,1.5,1.5,-110.0,FanDuel,2.16,-0.66,0.5,yes,2026-12-30T20:41:00+00:00,,,,,,,,open,bandB
 2026-12-31|401917387|spread|home|bandB,2026-12-31,401917387,spread,Cal State Fullerton -5.5,home,2239,28,Cal State Fullerton,UC San Diego,-5.5,-5.5,-114.0,FanDuel,2.21,7.71,0.5,yes,2026-12-30T20:41:00+00:00,,,,,,,,open,bandB
+2026-12-31|401911959|spread|away,2026-12-31,401911959,spread,Louisiana +2.5,away,290,309,Georgia Southern,Louisiana,2.5,2.5,-116.0,DraftKings,3.16,-0.66,0.65,yes,2026-12-30T20:59:19+00:00,,,,,,,,open,
+2026-12-31|401927752|total|over,2026-12-31,401927752,total,Over 151.5,over,2226,2429,Florida Atlantic,Charlotte,151.5,151.5,-105.0,theScore Bet,3.12,154.62,0.81,yes,2026-12-30T20:59:19+00:00,,,,,,,,open,
+2026-12-31|401905605|total|under,2026-12-31,401905605,total,Under 162.5,under,338,98,Kennesaw State,Western Kentucky,162.5,162.5,-110.0,DraftKings,5.65,156.85,1.62,yes,2026-12-30T20:59:19+00:00,,,,,,,,open,
+2026-12-31|401924727|spread|away,2026-12-31,401924727,spread,Cornell +33.5,away,2250,172,Gonzaga,Cornell,33.5,33.5,-112.0,DraftKings,3.46,30.04,0.65,yes,2026-12-30T20:59:19+00:00,,,,,,,,open,
+2026-12-31|401905603|spread|away|bandB,2026-12-31,401905603,spread,Florida International +4,away,166,2229,New Mexico State,Florida International,4.0,4.0,-110.0,Caesars,2.11,1.89,0.5,yes,2026-12-30T20:59:37+00:00,,,,,,,,open,bandB
+2026-12-31|401920582|spread|away|bandB,2026-12-31,401920582,spread,Marquette +1.5,away,156,269,Creighton,Marquette,1.5,1.5,-110.0,FanDuel,2.17,-0.67,0.5,yes,2026-12-30T20:59:37+00:00,,,,,,,,open,bandB
+2026-12-31|401905605|spread|home|bandB,2026-12-31,401905605,spread,Kennesaw State +2.5,home,338,98,Kennesaw State,Western Kentucky,2.5,2.5,-120.0,FanDuel,2.34,-0.16,0.5,yes,2026-12-30T20:59:37+00:00,,,,,,,,open,bandB
