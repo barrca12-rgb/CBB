@@ -2142,7 +2142,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-30|401927750|spread|home,2026-12-30,401927750,spread,Rice +1.5,home,242,218,Rice,Temple,1.5,1.5,-110.0,FanDuel,3.82,2.32,1.14,yes,2026-12-29T20:18:16+00:00,1.5,0.0,0.0,60.0,59.0,W,1.036,settled,
 2026-12-30|401927750|total|over,2026-12-30,401927750,total,Over 150.5,over,242,218,Rice,Temple,150.5,150.5,-110.0,FanDuel,3.32,153.82,0.86,yes,2026-12-29T20:18:16+00:00,151.5,1.0,0.024163526633169896,60.0,59.0,L,-0.86,settled,
 2026-12-30|401921248|total|over,2026-12-30,401921248,total,Over 132.5,over,2426,322,Navy,Lafayette,132.5,132.5,-115.0,FanDuel,3.45,135.95,0.86,yes,2026-12-29T20:18:16+00:00,133.5,1.0,0.024163526633169896,69.0,67.0,W,0.748,settled,
-2026-12-30|401924926|total|over,2026-12-30,401924926,total,Over 141,over,2329,44,Lehigh,American University,141.0,141.0,-105.0,Fanatics,3.63,144.63,0.86,yes,2026-12-29T20:18:16+00:00,,,,,,,,open,
+2026-12-30|401924926|total|over,2026-12-30,401924926,total,Over 141,over,2329,44,Lehigh,American University,141.0,141.0,-105.0,Fanatics,3.63,144.63,0.86,yes,2026-12-29T20:18:16+00:00,142.0,1.0,0.024163526633169896,68.0,78.0,W,0.819,settled,
 2026-12-30|401919216|total|over,2026-12-30,401919216,total,Over 142.5,over,2754,2459,Youngstown State,Northern Illinois,142.5,142.5,-110.0,FanDuel,4.26,146.76,1.29,yes,2026-12-29T20:18:16+00:00,,,,,,,,open,
 2026-12-30|401911835|spread|home,2026-12-30,401911835,spread,Mercer +1,home,2382,2193,Mercer,East Tennessee State,1.0,1.0,-110.0,Fanatics,3.19,2.19,0.76,yes,2026-12-29T20:18:16+00:00,,,,,,,,open,
 2026-12-30|401927336|total|over,2026-12-30,401927336,total,Over 141.5,over,2168,2325,Dayton,La Salle,141.5,141.5,-110.0,FanDuel,4.41,145.91,1.29,yes,2026-12-29T20:18:16+00:00,,,,,,,,open,
@@ -2155,7 +2155,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-30|401911834|total|over,2026-12-30,401911834,total,Over 139.5,over,2430,2643,UNC Greensboro,The Citadel,139.5,139.5,-110.0,DraftKings,3.02,142.52,0.84,yes,2026-12-29T21:33:36+00:00,,,,,,,,open,
 2026-12-30|401927748|total|over,2026-12-30,401927748,total,Over 150.5,over,5,2655,UAB,Tulane,150.5,150.5,-110.0,DraftKings,4.21,154.71,1.26,yes,2026-12-29T21:33:36+00:00,,,,,,,,open,
 2026-12-30|401920579|total|over,2026-12-30,401920579,total,Over 158,over,46,2752,Georgetown,Xavier,158.0,158.0,-110.0,Fanatics,5.77,163.77,1.68,yes,2026-12-29T21:33:36+00:00,,,,,,,,open,
-2026-12-30|401924926|spread|home|bandB,2026-12-30,401924926,spread,Lehigh +3.5,home,2329,44,Lehigh,American University,3.5,3.5,-110.0,DraftKings,2.08,-1.42,0.5,yes,2026-12-29T21:34:09+00:00,,,,,,,,open,bandB
+2026-12-30|401924926|spread|home|bandB,2026-12-30,401924926,spread,Lehigh +3.5,home,2329,44,Lehigh,American University,3.5,3.5,-110.0,DraftKings,2.08,-1.42,0.5,yes,2026-12-29T21:34:09+00:00,2.5,1.0,0.03513455315346392,68.0,78.0,L,-0.5,settled,bandB
 2026-12-30|401919218|spread|away|bandB,2026-12-30,401919218,spread,Wright State -10.5,away,325,2750,Cleveland State,Wright State,-10.5,-10.5,-105.0,DraftKings,2.37,-12.87,0.5,yes,2026-12-29T21:34:09+00:00,,,,,,,,open,bandB
 2026-12-30|401920899|spread|home|bandB,2026-12-30,401920899,spread,Wisconsin -9.5,home,275,36,Wisconsin,Colorado State,-9.5,-9.5,-110.0,FanDuel,2.05,11.55,0.5,yes,2026-12-29T21:34:09+00:00,,,,,,,,open,bandB
 2026-12-29|401916302|total|over,2026-12-29,401916302,total,Over 143.5,over,120,2515,Maryland,Radford,143.5,143.5,-110.0,DraftKings,4.3,147.8,1.26,yes,2026-12-29T22:43:28+00:00,143.5,0.0,0.0,70.0,53.0,L,-1.26,settled,
