@@ -2161,3 +2161,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-29|401916302|total|over,2026-12-29,401916302,total,Over 143.5,over,120,2515,Maryland,Radford,143.5,143.5,-110.0,DraftKings,4.3,147.8,1.26,yes,2026-12-29T22:43:28+00:00,,,,,,,,open,
 2026-12-29|401922522|total|under,2026-12-29,401922522,total,Under 147.5,under,339,2287,Evansville,Illinois State,147.5,147.5,-110.0,Fanatics,3.19,144.31,0.85,yes,2026-12-30T00:26:11+00:00,,,,,,,,open,
 2026-12-29|401916312|total|over,2026-12-29,401916312,total,Over 147.5,over,135,2636,Minnesota,UTSA,147.5,147.5,-110.0,FanDuel,4.33,151.83,1.27,yes,2026-12-30T00:26:11+00:00,,,,,,,,open,
+2026-12-30|401919217|total|under,2026-12-30,401919217,total,Under 161.5,under,94,85,Northern Kentucky,IU Indianapolis,161.5,161.5,-109.0,BetRivers,3.82,157.68,0.85,yes,2026-12-30T00:49:47+00:00,,,,,,,,open,
+2026-12-30|401927338|spread|home|bandB,2026-12-30,401927338,spread,George Mason -6.5,home,2244,257,George Mason,Richmond,-6.5,-6.5,-118.0,BetRivers,2.27,8.77,0.5,yes,2026-12-30T00:50:16+00:00,,,,,,,,open,bandB
