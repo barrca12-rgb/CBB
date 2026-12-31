@@ -2200,3 +2200,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2027-01-01|401920284|spread|home,2027-01-01,401920284,spread,Marist -10.5,home,2368,2099,Marist,Canisius,-10.5,-10.5,-120.0,FanDuel,3.16,13.66,0.63,yes,2026-12-31T18:49:15+00:00,,,,,,,,open,
 2027-01-01|401921197|total|under,2027-01-01,401921197,total,Under 163,under,2561,314,Siena,Iona,163.0,163.0,-110.0,Fanatics,3.02,159.98,0.91,yes,2026-12-31T18:49:15+00:00,,,,,,,,open,
 2027-01-01|401922526|spread|home,2027-01-01,401922526,spread,Murray State -15.5,home,93,2181,Murray State,Drake,-15.5,-15.5,-115.0,FanDuel,2.64,18.14,0.63,yes,2026-12-31T18:49:15+00:00,,,,,,,,open,
+2027-01-01|401924768|total|over,2027-01-01,401924768,total,Over 139.5,over,2520,2217,Rider,Fairfield,139.5,139.5,-110.0,theScore Bet,3.78,143.28,0.91,yes,2026-12-31T19:56:57+00:00,,,,,,,,open,
