@@ -2194,3 +2194,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2026-12-31|401922259|total|under,2026-12-31,401922259,total,Under 148.5,under,2697,2198,West Florida,Eastern Kentucky,148.5,148.5,-105.0,BetMGM,3.88,144.62,0.87,yes,2026-12-31T02:47:44+00:00,,,,,,,,open,
 2026-12-31|401920885|spread|away|bandB,2026-12-31,401920885,spread,Jacksonville +5.5,away,250,294,UT Arlington,Jacksonville,5.5,5.5,-110.0,Caesars,2.3,3.2,0.5,yes,2026-12-31T02:48:17+00:00,,,,,,,,open,bandB
 2026-12-31|401911547|total|over,2026-12-31,401911547,total,Over 139.5,over,2197,2546,Eastern Illinois,Southeast Missouri State,139.5,139.5,-105.0,BetMGM,3.35,142.85,0.91,yes,2026-12-31T13:55:04+00:00,,,,,,,,open,
+2026-12-31|401905604|total|over,2026-12-31,401905604,total,Over 138.5,over,55,2393,Jacksonville State,Middle Tennessee,138.5,138.5,-110.0,FanDuel,3.05,141.55,0.91,yes,2026-12-31T18:09:59+00:00,,,,,,,,open,
