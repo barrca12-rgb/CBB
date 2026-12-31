@@ -1776,3 +1776,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2027-01-01|401921197|total|under,2027-01-01,total,Under 163,163.0,-110.0,3.02,0.91,,,True,0.5,2.52,True,,,,,162.5,0.5
 2027-01-01|401922526|spread|home,2027-01-01,spread,Murray State -15.5,-15.5,-115.0,2.64,0.63,,,True,0.5,2.14,True,,,,,-16.0,0.5
 2027-01-01|401924768|total|over,2027-01-01,total,Over 139.5,139.5,-110.0,3.78,0.91,,,True,0.5,3.28,True,,,,,140.0,0.5
+2026-12-31|401913430|total|over,2026-12-31,total,Over 152.5,152.5,-109.0,4.85,1.32,,,True,1.0,3.85,True,153.5,1.0,153.0,0.5,153.0,0.5
