@@ -1503,3 +1503,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2026-12-30T23:03:44+00:00,2026-12-30,401927337,2026-12-31T00:00Z,2603,227,Saint Joseph's,Rhode Island,total,over,v1,Over 140.5,143.5,-105.0,BetMGM,2026-12-29T23:56:29+00:00,140.5,-115.0,FanDuel,3.0,1387.2,0.74,3.74,144.24
 2026-12-30T23:45:26+00:00,2026-12-31,401917388,2026-12-31T23:00Z,299,300,Long Beach State,UC Irvine,spread,away,bandB,UC Irvine -8.5,-9.0,-115.0,Fanatics,2026-12-30T20:56:54+00:00,-8.5,-106,BetRivers,0.5,168.5,1.54,2.04,-10.54
 2026-12-31T02:47:06+00:00,2026-12-31,401913426,2026-12-31T22:00Z,331,253,Eastern Washington,Southern Utah,spread,home,bandB,Eastern Washington -5.5,-6.5,-109.0,DraftKings,2026-12-30T20:56:54+00:00,-5.5,-120,FanDuel,1.0,350.2,1.37,2.37,7.87
+2026-12-31T04:30:33+00:00,2026-12-31,401920583,2027-01-01T00:00Z,2086,41,Butler,UConn,total,over,v1,Over 144.5,146.5,-110.0,FanDuel,2026-12-30T20:22:01+00:00,144.5,-115,FanDuel,2.0,488.5,1.92,3.92,148.42
