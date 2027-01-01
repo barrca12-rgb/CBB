@@ -2218,3 +2218,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2027-01-02|401920585|spread|away,2027-01-02,401920585,spread,Seton Hall +7.5,away,2752,2550,Xavier,Seton Hall,7.5,7.5,-110.0,FanDuel,2.67,4.83,0.55,yes,2027-01-01T19:43:13+00:00,,,,,,,,open,
 2027-01-02|401918105|spread|home,2027-01-02,401918105,spread,Syracuse -15,home,183,59,Syracuse,Georgia Tech,-15.0,-15.0,-110.0,Fanatics,3.18,18.18,0.55,yes,2027-01-01T19:43:13+00:00,,,,,,,,open,
 2027-01-02|401918103|spread|away|bandB,2027-01-02,401918103,spread,Miami -5.5,away,221,2390,Pittsburgh,Miami,-5.5,-5.5,-110.0,Fanatics,2.22,-7.72,0.5,yes,2027-01-01T19:43:44+00:00,,,,,,,,open,bandB
+2027-01-02|401905219|spread|home|bandB,2027-01-02,401905219,spread,Campbell -1,home,2097,119,Campbell,Towson,-1.0,-1.0,-105.0,Fanatics,2.06,3.06,0.5,yes,2027-01-01T20:13:06+00:00,,,,,,,,open,bandB
