@@ -1786,3 +1786,6 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2027-01-02|401918100|spread|home,2027-01-02,spread,Duke -16.5,-16.5,-110.0,2.77,0.55,,,False,,,False,,,,,,
 2027-01-02|401918100|total|over,2027-01-02,total,Over 145,145.0,-110.0,3.59,0.93,,,False,,,False,,,,,,
 2027-01-01|401924032|total|over,2027-01-01,total,Over 155.5,155.5,-105.0,5.67,1.86,,,True,1.0,4.67,True,156.5,1.0,155.5,0.0,154.5,-1.0
+2027-01-02|401921893|total|under,2027-01-02,total,Under 143.5,143.5,-110.0,3.09,0.93,,,False,,,False,,,,,,
+2027-01-02|401920585|spread|away,2027-01-02,spread,Seton Hall +7.5,7.5,-110.0,2.67,0.55,,,False,,,False,,,,,,
+2027-01-02|401918105|spread|home,2027-01-02,spread,Syracuse -15,-15.0,-110.0,3.18,0.55,,,False,,,False,,,,,,

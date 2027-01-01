@@ -2214,3 +2214,7 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2027-01-02|401918100|spread|home,2027-01-02,401918100,spread,Duke -16.5,home,150,25,Duke,California,-16.5,-16.5,-110.0,FanDuel,2.77,19.27,0.55,yes,2027-01-01T17:53:05+00:00,,,,,,,,open,
 2027-01-02|401918100|total|over,2027-01-02,401918100,total,Over 145,over,150,25,Duke,California,145.0,145.0,-110.0,Fanatics,3.59,148.59,0.93,yes,2027-01-01T17:53:05+00:00,,,,,,,,open,
 2027-01-01|401924032|total|over,2027-01-01,401924032,total,Over 155.5,over,2737,2241,Winthrop,Gardner-Webb,155.5,155.5,-105.0,theScore Bet,5.67,161.17,1.86,yes,2027-01-01T18:10:13+00:00,,,,,,,,open,
+2027-01-02|401921893|total|under,2027-01-02,401921893,total,Under 143.5,under,2294,194,Iowa,Ohio State,143.5,143.5,-110.0,FanDuel,3.09,140.41,0.93,yes,2027-01-01T19:43:13+00:00,,,,,,,,open,
+2027-01-02|401920585|spread|away,2027-01-02,401920585,spread,Seton Hall +7.5,away,2752,2550,Xavier,Seton Hall,7.5,7.5,-110.0,FanDuel,2.67,4.83,0.55,yes,2027-01-01T19:43:13+00:00,,,,,,,,open,
+2027-01-02|401918105|spread|home,2027-01-02,401918105,spread,Syracuse -15,home,183,59,Syracuse,Georgia Tech,-15.0,-15.0,-110.0,Fanatics,3.18,18.18,0.55,yes,2027-01-01T19:43:13+00:00,,,,,,,,open,
+2027-01-02|401918103|spread|away|bandB,2027-01-02,401918103,spread,Miami -5.5,away,221,2390,Pittsburgh,Miami,-5.5,-5.5,-110.0,Fanatics,2.22,-7.72,0.5,yes,2027-01-01T19:43:44+00:00,,,,,,,,open,bandB
