@@ -2223,3 +2223,10 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2027-01-02|401902303|total|under,2027-01-02,401902303,total,Under 154.5,under,8,142,Arkansas,Missouri,154.5,154.5,-115.0,BetRivers,3.71,150.79,0.97,yes,2027-01-01T21:23:19+00:00,,,,,,,,open,
 2027-01-02|401921898|spread|away|bandB,2027-01-02,401921898,spread,Rutgers +8.5,away,2509,164,Purdue,Rutgers,8.5,8.5,-115.0,DraftKings,2.18,6.32,0.5,yes,2027-01-01T21:23:44+00:00,,,,,,,,open,bandB
 2027-01-02|401911839|spread|home,2027-01-02,401911839,spread,The Citadel +8,home,2643,236,The Citadel,Chattanooga,8.0,8.0,-105.0,Fanatics,2.87,-5.13,0.58,yes,2027-01-01T21:47:42+00:00,,,,,,,,open,
+2027-01-02|401927638|total|over,2027-01-02,401927638,total,Over 151.5,over,218,2636,Temple,UTSA,151.5,151.5,-110.0,FanDuel,3.56,155.06,0.98,yes,2027-01-01T22:47:50+00:00,,,,,,,,open,
+2027-01-02|401911842|spread|home,2027-01-02,401911842,spread,UNC Greensboro +1.5,home,2430,2747,UNC Greensboro,Wofford,1.5,1.5,-120.0,FanDuel,3.26,1.76,0.58,yes,2027-01-01T22:47:50+00:00,,,,,,,,open,
+2027-01-02|401911071|total|under,2027-01-02,401911071,total,Under 144,under,193,2199,Miami (OH),Eastern Michigan,144.0,144.0,-110.0,Fanatics,3.34,140.66,0.98,yes,2027-01-01T22:47:50+00:00,,,,,,,,open,
+2027-01-02|401911689|spread|home,2027-01-02,401911689,spread,Western Illinois +6.5,home,2710,2565,Western Illinois,SIU Edwardsville,6.5,6.5,-120.0,theScore Bet,3.3,-3.2,0.58,yes,2027-01-01T22:47:50+00:00,,,,,,,,open,
+2027-01-02|401911689|total|under,2027-01-02,401911689,total,Under 133.5,under,2710,2565,Western Illinois,SIU Edwardsville,133.5,133.5,-110.0,theScore Bet,3.93,129.57,0.98,yes,2027-01-01T22:47:50+00:00,,,,,,,,open,
+2027-01-02|401911071|spread|home|bandB,2027-01-02,401911071,spread,Miami (OH) -7.5,home,193,2199,Miami (OH),Eastern Michigan,-7.5,-7.5,-105.0,theScore Bet,2.16,9.66,0.5,yes,2027-01-01T22:48:09+00:00,,,,,,,,open,bandB
+2027-01-02|401927219|spread|home|bandB,2027-01-02,401927219,spread,Rhode Island +4.5,home,227,2244,Rhode Island,George Mason,4.5,4.5,-110.0,theScore Bet,2.35,-2.15,0.5,yes,2027-01-01T22:48:09+00:00,,,,,,,,open,bandB
