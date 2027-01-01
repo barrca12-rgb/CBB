@@ -1569,8 +1569,6 @@ game_id,actual_tip,quality,reason,source,fetched_at
 401927752,2026-12-31T23:01:49+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-31T23:02:31+00:00
 401913428,2026-12-31T23:03:18+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-31T23:03:45+00:00
 401917388,2026-12-31T23:02:13+00:00,jump ball,,"espn play-by-play, earliest period-1 play at 20:00",2026-12-31T23:03:45+00:00
-401919216,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-31T23:24:18+00:00
-401926066,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2026-12-31T23:24:18+00:00
 401918099,,ambiguous,"wall clock runs more than 30 s faster than the game clock (entry times, not play times)","espn play-by-play, earliest period-1 play at 20:00",2027-01-01T00:00:49+00:00
 401902285,,ambiguous,"wall clock runs more than 30 s faster than the game clock (entry times, not play times)","espn play-by-play, earliest period-1 play at 20:00",2027-01-01T00:03:57+00:00
 401906764,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2027-01-01T00:03:57+00:00
@@ -1598,3 +1596,5 @@ game_id,actual_tip,quality,reason,source,fetched_at
 401926133,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2027-01-01T00:03:57+00:00
 401928791,,missing,no play-by-play,"espn play-by-play, earliest period-1 play at 20:00",2027-01-01T00:03:57+00:00
 401929182,,missing,no play-by-play,"espn play-by-play, earliest period-1 play at 20:00",2027-01-01T00:03:57+00:00
+401919216,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2027-01-01T00:24:23+00:00
+401926066,,ambiguous,wall clocks out of order (more than 5 s backwards),"espn play-by-play, earliest period-1 play at 20:00",2027-01-01T00:24:23+00:00
