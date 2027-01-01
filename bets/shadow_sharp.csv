@@ -1785,3 +1785,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2027-01-02|401922772|total|over,2027-01-02,total,Over 151,151.0,-110.0,3.45,0.93,,,True,2.5,0.95,False,153.5,2.5,,,,
 2027-01-02|401918100|spread|home,2027-01-02,spread,Duke -16.5,-16.5,-110.0,2.77,0.55,,,False,,,False,,,,,,
 2027-01-02|401918100|total|over,2027-01-02,total,Over 145,145.0,-110.0,3.59,0.93,,,False,,,False,,,,,,
+2027-01-01|401924032|total|over,2027-01-01,total,Over 155.5,155.5,-105.0,5.67,1.86,,,True,1.0,4.67,True,156.5,1.0,155.5,0.0,154.5,-1.0
