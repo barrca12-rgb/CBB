@@ -1782,3 +1782,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2027-01-01|401924034|total|under,2027-01-01,total,Under 145.5,145.5,-110.0,4.27,1.4,,,True,1.0,3.27,True,144.5,1.0,,,145.5,0.0
 2027-01-01|401924031|total|under,2027-01-01,total,Under 165.5,165.5,-110.0,4.64,1.4,,,True,0.5,4.14,True,,,,,165.0,0.5
 2027-01-01|401924031|spread|home,2027-01-01,spread,Longwood -4.5,-4.5,-122.0,2.7,0.55,,,True,1.0,1.7,False,-5.5,1.0,,,-5.0,0.5
+2027-01-02|401922772|total|over,2027-01-02,total,Over 151,151.0,-110.0,3.45,0.93,,,True,2.5,0.95,False,153.5,2.5,,,,
