@@ -1783,3 +1783,5 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2027-01-01|401924031|total|under,2027-01-01,total,Under 165.5,165.5,-110.0,4.64,1.4,,,True,0.5,4.14,True,,,,,165.0,0.5
 2027-01-01|401924031|spread|home,2027-01-01,spread,Longwood -4.5,-4.5,-122.0,2.7,0.55,,,True,1.0,1.7,False,-5.5,1.0,,,-5.0,0.5
 2027-01-02|401922772|total|over,2027-01-02,total,Over 151,151.0,-110.0,3.45,0.93,,,True,2.5,0.95,False,153.5,2.5,,,,
+2027-01-02|401918100|spread|home,2027-01-02,spread,Duke -16.5,-16.5,-110.0,2.77,0.55,,,False,,,False,,,,,,
+2027-01-02|401918100|total|over,2027-01-02,total,Over 145,145.0,-110.0,3.59,0.93,,,False,,,False,,,,,,
