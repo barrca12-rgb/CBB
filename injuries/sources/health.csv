@@ -45931,3 +45931,7 @@ pulled_at,source,ok,rows,teams_matched,players_matched,unmatched_teams,error,sec
 2027-01-01T20:20:48+00:00,rotowire,True,5,1.0,1.0,,,0.3,1300.0
 2027-01-01T20:20:48+00:00,covers,True,182,0.967,0.0,Louisiana-Monroe Warhawks; Miami (FL) Hurricanes; North Carolina State Wolfpack; Utah Runnin' Utes,,1.1,2024532.0
 2027-01-01T20:20:48+00:00,cbs,True,0,,,,,0.2,468291.0
+2027-01-01T20:30:40+00:00,espn,True,0,,,,,1.0,149.0
+2027-01-01T20:30:40+00:00,rotowire,True,5,1.0,1.0,,,0.3,1300.0
+2027-01-01T20:30:40+00:00,covers,True,182,0.967,0.0,Louisiana-Monroe Warhawks; Miami (FL) Hurricanes; North Carolina State Wolfpack; Utah Runnin' Utes,,0.7,2024532.0
+2027-01-01T20:30:40+00:00,cbs,True,0,,,,,0.3,468291.0
