@@ -1,17 +1,17 @@
 # Injury sources: who reports first
 
-Updated 2027-01-02 00:42 UTC by `cbb/injury_sources.py`. Logging since 2026-10-26; 58 game day(s) so far. Model's injury input: **rotowire**.
+Updated 2027-01-02 01:02 UTC by `cbb/injury_sources.py`. Logging since 2026-10-26; 58 game day(s) so far. Model's injury input: **rotowire**.
 
 Material injuries: Out / Doubtful / Questionable, player with 10%+ of team minutes, first reported after logging began and before the team's next game. A line move is the spread moving 1+ point against the team at any book. Times are poll times (one run = 30 minutes).
 
 | Source | Injuries | Coverage | First (or same run) | Median min behind first | Before the move | Median lead on move (min) | Players matched to ESPN ids |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | espn | 0 | 0% |  |  | 0% |  |  |
-| rotowire | 68 | 100% | 100% | 0 | 35% | 608 | 100% |
+| rotowire | 68 | 100% | 100% | 0 | 37% | 640 | 100% |
 | covers | 0 | 0% |  |  | 0% |  | 0% |
 | cbs | 0 | 0% |  |  | 0% |  |  |
 
-68 material injuries; 40 matched to a line move.
+68 material injuries; 41 matched to a line move.
 
 Last pull per source:
 

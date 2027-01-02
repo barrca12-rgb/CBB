@@ -2253,3 +2253,5 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2027-01-02|401917396|total|over,2027-01-02,401917396,total,Over 143.5,over,299,28,Long Beach State,UC San Diego,143.5,143.5,-111.0,DraftKings,4.55,148.05,1.47,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
 2027-01-02|401911071|spread|home,2027-01-02,401911071,spread,Miami (OH) -6.5,home,193,2199,Miami (OH),Eastern Michigan,-6.5,-6.5,-120.0,BetRivers,3.15,9.65,0.58,yes,2027-01-02T00:45:41+00:00,,,,,,,,open,
 2027-01-02|401911537|total|under,2027-01-02,401911537,total,Under 148.5,under,2638,167,UTEP,New Mexico,148.5,148.5,-110.0,Caesars,4.19,144.31,1.48,yes,2027-01-02T00:45:41+00:00,,,,,,,,open,
+2027-01-02|401922529|total|under,2027-01-02,401922529,total,Under 145.5,under,2287,282,Illinois State,Indiana State,145.5,145.5,-109.0,BetRivers,3.8,141.7,0.99,yes,2027-01-02T01:03:25+00:00,,,,,,,,open,
+2027-01-02|401922529|spread|home|bandB,2027-01-02,401922529,spread,Illinois State -11.5,home,2287,282,Illinois State,Indiana State,-11.5,-11.5,-106.0,BetRivers,2.1,13.6,0.5,yes,2027-01-02T01:03:40+00:00,,,,,,,,open,bandB
