@@ -2255,3 +2255,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2027-01-02|401911537|total|under,2027-01-02,401911537,total,Under 148.5,under,2638,167,UTEP,New Mexico,148.5,148.5,-110.0,Caesars,4.19,144.31,1.48,yes,2027-01-02T00:45:41+00:00,,,,,,,,open,
 2027-01-02|401922529|total|under,2027-01-02,401922529,total,Under 145.5,under,2287,282,Illinois State,Indiana State,145.5,145.5,-109.0,BetRivers,3.8,141.7,0.99,yes,2027-01-02T01:03:25+00:00,,,,,,,,open,
 2027-01-02|401922529|spread|home|bandB,2027-01-02,401922529,spread,Illinois State -11.5,home,2287,282,Illinois State,Indiana State,-11.5,-11.5,-106.0,BetRivers,2.1,13.6,0.5,yes,2027-01-02T01:03:40+00:00,,,,,,,,open,bandB
+2027-01-02|401927219|total|under,2027-01-02,401927219,total,Under 139.5,under,227,2244,Rhode Island,George Mason,139.5,139.5,-110.0,BetRivers,3.07,136.43,0.99,yes,2027-01-02T01:20:31+00:00,,,,,,,,open,

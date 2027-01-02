@@ -1818,3 +1818,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2027-01-02|401911071|spread|home,2027-01-02,spread,Miami (OH) -6.5,-6.5,-120.0,3.15,0.58,,,True,1.0,2.15,True,,,,,-7.5,1.0
 2027-01-02|401911537|total|under,2027-01-02,total,Under 148.5,148.5,-110.0,4.19,1.48,,,True,2.5,1.69,False,146.5,2.0,,,146.0,2.5
 2027-01-02|401922529|total|under,2027-01-02,total,Under 145.5,145.5,-109.0,3.8,0.99,,,True,1.0,2.8,True,144.5,1.0,,,144.5,1.0
+2027-01-02|401927219|total|under,2027-01-02,total,Under 139.5,139.5,-110.0,3.07,0.99,,,True,1.5,1.57,False,138.5,1.0,,,138.0,1.5
