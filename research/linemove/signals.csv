@@ -1564,3 +1564,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2027-01-02T15:32:42+00:00,2027-01-02,401922229,2027-01-02T22:00Z,2627,2454,Tarleton State,North Florida,total,under,v1,Under 163.5,160.5,-117.0,BetRivers,2027-01-02T04:46:51+00:00,163.5,-110,theScore Bet,3.0,645.9,0.33,3.33,160.17
 2027-01-02T15:32:42+00:00,2027-01-02,401913432,2027-01-02T22:00Z,70,253,Idaho,Southern Utah,spread,home,bandB,Idaho -8,-9.5,-108.0,DraftKings,2027-01-01T23:56:21+00:00,-8.0,-110,Caesars,1.5,936.4,0.62,2.12,10.12
 2027-01-02T15:32:42+00:00,2027-01-02,401920988,2027-01-02T23:00Z,2837,2447,East Texas A&M,Nicholls,total,under,v1,Under 150.5,147.5,-105.0,theScore Bet,2027-01-02T03:21:14+00:00,150.5,-115,theScore Bet,3.0,731.5,0.61,3.61,146.89
+2027-01-02T15:53:32+00:00,2027-01-02,401922770,2027-01-03T03:00Z,9,252,Arizona State,BYU,spread,away,v1,BYU -0,-1.5,-110.0,Fanatics,2027-01-01T15:45:44+00:00,-0.0,-110.0,Caesars,1.5,1447.8,1.35,2.85,-2.85
