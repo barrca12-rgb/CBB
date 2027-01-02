@@ -2288,3 +2288,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2027-01-02|401925645|spread|home,2027-01-02,401925645,spread,Alabama A&M -12.5,home,2010,2029,Alabama A&M,Arkansas-Pine Bluff,-12.5,-12.5,-110.0,DraftKings,4.34,16.84,0.87,yes,2027-01-02T05:13:32+00:00,,,,,,,,open,
 2027-01-02|401917976|spread|away|bandB,2027-01-02,401917976,spread,Jacksonville +5.5,away,2000,294,Abilene Christian,Jacksonville,5.5,5.5,-108.0,DraftKings,2.5,3.0,0.5,yes,2027-01-02T05:13:50+00:00,,,,,,,,open,bandB
 2027-01-02|401917596|spread|home|bandB,2027-01-02,401917596,spread,Seattle U -10.5,home,2547,2351,Seattle U,Loyola Marymount,-10.5,-10.5,-114.0,FanDuel,2.33,12.83,0.5,yes,2027-01-02T05:13:50+00:00,,,,,,,,open,bandB
+2027-01-02|401917912|total|over,2027-01-02,401917912,total,Over 144.5,over,91,2698,Bellarmine,West Georgia,144.5,144.5,-105.0,DraftKings,3.43,147.93,1.0,yes,2027-01-02T13:22:33+00:00,,,,,,,,open,
