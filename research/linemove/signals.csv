@@ -1534,3 +1534,4 @@ seen_at,date,game_id,start,home_id,away_id,home,away,market,side,bet_type,pick,o
 2027-01-02T00:45:12+00:00,2027-01-02,401927220,2027-01-02T23:00Z,257,2350,Richmond,Loyola Chicago,spread,home,v1,Richmond +1.5,-1.0,-105.0,Fanatics,2027-01-01T23:56:21+00:00,1.5,-110,BetMGM,2.5,48.9,0.36,2.86,1.36
 2027-01-02T01:02:58+00:00,2027-01-02,401918105,2027-01-02T17:00Z,183,59,Syracuse,Georgia Tech,total,over,v1,Over 147.5,149.5,-110.0,BetRivers,2027-01-01T21:44:28+00:00,147.5,-110,Caesars,2.0,198.5,2.23,4.23,151.73
 2027-01-02T01:02:58+00:00,2027-01-02,401927220,2027-01-02T23:00Z,257,2350,Richmond,Loyola Chicago,spread,home,bandB,Richmond +1,-1.0,-105.0,Fanatics,2027-01-01T23:56:21+00:00,1.0,-115,Fanatics,2.0,66.6,0.36,2.36,1.36
+2027-01-02T01:39:56+00:00,2027-01-02,401927220,2027-01-02T23:00Z,257,2350,Richmond,Loyola Chicago,total,under,v1,Under 148.5,147.5,-105.0,DraftKings,2027-01-01T23:56:21+00:00,148.5,-115,DraftKings,1.0,103.6,2.47,3.47,145.03
