@@ -1842,3 +1842,5 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2027-01-02|401922217|spread|away,2027-01-02,spread,Florida Gulf Coast +3.5,3.5,-112.0,2.87,0.58,,,True,0.5,2.37,True,,,,,-3.0,0.5
 2027-01-02|401926122|total|over,2027-01-02,total,Over 144.5,144.5,-110.0,3.73,1.0,,,True,0.5,3.23,True,,,,,145.0,0.5
 2027-01-02|401919793|total|over,2027-01-02,total,Over 140.5,140.5,-110.0,3.23,1.0,,,True,0.5,2.73,True,140.5,0.0,,,141.0,0.5
+2027-01-02|401913272|total|over,2027-01-02,total,Over 135.5,135.5,-110.0,4.08,1.5,,,True,3.0,1.08,False,138.5,3.0,,,136.0,0.5
+2027-01-02|401925645|spread|home,2027-01-02,spread,Alabama A&M -12.5,-12.5,-110.0,4.34,0.87,,,True,0.0,4.34,True,-12.5,0.0,,,-12.5,0.0
