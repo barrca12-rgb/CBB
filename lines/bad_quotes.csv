@@ -1522,3 +1522,4 @@ first_seen,date,game_id,market,side,book,number,price,median_others,books,reason
 2027-01-02T16:36:01+00:00,2027-01-02,401902310,spread,-,BetRivers,1.5,,-1.5,5,off-market
 2027-01-02T17:05:51+00:00,2027-01-02,401911073,spread,-,BetMGM,1.5,,-1.5,7,off-market
 2027-01-02T17:05:51+00:00,2027-01-02,401911840,spread,-,BetRivers,1.5,,-1.5,6,off-market
+2027-01-02T18:47:41+00:00,2027-01-02,401920988,total,-,BetRivers,147.5,,150.5,6,off-market
