@@ -2239,3 +2239,15 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2027-01-02|401905217|spread|home|bandB,2027-01-02,401905217,spread,Hofstra +3.5,home,2275,2619,Hofstra,Stony Brook,3.5,3.5,-103.0,DraftKings,2.06,-1.44,0.5,yes,2027-01-01T23:31:46+00:00,,,,,,,,open,bandB
 2027-01-02|401911841|spread|away|bandB,2027-01-02,401911841,spread,Tennessee Tech +1.5,away,231,2635,Furman,Tennessee Tech,1.5,1.5,-115.0,FanDuel,2.44,-0.94,0.5,yes,2027-01-01T23:31:46+00:00,,,,,,,,open,bandB
 2027-01-02|401911699|spread|away|bandB,2027-01-02,401911699,spread,Southern Indiana +9,away,2546,88,Southeast Missouri State,Southern Indiana,9.0,9.0,-110.0,Fanatics,2.03,6.97,0.5,yes,2027-01-01T23:31:46+00:00,,,,,,,,open,bandB
+2027-01-02|401917397|total|under,2027-01-02,401917397,total,Under 162.5,under,3084,2463,Utah Valley,Cal State Northridge,162.5,162.5,-110.0,DraftKings,3.85,158.65,0.98,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
+2027-01-02|401911564|spread|home,2027-01-02,401911564,spread,Lindenwood +7.5,home,2815,2630,Lindenwood,UT Martin,7.5,7.5,-110.0,theScore Bet,2.75,-4.75,0.6,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
+2027-01-02|401913431|total|under,2027-01-02,401913431,total,Under 162.5,under,331,3101,Eastern Washington,Utah Tech,162.5,162.5,-110.0,FanDuel,4.33,158.17,1.47,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
+2027-01-02|401913433|total|under,2027-01-02,401913433,total,Under 145.5,under,304,2464,Idaho State,Northern Arizona,145.5,145.5,-110.0,FanDuel,3.21,142.29,0.98,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
+2027-01-02|401905607|spread|away,2027-01-02,401905607,spread,Delaware +11,away,2335,48,Liberty,Delaware,11.0,11.0,-105.0,Fanatics,4.95,6.05,1.2,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
+2027-01-02|401917599|spread|away,2027-01-02,401917599,spread,Denver +9,away,2539,2172,San Francisco,Denver,9.0,9.0,-110.0,Fanatics,2.84,6.16,0.6,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
+2027-01-02|401917598|total|under,2027-01-02,401917598,total,Under 153.5,under,2501,2492,Portland,Pepperdine,153.5,153.5,-110.0,FanDuel,3.64,149.86,0.98,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
+2027-01-02|401913435|total|under,2027-01-02,401913435,total,Under 151.5,under,147,2458,Montana State,Northern Colorado,151.5,151.5,-105.0,FanDuel,4.52,146.98,1.47,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
+2027-01-02|401911537|spread|home,2027-01-02,401911537,spread,UTEP +11,home,2638,167,UTEP,New Mexico,11.0,11.0,-110.0,Fanatics,3.42,-7.58,0.6,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
+2027-01-02|401911438|total|under,2027-01-02,401911438,total,Under 147.5,under,2751,2440,Wyoming,Nevada,147.5,147.5,-105.0,DraftKings,3.47,144.03,0.98,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
+2027-01-02|401917396|spread|home,2027-01-02,401917396,spread,Long Beach State +2.5,home,299,28,Long Beach State,UC San Diego,2.5,2.5,-115.0,FanDuel,2.78,0.28,0.6,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
+2027-01-02|401917396|total|over,2027-01-02,401917396,total,Over 143.5,over,299,28,Long Beach State,UC San Diego,143.5,143.5,-111.0,DraftKings,4.55,148.05,1.47,yes,2027-01-01T23:58:48+00:00,,,,,,,,open,
