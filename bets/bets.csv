@@ -2282,3 +2282,4 @@ bet_id,date,game_id,market,pick,side,home_id,away_id,home,away,line,alert_line,o
 2027-01-02|401922217|spread|away,2027-01-02,401922217,spread,Florida Gulf Coast +3.5,away,2031,526,Little Rock,Florida Gulf Coast,3.5,3.5,-112.0,DraftKings,2.87,0.63,0.58,yes,2027-01-02T03:22:06+00:00,,,,,,,,open,
 2027-01-02|401924959|spread|home|bandB,2027-01-02,401924959,spread,Houston Christian -7.5,home,2277,2916,Houston Christian,Incarnate Word,-7.5,-7.5,-110.0,theScore Bet,2.2,9.7,0.5,yes,2027-01-02T03:22:28+00:00,,,,,,,,open,bandB
 2027-01-02|401925645|spread|home|bandB,2027-01-02,401925645,spread,Alabama A&M -14.5,home,2010,2029,Alabama A&M,Arkansas-Pine Bluff,-14.5,-14.5,-108.0,DraftKings,2.34,16.84,0.5,yes,2027-01-02T03:22:28+00:00,,,,,,,,open,bandB
+2027-01-02|401926122|total|over,2027-01-02,401926122,total,Over 144.5,over,2504,2755,Prairie View A&M,Grambling,144.5,144.5,-110.0,Caesars,3.73,148.23,1.0,yes,2027-01-02T04:12:13+00:00,,,,,,,,open,
