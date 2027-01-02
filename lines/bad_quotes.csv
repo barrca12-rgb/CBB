@@ -1478,3 +1478,4 @@ first_seen,date,game_id,market,side,book,number,price,median_others,books,reason
 2027-01-01T23:58:22+00:00,2027-01-02,401911840,spread,-,theScore Bet,-1.5,,1.5,5,off-market
 2027-01-01T23:58:22+00:00,2027-01-02,401927220,spread,-,BetMGM,1.5,,-1.5,5,off-market
 2027-01-01T23:58:22+00:00,2027-01-02,401911438,spread,-,FanDuel,-1.5,,1.5,4,off-market
+2027-01-02T00:45:15+00:00,2027-01-02,401911438,spread,-,theScore Bet,-1.5,,1.5,6,off-market
