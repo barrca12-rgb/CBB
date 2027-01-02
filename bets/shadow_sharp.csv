@@ -1841,3 +1841,4 @@ bet_id,date,market,pick,line,odds,edge,stake,result,profit,sharp_up,max_gap,shar
 2027-01-02|401925020|total|under,2027-01-02,total,Under 162.5,162.5,-108.0,4.04,1.5,,,True,0.5,3.54,True,,,,,162.0,0.5
 2027-01-02|401922217|spread|away,2027-01-02,spread,Florida Gulf Coast +3.5,3.5,-112.0,2.87,0.58,,,True,0.5,2.37,True,,,,,-3.0,0.5
 2027-01-02|401926122|total|over,2027-01-02,total,Over 144.5,144.5,-110.0,3.73,1.0,,,True,0.5,3.23,True,,,,,145.0,0.5
+2027-01-02|401919793|total|over,2027-01-02,total,Over 140.5,140.5,-110.0,3.23,1.0,,,True,0.5,2.73,True,140.5,0.0,,,141.0,0.5
